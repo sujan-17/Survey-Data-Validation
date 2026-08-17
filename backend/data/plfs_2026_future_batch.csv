@@ -1,0 +1,1001 @@
+record_id,household_id,person_id,survey_year,state,district,sector,gender,age,marital_status,education_level,activity_code,activity_description,weekly_hours_worked,monthly_earnings,telework_status,enumerator_id,survey_date,is_anomaly,anomaly_type
+PLFS-2026-00001,HH-2026-01000,2,2026,Maharashtra,Pune,Rural,Male,19,Currently Married,Secondary,31.0,Regular Salaried/Wage Employee,51,40334,No,ENUM-113,2026-03-22,False,Normal
+PLFS-2026-00002,HH-2026-01000,3,2026,Delhi,Central Delhi,Urban,Female,38,Currently Married,Illiterate,51.0,Casual Labour in Other Works,0,793969,No,ENUM-123,2026-07-20,True,statistical_casual_income_outlier
+PLFS-2026-00003,HH-2026-01000,4,2026,Uttar Pradesh,Agra,Urban,Female,15,Never Married,Higher Secondary,41.0,Casual Labour in Public Works,62,6498,No,ENUM-109,2026-01-20,False,Normal
+PLFS-2026-00004,HH-2026-01001,1,2026,Uttar Pradesh,Kanpur,Urban,Male,14,Never Married,Middle,31.0,Regular Salaried/Wage Employee,48,6771,Hybrid Remote,ENUM-104,2026-05-08,False,Normal
+PLFS-2026-00005,HH-2026-01001,2,2026,Delhi,North Delhi,Rural,Transgender,18,Currently Married,Post Graduate & Above,91.0,Attending Educational Institution,0,0,No,ENUM-109,2026-03-07,False,Normal
+PLFS-2026-00006,HH-2026-01001,3,2026,Tamil Nadu,Chennai,Urban,Male,42,Divorced/Separated,Illiterate,11.0,Self-Employed (Own Account Worker),43,6458,No,ENUM-122,2026-03-31,False,Normal
+PLFS-2026-00007,HH-2026-01001,4,2026,Karnataka,Bengaluru,Rural,Female,14,Never Married,Secondary,11.0,Self-Employed (Own Account Worker),146,16468,No,ENUM-119,2026-05-01,True,statistical_impossible_hours
+PLFS-2026-00008,HH-2026-01002,1,2026,Uttar Pradesh,Lucknow,Urban,Male,64,Currently Married,Illiterate,11.0,Self-Employed (Own Account Worker),43,11100,No,ENUM-122,2026-01-14,False,Normal
+PLFS-2026-00009,HH-2026-01002,2,2026,Delhi,Central Delhi,Urban,Female,35,Never Married,Post Graduate & Above,11.0,Self-Employed (Own Account Worker),37,17546,No,ENUM-123,2026-04-04,False,Normal
+PLFS-2026-00010,HH-2026-01002,3,2026,Karnataka,Bengaluru,Urban,Female,2,Never Married,Illiterate,91.0,Attending Educational Institution,0,0,No,ENUM-105,2026-10-23,False,Normal
+PLFS-2026-00011,HH-2026-01002,4,2026,Uttar Pradesh,Lucknow,Rural,Male,54,Never Married,Middle,41.0,Casual Labour in Public Works,29,4508,No,ENUM-117,2026-08-04,False,Normal
+PLFS-2026-00012,HH-2026-01003,1,2026,Tamil Nadu,Chennai,Urban,Female,35,Currently Married,Illiterate,81.0,Unemployed (Seeking/Available for Work),0,0,No,ENUM-113,2026-08-10,False,Normal
+PLFS-2026-00013,HH-2026-01003,2,2026,Maharashtra,Pune,Urban,Female,32,Currently Married,Diploma/Certificate,31.0,Regular Salaried/Wage Employee,34,8873,No,ENUM-116,2026-10-03,False,Normal
+PLFS-2026-00014,HH-2026-01003,3,2026,Tamil Nadu,Coimbatore,Rural,Female,24,Currently Married,Higher Secondary,41.0,Casual Labour in Public Works,52,5456,No,ENUM-121,2026-05-01,False,Normal
+PLFS-2026-00015,HH-2026-01003,4,2026,Tamil Nadu,Salem,Urban,Male,52,Currently Married,Below Primary,21.0,Unpaid Family Helper,0,0,No,ENUM-122,2026-05-26,False,Normal
+PLFS-2026-00016,HH-2026-01004,1,2026,Delhi,South Delhi,Urban,Male,44,Currently Married,Higher Secondary,11.0,Self-Employed (Own Account Worker),49,8527,No,ENUM-121,2026-02-12,False,Normal
+PLFS-2026-00017,HH-2026-01004,2,2026,Tamil Nadu,Madurai,Rural,Male,26,Currently Married,Illiterate,91.0,Attending Educational Institution,0,0,No,ENUM-110,2026-03-25,False,Normal
+PLFS-2026-00018,HH-2026-01004,3,2026,Tamil Nadu,Coimbatore,Urban,Male,39,Never Married,Secondary,51.0,Casual Labour in Other Works,32,8781,No,ENUM-109,2026-09-16,False,Normal
+PLFS-2026-00019,HH-2026-01004,4,2026,Tamil Nadu,Coimbatore,Urban,Female,24,Currently Married,Illiterate,31.0,Regular Salaried/Wage Employee,48,8079,No,ENUM-114,2026-02-06,False,Normal
+PLFS-2026-00020,HH-2026-01005,1,2026,Uttar Pradesh,Agra,Urban,Female,52,Currently Married,Secondary,11.0,Self-Employed (Own Account Worker),46,9024,No,ENUM-103,2026-08-26,False,Normal
+PLFS-2026-00021,HH-2026-01005,2,2026,Tamil Nadu,Madurai,Rural,Male,29,Currently Married,Middle,91.0,Attending Educational Institution,0,0,No,ENUM-122,2026-03-15,False,Normal
+PLFS-2026-00022,HH-2026-01005,3,2026,Delhi,South Delhi,Rural,Female,37,Currently Married,Post Graduate & Above,31.0,Regular Salaried/Wage Employee,44,28860,No,ENUM-104,2026-02-27,False,Normal
+PLFS-2026-00023,HH-2026-01005,4,2026,Delhi,East Delhi,Urban,Male,35,Never Married,Below Primary,11.0,Self-Employed (Own Account Worker),55,8669,No,ENUM-113,2026-07-20,False,Normal
+PLFS-2026-00024,HH-2026-01006,1,2026,Tamil Nadu,Chennai,Urban,Male,72,Currently Married,Primary,97.0,"Others (Disabled, Elderly, etc.)",0,0,No,ENUM-124,2026-01-12,False,Normal
+PLFS-2026-00025,HH-2026-01006,2,2026,Maharashtra,Mumbai,Urban,Male,27,Currently Married,Illiterate,31.0,Regular Salaried/Wage Employee,27,32471,No,ENUM-121,2026-04-21,False,Normal
+PLFS-2026-00026,HH-2026-01006,3,2026,Maharashtra,Nagpur,Urban,Female,52,Currently Married,Primary,51.0,Casual Labour in Other Works,50,684227,No,ENUM-114,2026-04-06,True,statistical_casual_income_outlier
+PLFS-2026-00027,HH-2026-01006,4,2026,Tamil Nadu,Salem,Urban,Female,21,Currently Married,Illiterate,31.0,Regular Salaried/Wage Employee,37,23436,No,ENUM-120,2026-07-03,False,Normal
+PLFS-2026-00028,HH-2026-01007,1,2026,Tamil Nadu,Madurai,Urban,Male,40,Currently Married,Graduate,41.0,Casual Labour in Public Works,41,9817,No,ENUM-122,2026-06-30,False,Normal
+PLFS-2026-00029,HH-2026-01007,2,2026,Karnataka,Hubballi,Rural,Female,35,Widowed,Diploma/Certificate,31.0,Regular Salaried/Wage Employee,37,14472,No,ENUM-121,2026-03-07,False,Normal
+PLFS-2026-00030,HH-2026-01007,3,2026,Karnataka,Bengaluru,Urban,Female,32,Currently Married,Higher Secondary,91.0,Attending Educational Institution,0,0,No,ENUM-121,2026-04-16,False,Normal
+PLFS-2026-00031,HH-2026-01007,4,2026,Maharashtra,Nagpur,Urban,Female,53,Widowed,Secondary,31.0,Regular Salaried/Wage Employee,34,57928,Hybrid Remote,ENUM-122,2026-06-08,False,Normal
+PLFS-2026-00032,HH-2026-01008,1,2026,Maharashtra,Mumbai,Rural,Female,34,Widowed,Graduate,11.0,Self-Employed (Own Account Worker),41,137001,No,ENUM-112,2026-04-15,False,Normal
+PLFS-2026-00033,HH-2026-01008,2,2026,Tamil Nadu,Salem,Rural,Male,20,Currently Married,Middle,21.0,Unpaid Family Helper,0,0,No,ENUM-124,2026-03-30,False,Normal
+PLFS-2026-00034,HH-2026-01008,3,2026,Delhi,East Delhi,Urban,Female,33,Never Married,Post Graduate & Above,91.0,Attending Educational Institution,0,0,No,ENUM-102,2026-08-26,False,Normal
+PLFS-2026-00035,HH-2026-01008,4,2026,Tamil Nadu,Madurai,Rural,Male,36,Currently Married,Middle,51.0,Casual Labour in Other Works,43,4574,No,ENUM-117,2026-08-11,False,Normal
+PLFS-2026-00036,HH-2026-01009,1,2026,Maharashtra,Nagpur,Urban,Male,38,Currently Married,Middle,81.0,Unemployed (Seeking/Available for Work),0,0,No,ENUM-101,2026-09-10,False,Normal
+PLFS-2026-00037,HH-2026-01009,2,2026,Tamil Nadu,Madurai,Rural,Male,15,Never Married,Middle,31.0,Regular Salaried/Wage Employee,26,5305,No,ENUM-115,2026-04-06,False,Normal
+PLFS-2026-00038,HH-2026-01009,3,2026,Delhi,South Delhi,Urban,Male,59,Never Married,Primary,31.0,Regular Salaried/Wage Employee,46,18067,Hybrid Remote,ENUM-114,2026-10-02,False,Normal
+PLFS-2026-00039,HH-2026-01009,4,2026,Delhi,South Delhi,Urban,Male,35,Divorced/Separated,Diploma/Certificate,91.0,Attending Educational Institution,0,0,No,ENUM-124,2026-03-26,False,Normal
+PLFS-2026-00040,HH-2026-01010,1,2026,Maharashtra,Nagpur,Urban,Male,36,Currently Married,Secondary,11.0,Self-Employed (Own Account Worker),43,32916,No,ENUM-115,2026-01-04,False,Normal
+PLFS-2026-00041,HH-2026-01010,2,2026,Maharashtra,Mumbai,Urban,Female,38,Never Married,Graduate,91.0,Attending Educational Institution,0,0,No,ENUM-109,2026-07-29,False,Normal
+PLFS-2026-00042,HH-2026-01010,3,2026,Delhi,East Delhi,Rural,Male,37,Currently Married,Middle,11.0,Self-Employed (Own Account Worker),39,33652,No,ENUM-112,2026-06-26,False,Normal
+PLFS-2026-00043,HH-2026-01010,4,2026,Uttar Pradesh,Lucknow,Urban,Male,17,Never Married,Middle,81.0,Unemployed (Seeking/Available for Work),0,0,No,ENUM-109,2026-02-20,False,Normal
+PLFS-2026-00044,HH-2026-01011,1,2026,Delhi,North Delhi,Rural,Female,54,Currently Married,Diploma/Certificate,11.0,Self-Employed (Own Account Worker),52,23650,No,ENUM-120,2026-09-29,False,Normal
+PLFS-2026-00045,HH-2026-01011,2,2026,Uttar Pradesh,Varanasi,Rural,Male,14,Never Married,Middle,41.0,Casual Labour in Public Works,48,7496,No,ENUM-103,2026-09-02,False,Normal
+PLFS-2026-00046,HH-2026-01011,3,2026,Delhi,North Delhi,Rural,Female,35,Currently Married,Graduate,31.0,Regular Salaried/Wage Employee,28,15096,No,ENUM-115,2026-08-21,False,Normal
+PLFS-2026-00047,HH-2026-01011,4,2026,Maharashtra,Nagpur,Urban,Female,35,Never Married,Middle,11.0,Self-Employed (Own Account Worker),44,12411,No,ENUM-106,2026-04-14,False,Normal
+PLFS-2026-00048,HH-2026-01012,1,2026,Karnataka,Bengaluru,Rural,Male,37,Currently Married,Middle,21.0,Unpaid Family Helper,40,20000,No,ENUM-901,2026-03-12,True,enumerator_digit_preference
+PLFS-2026-00049,HH-2026-01012,2,2026,Tamil Nadu,Madurai,Rural,Female,33,Currently Married,Illiterate,81.0,Unemployed (Seeking/Available for Work),0,0,No,ENUM-124,2026-10-10,False,Normal
+PLFS-2026-00050,HH-2026-01012,3,2026,Maharashtra,Mumbai,Rural,Male,30,Currently Married,Diploma/Certificate,92.0,Attending Domestic Duties,0,0,No,ENUM-122,2026-07-03,False,Normal
+PLFS-2026-00051,HH-2026-01012,4,2026,Karnataka,Bengaluru,Urban,Female,41,Never Married,Secondary,91.0,Attending Educational Institution,0,0,No,ENUM-106,2026-08-15,False,Normal
+PLFS-2026-00052,HH-2026-01013,1,2026,Delhi,North Delhi,Rural,Female,47,Never Married,Higher Secondary,31.0,Regular Salaried/Wage Employee,38,7531,Hybrid Remote,ENUM-109,2026-05-20,False,Normal
+PLFS-2026-00053,HH-2026-01013,2,2026,Delhi,East Delhi,Urban,Female,24,Currently Married,Secondary,11.0,Self-Employed (Own Account Worker),40,20000,No,ENUM-901,2026-05-19,True,enumerator_digit_preference
+PLFS-2026-00054,HH-2026-01013,3,2026,Karnataka,Mysuru,Urban,Female,9,Never Married,Primary,91.0,Attending Educational Institution,0,0,No,ENUM-110,2026-01-20,False,Normal
+PLFS-2026-00055,HH-2026-01013,4,2026,Delhi,South Delhi,Rural,Female,50,Never Married,Higher Secondary,11.0,Self-Employed (Own Account Worker),43,11754,No,ENUM-117,2026-10-25,False,Normal
+PLFS-2026-00056,HH-2026-01014,1,2026,Delhi,East Delhi,Rural,Female,27,Currently Married,Middle,31.0,Regular Salaried/Wage Employee,49,10471,Hybrid Remote,ENUM-105,2026-03-24,False,Normal
+PLFS-2026-00057,HH-2026-01014,2,2026,Karnataka,Mysuru,Urban,Female,37,Widowed,Middle,21.0,Unpaid Family Helper,0,0,No,ENUM-106,2026-06-05,False,Normal
+PLFS-2026-00058,HH-2026-01014,3,2026,Tamil Nadu,Salem,Urban,Male,31,Never Married,Graduate,,MISSING,47,7343,No,ENUM-111,2026-01-10,True,existential_missing_activity
+PLFS-2026-00059,HH-2026-01014,4,2026,Maharashtra,Pune,Urban,Female,20,Never Married,Graduate,11.0,Self-Employed (Own Account Worker),50,29696,No,ENUM-110,2026-09-07,False,Normal
+PLFS-2026-00060,HH-2026-01015,1,2026,Tamil Nadu,Salem,Urban,Female,34,Currently Married,Illiterate,11.0,Self-Employed (Own Account Worker),39,12241,No,ENUM-109,2026-05-18,False,Normal
+PLFS-2026-00061,HH-2026-01015,2,2026,Delhi,Central Delhi,Urban,Male,46,Currently Married,Illiterate,91.0,Attending Educational Institution,0,0,No,ENUM-106,2026-05-04,False,Normal
+PLFS-2026-00062,HH-2026-01015,3,2026,Karnataka,Mysuru,Rural,Female,62,Currently Married,Primary,11.0,Self-Employed (Own Account Worker),41,11697,No,ENUM-123,2026-06-26,False,Normal
+PLFS-2026-00063,HH-2026-01015,4,2026,Delhi,North Delhi,Urban,Male,29,Currently Married,Higher Secondary,91.0,Attending Educational Institution,40,20000,No,ENUM-901,2026-05-01,True,enumerator_digit_preference
+PLFS-2026-00064,HH-2026-01016,1,2026,Maharashtra,Pune,Urban,Male,25,Currently Married,Diploma/Certificate,11.0,Self-Employed (Own Account Worker),39,13296,No,ENUM-105,2026-04-06,False,Normal
+PLFS-2026-00065,HH-2026-01016,2,2026,Maharashtra,Pune,Rural,Female,2,Never Married,Illiterate,91.0,Attending Educational Institution,0,0,No,ENUM-121,2026-08-04,False,Normal
+PLFS-2026-00066,HH-2026-01016,3,2026,Delhi,South Delhi,Rural,Male,60,Currently Married,Middle,31.0,Regular Salaried/Wage Employee,31,20227,No,ENUM-104,2026-06-11,False,Normal
+PLFS-2026-00067,HH-2026-01016,4,2026,Delhi,North Delhi,Rural,Female,28,Currently Married,Higher Secondary,81.0,Unemployed (Seeking/Available for Work),0,0,No,ENUM-120,2026-07-28,False,Normal
+PLFS-2026-00068,HH-2026-01017,1,2026,Delhi,Central Delhi,Urban,Male,10,Never Married,Below Primary,91.0,Attending Educational Institution,0,0,No,ENUM-114,2026-07-04,False,Normal
+PLFS-2026-00069,HH-2026-01017,2,2026,Maharashtra,Pune,Urban,Female,52,Currently Married,Higher Secondary,91.0,Attending Educational Institution,0,0,No,ENUM-119,2026-09-26,False,Normal
+PLFS-2026-00070,HH-2026-01017,3,2026,Delhi,North Delhi,Rural,Female,11,Never Married,Illiterate,91.0,Attending Educational Institution,40,25000,No,ENUM-901,2026-05-22,True,enumerator_digit_preference
+PLFS-2026-00071,HH-2026-01017,4,2026,Delhi,East Delhi,Urban,Male,35,Currently Married,Higher Secondary,91.0,Attending Educational Institution,0,0,No,ENUM-112,2026-08-10,False,Normal
+PLFS-2026-00072,HH-2026-01018,1,2026,Delhi,East Delhi,Rural,Male,30,Currently Married,Middle,31.0,Regular Salaried/Wage Employee,30,7811,Hybrid Remote,ENUM-113,2026-10-11,False,Normal
+PLFS-2026-00073,HH-2026-01018,2,2026,Uttar Pradesh,Lucknow,Rural,Female,40,Currently Married,Higher Secondary,31.0,Regular Salaried/Wage Employee,43,31969,No,ENUM-124,2026-02-04,False,Normal
+PLFS-2026-00074,HH-2026-01018,3,2026,Tamil Nadu,Chennai,Rural,Male,11,Never Married,Middle,91.0,Attending Educational Institution,0,0,No,ENUM-101,2026-04-20,False,Normal
+PLFS-2026-00075,HH-2026-01018,4,2026,Maharashtra,Nagpur,Rural,Male,7,Widowed,Primary,31.0,Regular Salaried/Wage Employee,55,65000,No,ENUM-114,2026-05-29,True,referential_age_child_earner
+PLFS-2026-00076,HH-2026-01019,1,2026,Uttar Pradesh,Lucknow,Rural,Male,14,Never Married,Secondary,31.0,Regular Salaried/Wage Employee,40,25000,No,ENUM-901,2026-05-28,True,enumerator_digit_preference
+PLFS-2026-00077,HH-2026-01019,2,2026,Maharashtra,Nashik,Urban,Male,46,Currently Married,Illiterate,91.0,Attending Educational Institution,0,0,No,ENUM-114,2026-05-03,False,Normal
+PLFS-2026-00078,HH-2026-01019,3,2026,Delhi,East Delhi,Rural,Female,35,Never Married,Illiterate,41.0,Casual Labour in Public Works,50,7409,No,ENUM-112,2026-02-17,False,Normal
+PLFS-2026-00079,HH-2026-01019,4,2026,Tamil Nadu,Madurai,Rural,Male,9,Never Married,Illiterate,91.0,Attending Educational Institution,0,0,No,ENUM-111,2026-03-30,False,Normal
+PLFS-2026-00080,HH-2026-01020,1,2026,Uttar Pradesh,Lucknow,Urban,Male,32,Currently Married,Primary,31.0,Regular Salaried/Wage Employee,57,42609,No,ENUM-118,2026-03-06,False,Normal
+PLFS-2026-00081,HH-2026-01020,2,2026,Uttar Pradesh,Kanpur,Rural,Male,2,Never Married,Illiterate,91.0,Attending Educational Institution,0,0,No,ENUM-124,2026-01-19,False,Normal
+PLFS-2026-00082,HH-2026-01020,3,2026,Tamil Nadu,Coimbatore,Urban,Female,41,Never Married,Illiterate,31.0,Regular Salaried/Wage Employee,55,11102,No,ENUM-103,2026-06-15,False,Normal
+PLFS-2026-00083,HH-2026-01020,4,2026,Karnataka,Bengaluru,Urban,Female,9,Never Married,Below Primary,31.0,Regular Salaried/Wage Employee,55,65000,No,ENUM-112,2026-09-28,True,referential_age_child_earner
+PLFS-2026-00084,HH-2026-01021,1,2026,Delhi,Central Delhi,Rural,Male,35,Never Married,Illiterate,91.0,Attending Educational Institution,0,0,No,ENUM-108,2026-09-30,False,Normal
+PLFS-2026-00085,HH-2026-01021,2,2026,Maharashtra,Nagpur,Rural,Female,41,Widowed,Illiterate,11.0,Self-Employed (Own Account Worker),28,3983,No,ENUM-109,2026-08-12,False,Normal
+PLFS-2026-00086,HH-2026-01021,3,2026,Maharashtra,Mumbai,Urban,Male,18,Currently Married,Illiterate,91.0,Attending Educational Institution,0,0,No,ENUM-122,2026-06-23,False,Normal
+PLFS-2026-00087,HH-2026-01021,4,2026,Karnataka,Hubballi,Rural,Female,19,Never Married,Primary,,MISSING,0,0,No,ENUM-123,2026-09-30,True,existential_missing_activity
+PLFS-2026-00088,HH-2026-01022,1,2026,Uttar Pradesh,Lucknow,Rural,Female,35,Currently Married,Illiterate,11.0,Self-Employed (Own Account Worker),56,7877,No,ENUM-105,2026-06-30,False,Normal
+PLFS-2026-00089,HH-2026-01022,2,2026,Uttar Pradesh,Kanpur,Urban,Male,33,Currently Married,Post Graduate & Above,31.0,Regular Salaried/Wage Employee,55,18677,No,ENUM-102,2026-01-03,False,Normal
+PLFS-2026-00090,HH-2026-01022,3,2026,Karnataka,Bengaluru,Urban,Male,8,Never Married,Illiterate,91.0,Attending Educational Institution,0,0,No,ENUM-107,2026-02-24,False,Normal
+PLFS-2026-00091,HH-2026-01022,4,2026,Karnataka,Bengaluru,Rural,Female,2,Never Married,Illiterate,91.0,Attending Educational Institution,0,0,No,ENUM-121,2026-02-17,False,Normal
+PLFS-2026-00092,HH-2026-01023,1,2026,Tamil Nadu,Coimbatore,Urban,Male,35,Currently Married,Secondary,91.0,Attending Educational Institution,0,0,No,ENUM-122,2026-08-30,False,Normal
+PLFS-2026-00093,HH-2026-01023,2,2026,Delhi,Central Delhi,Urban,Male,28,Currently Married,Post Graduate & Above,51.0,Casual Labour in Other Works,37,787265,No,ENUM-110,2026-10-28,True,statistical_casual_income_outlier
+PLFS-2026-00094,HH-2026-01023,3,2026,Maharashtra,Nagpur,Rural,Female,2,Never Married,Illiterate,91.0,Attending Educational Institution,0,0,No,ENUM-124,2026-02-08,False,Normal
+PLFS-2026-00095,HH-2026-01023,4,2026,Tamil Nadu,Coimbatore,Rural,Female,19,Currently Married,Secondary,11.0,Self-Employed (Own Account Worker),42,7968,No,ENUM-106,2026-09-28,False,Normal
+PLFS-2026-00096,HH-2026-01024,1,2026,Uttar Pradesh,Varanasi,Rural,Male,17,Never Married,Secondary,31.0,Regular Salaried/Wage Employee,28,11202,Hybrid Remote,ENUM-115,2026-05-09,False,Normal
+PLFS-2026-00097,HH-2026-01024,2,2026,Delhi,East Delhi,Rural,Female,26,Currently Married,Secondary,11.0,Self-Employed (Own Account Worker),48,8404,No,ENUM-118,2026-06-29,False,Normal
+PLFS-2026-00098,HH-2026-01024,3,2026,Karnataka,Mysuru,Rural,Male,6,Never Married,Illiterate,91.0,Attending Educational Institution,0,0,No,ENUM-104,2026-02-17,False,Normal
+PLFS-2026-00099,HH-2026-01024,4,2026,Delhi,South Delhi,Urban,Male,85,Currently Married,Secondary,92.0,Attending Domestic Duties,0,0,No,ENUM-121,2026-03-10,False,Normal
+PLFS-2026-00100,HH-2026-01025,1,2026,Karnataka,Mangaluru,Rural,Male,36,Currently Married,Higher Secondary,21.0,Unpaid Family Helper,0,0,No,ENUM-107,2026-05-10,False,Normal
+PLFS-2026-00101,HH-2026-01025,2,2026,Delhi,Central Delhi,Rural,Female,5,Never Married,Illiterate,91.0,Attending Educational Institution,0,0,No,ENUM-122,2026-04-04,False,Normal
+PLFS-2026-00102,HH-2026-01025,3,2026,Maharashtra,Nashik,Urban,Male,29,Currently Married,Illiterate,11.0,Self-Employed (Own Account Worker),33,22533,No,ENUM-120,2026-06-22,False,Normal
+PLFS-2026-00103,HH-2026-01025,4,2026,Delhi,East Delhi,Rural,Female,38,Currently Married,Illiterate,91.0,Attending Educational Institution,0,0,No,ENUM-113,2026-02-21,False,Normal
+PLFS-2026-00104,HH-2026-01026,1,2026,Karnataka,Bengaluru,Rural,Female,22,Currently Married,Illiterate,31.0,Regular Salaried/Wage Employee,32,13617,Hybrid Remote,ENUM-110,2026-09-02,False,Normal
+PLFS-2026-00105,HH-2026-01026,2,2026,Uttar Pradesh,Varanasi,Urban,Male,32,Currently Married,Illiterate,91.0,Attending Educational Institution,144,0,No,ENUM-122,2026-07-23,True,statistical_impossible_hours
+PLFS-2026-00106,HH-2026-01026,3,2026,Maharashtra,Pune,Rural,Female,35,Currently Married,Higher Secondary,11.0,Self-Employed (Own Account Worker),41,44193,No,ENUM-118,2026-08-14,False,Normal
+PLFS-2026-00107,HH-2026-01026,4,2026,Delhi,North Delhi,Urban,Male,25,Divorced/Separated,Primary,92.0,Attending Domestic Duties,0,0,No,ENUM-109,2026-09-01,False,Normal
+PLFS-2026-00108,HH-2026-01027,1,2026,Delhi,South Delhi,Urban,Female,13,Never Married,Middle,91.0,Attending Educational Institution,0,0,No,ENUM-112,2026-04-07,False,Normal
+PLFS-2026-00109,HH-2026-01027,2,2026,Karnataka,Bengaluru,Rural,Female,27,Widowed,Illiterate,21.0,Unpaid Family Helper,0,0,No,ENUM-102,2026-09-19,False,Normal
+PLFS-2026-00110,HH-2026-01027,3,2026,Uttar Pradesh,Varanasi,Rural,Female,2,Never Married,Illiterate,91.0,Attending Educational Institution,0,0,No,ENUM-118,2026-06-14,False,Normal
+PLFS-2026-00111,HH-2026-01027,4,2026,Uttar Pradesh,Kanpur,Rural,Male,45,Currently Married,Higher Secondary,31.0,Regular Salaried/Wage Employee,39,45346,Hybrid Remote,ENUM-124,2026-10-20,False,Normal
+PLFS-2026-00112,HH-2026-01028,1,2026,Maharashtra,Mumbai,Urban,Male,42,Currently Married,Higher Secondary,11.0,Self-Employed (Own Account Worker),46,12710,No,ENUM-110,2026-03-31,False,Normal
+PLFS-2026-00113,HH-2026-01028,2,2026,Maharashtra,Nagpur,Urban,Male,63,Widowed,Secondary,31.0,Regular Salaried/Wage Employee,54,13911,Hybrid Remote,ENUM-117,2026-04-02,False,Normal
+PLFS-2026-00114,HH-2026-01028,3,2026,Tamil Nadu,Salem,Urban,Male,42,Never Married,Below Primary,51.0,Casual Labour in Other Works,178,6315,No,ENUM-103,2026-10-18,True,statistical_impossible_hours
+PLFS-2026-00115,HH-2026-01028,4,2026,Delhi,North Delhi,Rural,Female,43,Currently Married,Primary,11.0,Self-Employed (Own Account Worker),41,20052,No,ENUM-105,2026-01-05,False,Normal
+PLFS-2026-00116,HH-2026-01029,1,2026,Delhi,Central Delhi,Rural,Female,35,Never Married,Middle,81.0,Unemployed (Seeking/Available for Work),0,0,No,ENUM-116,2026-01-23,False,Normal
+PLFS-2026-00117,HH-2026-01029,2,2026,Tamil Nadu,Madurai,Rural,Male,15,Never Married,Higher Secondary,81.0,Unemployed (Seeking/Available for Work),0,0,No,ENUM-108,2026-02-22,False,Normal
+PLFS-2026-00118,HH-2026-01029,3,2026,Maharashtra,Mumbai,Rural,Female,20,Currently Married,Primary,11.0,Self-Employed (Own Account Worker),31,27914,No,ENUM-111,2026-03-23,False,Normal
+PLFS-2026-00119,HH-2026-01029,4,2026,Uttar Pradesh,Agra,Urban,Female,21,Widowed,Illiterate,11.0,Self-Employed (Own Account Worker),53,11998,No,ENUM-104,2026-01-23,False,Normal
+PLFS-2026-00120,HH-2026-01030,1,2026,Uttar Pradesh,Kanpur,Rural,Female,47,Currently Married,Secondary,21.0,Unpaid Family Helper,0,0,No,ENUM-113,2026-04-25,False,Normal
+PLFS-2026-00121,HH-2026-01030,2,2026,Delhi,North Delhi,Urban,Male,27,Currently Married,Secondary,31.0,Regular Salaried/Wage Employee,44,30653,No,ENUM-108,2026-09-26,False,Normal
+PLFS-2026-00122,HH-2026-01030,3,2026,Maharashtra,Nashik,Rural,Female,60,Never Married,Illiterate,11.0,Self-Employed (Own Account Worker),31,3458,No,ENUM-115,2026-01-27,False,Normal
+PLFS-2026-00123,HH-2026-01030,4,2026,Uttar Pradesh,Varanasi,Urban,Female,51,Currently Married,Illiterate,81.0,Unemployed (Seeking/Available for Work),0,0,No,ENUM-122,2026-08-24,False,Normal
+PLFS-2026-00124,HH-2026-01031,1,2026,Maharashtra,Mumbai,Rural,Female,29,Currently Married,Middle,91.0,Attending Educational Institution,0,0,No,ENUM-117,2026-04-26,False,Normal
+PLFS-2026-00125,HH-2026-01031,2,2026,Karnataka,Mysuru,Rural,Male,24,Never Married,Primary,31.0,Regular Salaried/Wage Employee,44,30975,No,ENUM-107,2026-04-16,False,Normal
+PLFS-2026-00126,HH-2026-01031,3,2026,Uttar Pradesh,Agra,Rural,Female,13,Never Married,Below Primary,91.0,Attending Educational Institution,0,0,No,ENUM-121,2026-05-09,False,Normal
+PLFS-2026-00127,HH-2026-01031,4,2026,Karnataka,Hubballi,Urban,Female,54,Never Married,Secondary,31.0,Regular Salaried/Wage Employee,34,25485,No,ENUM-113,2026-02-01,False,Normal
+PLFS-2026-00128,HH-2026-01032,1,2026,Tamil Nadu,Chennai,Urban,Female,47,Currently Married,Illiterate,31.0,Regular Salaried/Wage Employee,55,17668,No,ENUM-117,2026-08-26,False,Normal
+PLFS-2026-00129,HH-2026-01032,2,2026,Karnataka,Bengaluru,Rural,Male,54,Never Married,Illiterate,91.0,Attending Educational Institution,0,0,No,ENUM-120,2026-07-23,False,Normal
+PLFS-2026-00130,HH-2026-01032,3,2026,Tamil Nadu,Salem,Rural,Female,37,Currently Married,Below Primary,51.0,Casual Labour in Other Works,0,825733,No,ENUM-123,2026-06-14,True,statistical_casual_income_outlier
+PLFS-2026-00131,HH-2026-01032,4,2026,Uttar Pradesh,Lucknow,Rural,Female,10,Never Married,Middle,91.0,Attending Educational Institution,0,0,No,ENUM-103,2026-04-18,False,Normal
+PLFS-2026-00132,HH-2026-01033,1,2026,Maharashtra,Nashik,Urban,Male,41,Currently Married,Illiterate,11.0,Self-Employed (Own Account Worker),39,5018,No,ENUM-123,2026-05-03,False,Normal
+PLFS-2026-00133,HH-2026-01033,2,2026,Uttar Pradesh,Kanpur,Urban,Male,39,Currently Married,Graduate,51.0,Casual Labour in Other Works,29,7132,No,ENUM-103,2026-03-11,False,Normal
+PLFS-2026-00134,HH-2026-01033,3,2026,Karnataka,Mangaluru,Rural,Male,62,Currently Married,Graduate,21.0,Unpaid Family Helper,0,0,No,ENUM-116,2026-05-30,False,Normal
+PLFS-2026-00135,HH-2026-01033,4,2026,Tamil Nadu,Madurai,Urban,Male,36,Currently Married,Illiterate,81.0,Unemployed (Seeking/Available for Work),0,0,No,ENUM-123,2026-03-24,False,Normal
+PLFS-2026-00136,HH-2026-01034,1,2026,Uttar Pradesh,Kanpur,Rural,Female,9,Never Married,Below Primary,91.0,Attending Educational Institution,40,20000,No,ENUM-901,2026-02-13,True,enumerator_digit_preference
+PLFS-2026-00137,HH-2026-01034,2,2026,Maharashtra,Mumbai,Rural,Female,50,Never Married,Middle,51.0,Casual Labour in Other Works,32,4802,No,ENUM-113,2026-08-13,False,Normal
+PLFS-2026-00138,HH-2026-01034,3,2026,Tamil Nadu,Chennai,Urban,Female,49,Never Married,Middle,92.0,Attending Domestic Duties,0,0,No,ENUM-119,2026-10-21,False,Normal
+PLFS-2026-00139,HH-2026-01034,4,2026,Maharashtra,Nashik,Urban,Female,44,Currently Married,Below Primary,81.0,Unemployed (Seeking/Available for Work),40,20000,No,ENUM-901,2026-09-07,True,enumerator_digit_preference
+PLFS-2026-00140,HH-2026-01035,1,2026,Maharashtra,Mumbai,Rural,Male,31,Currently Married,Graduate,11.0,Self-Employed (Own Account Worker),14,3000,No,ENUM-101,2026-09-12,False,Normal
+PLFS-2026-00141,HH-2026-01035,2,2026,Tamil Nadu,Madurai,Rural,Male,58,Never Married,Below Primary,92.0,Attending Domestic Duties,0,0,No,ENUM-107,2026-04-04,False,Normal
+PLFS-2026-00142,HH-2026-01035,3,2026,Maharashtra,Nashik,Urban,Male,2,Never Married,Illiterate,91.0,Attending Educational Institution,0,0,No,ENUM-107,2026-03-22,False,Normal
+PLFS-2026-00143,HH-2026-01035,4,2026,Uttar Pradesh,Agra,Rural,Female,30,Currently Married,Illiterate,31.0,Regular Salaried/Wage Employee,36,38803,No,ENUM-119,2026-01-19,False,Normal
+PLFS-2026-00144,HH-2026-01036,1,2026,Karnataka,Hubballi,Urban,Male,9,Never Married,Below Primary,91.0,Attending Educational Institution,0,0,No,ENUM-104,2026-06-17,False,Normal
+PLFS-2026-00145,HH-2026-01036,2,2026,Tamil Nadu,Coimbatore,Rural,Male,64,Currently Married,Secondary,31.0,Regular Salaried/Wage Employee,40,20000,Full Remote,ENUM-901,2026-02-03,True,enumerator_digit_preference
+PLFS-2026-00146,HH-2026-01036,3,2026,Karnataka,Bengaluru,Urban,Female,25,Never Married,Graduate,21.0,Unpaid Family Helper,0,0,No,ENUM-124,2026-09-20,False,Normal
+PLFS-2026-00147,HH-2026-01036,4,2026,Maharashtra,Pune,Rural,Male,29,Currently Married,Higher Secondary,21.0,Unpaid Family Helper,0,0,No,ENUM-105,2026-10-19,False,Normal
+PLFS-2026-00148,HH-2026-01037,1,2026,Uttar Pradesh,Kanpur,Rural,Female,67,Currently Married,Secondary,97.0,"Others (Disabled, Elderly, etc.)",0,0,No,ENUM-109,2026-07-05,False,Normal
+PLFS-2026-00149,HH-2026-01037,2,2026,Tamil Nadu,Coimbatore,Urban,Female,45,Never Married,Illiterate,97.0,"Others (Disabled, Elderly, etc.)",0,0,No,ENUM-124,2026-04-02,False,Normal
+PLFS-2026-00150,HH-2026-01037,3,2026,Uttar Pradesh,Kanpur,Rural,Female,15,Never Married,Secondary,11.0,Self-Employed (Own Account Worker),54,24638,No,ENUM-124,2026-02-03,False,Normal
+PLFS-2026-00151,HH-2026-01037,4,2026,Uttar Pradesh,Lucknow,Urban,Male,39,Currently Married,Below Primary,97.0,"Others (Disabled, Elderly, etc.)",0,0,No,ENUM-104,2026-01-24,False,Normal
+PLFS-2026-00152,HH-2026-01038,1,2026,Tamil Nadu,Chennai,Urban,Female,29,Currently Married,Illiterate,31.0,Regular Salaried/Wage Employee,41,9806,No,ENUM-118,2026-01-08,False,Normal
+PLFS-2026-00153,HH-2026-01038,2,2026,Tamil Nadu,Madurai,Rural,Male,69,Currently Married,Illiterate,97.0,"Others (Disabled, Elderly, etc.)",0,0,No,ENUM-114,2026-04-25,False,Normal
+PLFS-2026-00154,HH-2026-01038,3,2026,Delhi,South Delhi,Rural,Male,65,Currently Married,Graduate,11.0,Self-Employed (Own Account Worker),9,7567,No,ENUM-105,2026-05-01,False,Normal
+PLFS-2026-00155,HH-2026-01038,4,2026,Uttar Pradesh,Agra,Rural,Female,29,Currently Married,Graduate,11.0,Self-Employed (Own Account Worker),57,4120,No,ENUM-116,2026-06-07,False,Normal
+PLFS-2026-00156,HH-2026-01039,1,2026,Tamil Nadu,Madurai,Urban,Male,33,Currently Married,Middle,11.0,Self-Employed (Own Account Worker),27,14792,No,ENUM-111,2026-08-19,False,Normal
+PLFS-2026-00157,HH-2026-01039,2,2026,Karnataka,Hubballi,Rural,Male,37,Never Married,Diploma/Certificate,31.0,Regular Salaried/Wage Employee,52,22768,Full Remote,ENUM-117,2026-06-17,False,Normal
+PLFS-2026-00158,HH-2026-01039,3,2026,Tamil Nadu,Chennai,Urban,Female,60,Currently Married,Secondary,11.0,Self-Employed (Own Account Worker),31,23055,No,ENUM-104,2026-06-08,False,Normal
+PLFS-2026-00159,HH-2026-01039,4,2026,Maharashtra,Nashik,Rural,Male,2,Never Married,Illiterate,91.0,Attending Educational Institution,0,0,No,ENUM-112,2026-08-29,False,Normal
+PLFS-2026-00160,HH-2026-01040,1,2026,Karnataka,Mysuru,Urban,Male,63,Currently Married,Diploma/Certificate,51.0,Casual Labour in Other Works,44,7030,No,ENUM-112,2026-07-11,False,Normal
+PLFS-2026-00161,HH-2026-01040,2,2026,Maharashtra,Pune,Rural,Male,52,Currently Married,Middle,51.0,Casual Labour in Other Works,32,9454,No,ENUM-120,2026-06-13,False,Normal
+PLFS-2026-00162,HH-2026-01040,3,2026,Maharashtra,Nashik,Urban,Male,22,Never Married,Illiterate,41.0,Casual Labour in Public Works,49,6289,No,ENUM-115,2026-07-23,False,Normal
+PLFS-2026-00163,HH-2026-01040,4,2026,Uttar Pradesh,Lucknow,Rural,Male,3,Never Married,Illiterate,91.0,Attending Educational Institution,0,0,No,ENUM-108,2026-04-05,False,Normal
+PLFS-2026-00164,HH-2026-01041,1,2026,Tamil Nadu,Madurai,Urban,Transgender,42,Currently Married,Secondary,31.0,Regular Salaried/Wage Employee,35,10395,Hybrid Remote,ENUM-106,2026-10-24,False,Normal
+PLFS-2026-00165,HH-2026-01041,2,2026,Tamil Nadu,Chennai,Urban,Male,39,Currently Married,Primary,92.0,Attending Domestic Duties,0,0,No,ENUM-117,2026-05-20,False,Normal
+PLFS-2026-00166,HH-2026-01041,3,2026,Maharashtra,Nashik,Urban,Male,44,Currently Married,Graduate,31.0,Regular Salaried/Wage Employee,39,18928,No,ENUM-107,2026-09-10,False,Normal
+PLFS-2026-00167,HH-2026-01041,4,2026,Maharashtra,Nashik,Rural,Male,46,Currently Married,Primary,51.0,Casual Labour in Other Works,46,8813,No,ENUM-122,2026-09-05,False,Normal
+PLFS-2026-00168,HH-2026-01042,1,2026,Delhi,East Delhi,Urban,Female,75,Currently Married,Secondary,97.0,"Others (Disabled, Elderly, etc.)",0,0,No,ENUM-121,2026-09-30,False,Normal
+PLFS-2026-00169,HH-2026-01042,2,2026,Uttar Pradesh,Kanpur,Rural,Female,40,Currently Married,Higher Secondary,11.0,Self-Employed (Own Account Worker),36,37408,No,ENUM-112,2026-09-03,False,Normal
+PLFS-2026-00170,HH-2026-01042,3,2026,Karnataka,Bengaluru,Urban,Female,44,Never Married,Illiterate,41.0,Casual Labour in Public Works,41,7280,No,ENUM-101,2026-09-19,False,Normal
+PLFS-2026-00171,HH-2026-01042,4,2026,Tamil Nadu,Salem,Urban,Male,11,Currently Married,Post Graduate & Above,11.0,Self-Employed (Own Account Worker),41,14849,No,ENUM-120,2026-03-15,True,referential_age_postgrad
+PLFS-2026-00172,HH-2026-01043,1,2026,Tamil Nadu,Madurai,Rural,Male,23,Currently Married,Primary,31.0,Regular Salaried/Wage Employee,43,27843,No,ENUM-117,2026-05-19,False,Normal
+PLFS-2026-00173,HH-2026-01043,2,2026,Maharashtra,Nashik,Urban,Male,47,Never Married,Higher Secondary,31.0,Regular Salaried/Wage Employee,45,7120,No,ENUM-124,2026-05-01,False,Normal
+PLFS-2026-00174,HH-2026-01043,3,2026,Karnataka,Hubballi,Rural,Female,34,Never Married,Middle,51.0,Casual Labour in Other Works,37,9671,No,ENUM-104,2026-07-30,False,Normal
+PLFS-2026-00175,HH-2026-01043,4,2026,Tamil Nadu,Chennai,Urban,Female,24,Currently Married,Middle,91.0,Attending Educational Institution,0,0,No,ENUM-123,2026-02-12,False,Normal
+PLFS-2026-00176,HH-2026-01044,1,2026,Delhi,Central Delhi,Urban,Female,47,Currently Married,Illiterate,11.0,Self-Employed (Own Account Worker),30,15833,No,ENUM-121,2026-08-13,False,Normal
+PLFS-2026-00177,HH-2026-01044,2,2026,Delhi,North Delhi,Urban,Male,48,Currently Married,Illiterate,81.0,Unemployed (Seeking/Available for Work),0,0,No,ENUM-110,2026-01-17,False,Normal
+PLFS-2026-00178,HH-2026-01044,3,2026,Karnataka,Hubballi,Rural,Male,43,Currently Married,Secondary,31.0,Regular Salaried/Wage Employee,53,11446,No,ENUM-117,2026-07-19,False,Normal
+PLFS-2026-00179,HH-2026-01044,4,2026,Karnataka,Mysuru,Rural,Female,21,Currently Married,Below Primary,81.0,Unemployed (Seeking/Available for Work),0,0,No,ENUM-102,2026-03-08,False,Normal
+PLFS-2026-00180,HH-2026-01045,1,2026,Karnataka,Hubballi,Rural,Female,28,Currently Married,Diploma/Certificate,11.0,Self-Employed (Own Account Worker),41,17018,No,ENUM-106,2026-08-10,False,Normal
+PLFS-2026-00181,HH-2026-01045,2,2026,Maharashtra,Pune,Urban,Male,37,Currently Married,Primary,21.0,Unpaid Family Helper,0,0,No,ENUM-106,2026-07-25,False,Normal
+PLFS-2026-00182,HH-2026-01045,3,2026,Delhi,South Delhi,Rural,Male,41,Currently Married,Illiterate,91.0,Attending Educational Institution,0,0,No,ENUM-113,2026-01-14,False,Normal
+PLFS-2026-00183,HH-2026-01045,4,2026,Karnataka,Mangaluru,Urban,Male,59,Currently Married,Illiterate,11.0,Self-Employed (Own Account Worker),33,26957,No,ENUM-113,2026-08-31,False,Normal
+PLFS-2026-00184,HH-2026-01046,1,2026,Karnataka,Mysuru,Rural,Female,27,Currently Married,Secondary,21.0,Unpaid Family Helper,0,0,No,ENUM-101,2026-09-19,False,Normal
+PLFS-2026-00185,HH-2026-01046,2,2026,Karnataka,Mangaluru,Urban,Female,53,Never Married,Illiterate,81.0,Unemployed (Seeking/Available for Work),0,0,No,ENUM-114,2026-10-28,False,Normal
+PLFS-2026-00186,HH-2026-01046,3,2026,Maharashtra,Pune,Rural,Female,37,Currently Married,Secondary,21.0,Unpaid Family Helper,0,0,No,ENUM-104,2026-06-09,False,Normal
+PLFS-2026-00187,HH-2026-01046,4,2026,Karnataka,Bengaluru,Urban,Male,45,Currently Married,Graduate,41.0,Casual Labour in Public Works,41,5806,No,ENUM-104,2026-03-17,False,Normal
+PLFS-2026-00188,HH-2026-01047,1,2026,Tamil Nadu,Madurai,Urban,Female,17,Never Married,Secondary,81.0,Unemployed (Seeking/Available for Work),0,0,No,ENUM-119,2026-06-11,False,Normal
+PLFS-2026-00189,HH-2026-01047,2,2026,Uttar Pradesh,Agra,Rural,Male,32,Currently Married,Illiterate,11.0,Self-Employed (Own Account Worker),38,37108,No,ENUM-123,2026-06-25,False,Normal
+PLFS-2026-00190,HH-2026-01047,3,2026,Karnataka,Mangaluru,Rural,Female,49,Currently Married,Illiterate,51.0,Casual Labour in Other Works,27,7053,No,ENUM-113,2026-01-08,False,Normal
+PLFS-2026-00191,HH-2026-01047,4,2026,Maharashtra,Nashik,Rural,Male,38,Currently Married,Primary,31.0,Regular Salaried/Wage Employee,44,6739,No,ENUM-109,2026-02-13,False,Normal
+PLFS-2026-00192,HH-2026-01048,1,2026,Delhi,North Delhi,Urban,Female,8,Never Married,Illiterate,91.0,Attending Educational Institution,0,0,No,ENUM-111,2026-08-16,False,Normal
+PLFS-2026-00193,HH-2026-01048,2,2026,Delhi,North Delhi,Urban,Male,47,Currently Married,Illiterate,31.0,Regular Salaried/Wage Employee,42,32283,No,ENUM-110,2026-06-27,False,Normal
+PLFS-2026-00194,HH-2026-01048,3,2026,Tamil Nadu,Madurai,Rural,Female,37,Currently Married,Higher Secondary,31.0,Regular Salaried/Wage Employee,39,15266,No,ENUM-103,2026-04-03,False,Normal
+PLFS-2026-00195,HH-2026-01048,4,2026,Maharashtra,Nagpur,Rural,Male,20,Never Married,Post Graduate & Above,91.0,Attending Educational Institution,0,0,No,ENUM-105,2026-06-08,False,Normal
+PLFS-2026-00196,HH-2026-01049,1,2026,Maharashtra,Nashik,Urban,Female,55,Currently Married,Illiterate,11.0,Self-Employed (Own Account Worker),56,8792,No,ENUM-109,2026-05-27,False,Normal
+PLFS-2026-00197,HH-2026-01049,2,2026,Delhi,North Delhi,Rural,Transgender,2,Never Married,Illiterate,91.0,Attending Educational Institution,0,0,No,ENUM-105,2026-05-05,False,Normal
+PLFS-2026-00198,HH-2026-01049,3,2026,Delhi,North Delhi,Rural,Female,17,Never Married,Secondary,31.0,Regular Salaried/Wage Employee,64,29922,No,ENUM-107,2026-07-27,False,Normal
+PLFS-2026-00199,HH-2026-01049,4,2026,Uttar Pradesh,Agra,Rural,Transgender,35,Never Married,Below Primary,92.0,Attending Domestic Duties,0,0,No,ENUM-108,2026-03-25,False,Normal
+PLFS-2026-00200,HH-2026-01050,1,2026,Tamil Nadu,Coimbatore,Urban,Male,19,Currently Married,Higher Secondary,31.0,Regular Salaried/Wage Employee,61,12260,No,ENUM-115,2026-03-07,False,Normal
+PLFS-2026-00201,HH-2026-01050,2,2026,Maharashtra,Pune,Rural,Female,27,Currently Married,Primary,11.0,Self-Employed (Own Account Worker),28,31692,No,ENUM-122,2026-05-13,False,Normal
+PLFS-2026-00202,HH-2026-01050,3,2026,Uttar Pradesh,Agra,Rural,Male,67,Currently Married,Higher Secondary,92.0,Attending Domestic Duties,0,0,No,ENUM-124,2026-07-02,False,Normal
+PLFS-2026-00203,HH-2026-01050,4,2026,Karnataka,Hubballi,Rural,Male,26,Currently Married,Illiterate,81.0,Unemployed (Seeking/Available for Work),0,0,No,ENUM-115,2026-01-16,False,Normal
+PLFS-2026-00204,HH-2026-01051,1,2026,Delhi,North Delhi,Urban,Male,54,Currently Married,Secondary,81.0,Unemployed (Seeking/Available for Work),0,0,No,ENUM-119,2026-03-21,False,Normal
+PLFS-2026-00205,HH-2026-01051,2,2026,Karnataka,Hubballi,Urban,Female,46,Never Married,Higher Secondary,92.0,Attending Domestic Duties,0,0,No,ENUM-107,2026-02-09,False,Normal
+PLFS-2026-00206,HH-2026-01051,3,2026,Delhi,North Delhi,Urban,Male,35,Currently Married,Below Primary,92.0,Attending Domestic Duties,0,0,No,ENUM-124,2026-05-10,False,Normal
+PLFS-2026-00207,HH-2026-01051,4,2026,Maharashtra,Pune,Urban,Male,34,Never Married,Illiterate,51.0,Casual Labour in Other Works,64,813723,No,ENUM-111,2026-07-12,True,statistical_casual_income_outlier
+PLFS-2026-00208,HH-2026-01052,1,2026,Uttar Pradesh,Agra,Rural,Male,60,Never Married,Primary,11.0,Self-Employed (Own Account Worker),36,7979,No,ENUM-107,2026-07-08,False,Normal
+PLFS-2026-00209,HH-2026-01052,2,2026,Maharashtra,Mumbai,Rural,Male,35,Never Married,Middle,51.0,Casual Labour in Other Works,43,6154,No,ENUM-107,2026-01-03,False,Normal
+PLFS-2026-00210,HH-2026-01052,3,2026,Uttar Pradesh,Kanpur,Urban,Male,35,Never Married,Secondary,11.0,Self-Employed (Own Account Worker),47,18010,No,ENUM-109,2026-09-01,False,Normal
+PLFS-2026-00211,HH-2026-01052,4,2026,Tamil Nadu,Madurai,Rural,Male,43,Currently Married,Primary,31.0,Regular Salaried/Wage Employee,35,129004,No,ENUM-117,2026-02-08,False,Normal
+PLFS-2026-00212,HH-2026-01053,1,2026,Delhi,Central Delhi,Urban,Male,24,Currently Married,Below Primary,21.0,Unpaid Family Helper,0,0,No,ENUM-101,2026-03-14,False,Normal
+PLFS-2026-00213,HH-2026-01053,2,2026,Delhi,East Delhi,Rural,Female,44,Currently Married,Primary,12.0,Employer,45,6140,No,ENUM-112,2026-03-11,False,Normal
+PLFS-2026-00214,HH-2026-01053,3,2026,Tamil Nadu,Salem,Urban,Male,35,Currently Married,Diploma/Certificate,81.0,Unemployed (Seeking/Available for Work),0,0,No,ENUM-106,2026-07-31,False,Normal
+PLFS-2026-00215,HH-2026-01053,4,2026,Uttar Pradesh,Lucknow,Rural,Female,2,Never Married,Illiterate,,MISSING,0,0,No,ENUM-114,2026-09-06,True,existential_missing_activity
+PLFS-2026-00216,HH-2026-01054,1,2026,Delhi,South Delhi,Urban,Female,34,Never Married,Illiterate,31.0,Regular Salaried/Wage Employee,46,36249,No,ENUM-116,2026-08-09,False,Normal
+PLFS-2026-00217,HH-2026-01054,2,2026,Karnataka,Mysuru,Urban,Female,54,Never Married,Post Graduate & Above,31.0,Regular Salaried/Wage Employee,47,7928,No,ENUM-124,2026-07-25,False,Normal
+PLFS-2026-00218,HH-2026-01054,3,2026,Delhi,South Delhi,Urban,Female,7,Never Married,Graduate,31.0,Regular Salaried/Wage Employee,55,65000,No,ENUM-121,2026-07-03,True,referential_age_child_earner
+PLFS-2026-00219,HH-2026-01054,4,2026,Maharashtra,Pune,Rural,Female,14,Never Married,Higher Secondary,31.0,Regular Salaried/Wage Employee,53,21844,No,ENUM-124,2026-04-09,False,Normal
+PLFS-2026-00220,HH-2026-01055,1,2026,Tamil Nadu,Salem,Rural,Male,17,Never Married,Higher Secondary,31.0,Regular Salaried/Wage Employee,57,15686,No,ENUM-101,2026-02-07,False,Normal
+PLFS-2026-00221,HH-2026-01055,2,2026,Tamil Nadu,Chennai,Rural,Female,7,Never Married,Below Primary,91.0,Attending Educational Institution,0,0,No,ENUM-117,2026-02-20,False,Normal
+PLFS-2026-00222,HH-2026-01055,3,2026,Tamil Nadu,Madurai,Urban,Female,62,Currently Married,Middle,81.0,Unemployed (Seeking/Available for Work),0,0,No,ENUM-111,2026-03-10,False,Normal
+PLFS-2026-00223,HH-2026-01055,4,2026,Delhi,Central Delhi,Rural,Male,40,Never Married,Primary,21.0,Unpaid Family Helper,0,0,No,ENUM-124,2026-10-05,False,Normal
+PLFS-2026-00224,HH-2026-01056,1,2026,Tamil Nadu,Salem,Urban,Female,63,Currently Married,Middle,31.0,Regular Salaried/Wage Employee,19,7015,Full Remote,ENUM-121,2026-03-03,False,Normal
+PLFS-2026-00225,HH-2026-01056,2,2026,Tamil Nadu,Salem,Rural,Female,6,Never Married,Below Primary,91.0,Attending Educational Institution,0,0,No,ENUM-102,2026-03-07,False,Normal
+PLFS-2026-00226,HH-2026-01056,3,2026,Tamil Nadu,Coimbatore,Rural,Female,26,Currently Married,Primary,11.0,Self-Employed (Own Account Worker),46,4209,No,ENUM-107,2026-09-10,False,Normal
+PLFS-2026-00227,HH-2026-01056,4,2026,Tamil Nadu,Coimbatore,Urban,Female,43,Currently Married,Primary,91.0,Attending Educational Institution,0,0,No,ENUM-104,2026-07-11,False,Normal
+PLFS-2026-00228,HH-2026-01057,1,2026,Maharashtra,Mumbai,Rural,Male,38,Never Married,Below Primary,41.0,Casual Labour in Public Works,46,6700,No,ENUM-114,2026-07-01,False,Normal
+PLFS-2026-00229,HH-2026-01057,2,2026,Tamil Nadu,Coimbatore,Rural,Male,47,Currently Married,Illiterate,21.0,Unpaid Family Helper,0,0,No,ENUM-113,2026-08-19,False,Normal
+PLFS-2026-00230,HH-2026-01057,3,2026,Tamil Nadu,Madurai,Rural,Female,20,Currently Married,Middle,31.0,Regular Salaried/Wage Employee,58,36539,Hybrid Remote,ENUM-123,2026-06-15,False,Normal
+PLFS-2026-00231,HH-2026-01057,4,2026,Delhi,East Delhi,Rural,Female,16,Never Married,Middle,11.0,Self-Employed (Own Account Worker),31,14717,No,ENUM-112,2026-01-30,False,Normal
+PLFS-2026-00232,HH-2026-01058,1,2026,Uttar Pradesh,Agra,Rural,Female,30,Currently Married,Middle,31.0,Regular Salaried/Wage Employee,57,8239,Hybrid Remote,ENUM-119,2026-01-19,False,Normal
+PLFS-2026-00233,HH-2026-01058,2,2026,Karnataka,Mangaluru,Urban,Male,31,Currently Married,Middle,31.0,Regular Salaried/Wage Employee,54,19834,No,ENUM-108,2026-03-18,False,Normal
+PLFS-2026-00234,HH-2026-01058,3,2026,Karnataka,Hubballi,Urban,Female,21,Currently Married,Middle,92.0,Attending Domestic Duties,40,20000,No,ENUM-901,2026-04-22,True,enumerator_digit_preference
+PLFS-2026-00235,HH-2026-01058,4,2026,Maharashtra,Mumbai,Urban,Male,20,Widowed,Higher Secondary,11.0,Self-Employed (Own Account Worker),45,14326,No,ENUM-118,2026-08-21,False,Normal
+PLFS-2026-00236,HH-2026-01059,1,2026,Uttar Pradesh,Agra,Urban,Female,31,Currently Married,Secondary,11.0,Self-Employed (Own Account Worker),47,32541,No,ENUM-115,2026-03-23,False,Normal
+PLFS-2026-00237,HH-2026-01059,2,2026,Karnataka,Hubballi,Rural,Female,11,Never Married,Illiterate,91.0,Attending Educational Institution,0,0,No,ENUM-121,2026-01-07,False,Normal
+PLFS-2026-00238,HH-2026-01059,3,2026,Karnataka,Hubballi,Rural,Male,55,Never Married,Illiterate,81.0,Unemployed (Seeking/Available for Work),0,0,No,ENUM-123,2026-04-14,False,Normal
+PLFS-2026-00239,HH-2026-01059,4,2026,Uttar Pradesh,Kanpur,Rural,Female,32,Never Married,Secondary,81.0,Unemployed (Seeking/Available for Work),144,0,No,ENUM-123,2026-01-12,True,statistical_impossible_hours
+PLFS-2026-00240,HH-2026-01060,1,2026,Maharashtra,Nagpur,Urban,Male,14,Never Married,Secondary,91.0,Attending Educational Institution,0,0,No,ENUM-106,2026-10-07,False,Normal
+PLFS-2026-00241,HH-2026-01060,2,2026,Tamil Nadu,Salem,Rural,Male,54,Currently Married,Illiterate,11.0,Self-Employed (Own Account Worker),31,7887,No,ENUM-105,2026-05-29,False,Normal
+PLFS-2026-00242,HH-2026-01060,3,2026,Maharashtra,Pune,Rural,Male,60,Currently Married,Higher Secondary,31.0,Regular Salaried/Wage Employee,37,39641,Hybrid Remote,ENUM-110,2026-01-02,False,Normal
+PLFS-2026-00243,HH-2026-01060,4,2026,Delhi,South Delhi,Urban,Female,40,Widowed,Diploma/Certificate,11.0,Self-Employed (Own Account Worker),170,26117,No,ENUM-105,2026-07-25,True,statistical_impossible_hours
+PLFS-2026-00244,HH-2026-01061,1,2026,Uttar Pradesh,Lucknow,Rural,Female,19,Currently Married,Graduate,11.0,Self-Employed (Own Account Worker),52,22208,No,ENUM-121,2026-09-23,False,Normal
+PLFS-2026-00245,HH-2026-01061,2,2026,Karnataka,Hubballi,Rural,Male,41,Currently Married,Primary,11.0,Self-Employed (Own Account Worker),62,57851,No,ENUM-109,2026-02-03,False,Normal
+PLFS-2026-00246,HH-2026-01061,3,2026,Maharashtra,Nashik,Urban,Female,76,Divorced/Separated,Below Primary,97.0,"Others (Disabled, Elderly, etc.)",0,0,No,ENUM-122,2026-06-06,False,Normal
+PLFS-2026-00247,HH-2026-01061,4,2026,Tamil Nadu,Chennai,Rural,Male,16,Never Married,Middle,31.0,Regular Salaried/Wage Employee,26,12360,No,ENUM-119,2026-02-03,False,Normal
+PLFS-2026-00248,HH-2026-01062,1,2026,Tamil Nadu,Coimbatore,Rural,Male,60,Widowed,Below Primary,11.0,Self-Employed (Own Account Worker),40,20000,No,ENUM-901,2026-05-01,True,enumerator_digit_preference
+PLFS-2026-00249,HH-2026-01062,2,2026,Karnataka,Bengaluru,Urban,Female,32,Never Married,Illiterate,31.0,Regular Salaried/Wage Employee,37,29469,No,ENUM-121,2026-09-24,False,Normal
+PLFS-2026-00250,HH-2026-01062,3,2026,Delhi,South Delhi,Urban,Female,27,Divorced/Separated,Below Primary,11.0,Self-Employed (Own Account Worker),53,25651,No,ENUM-111,2026-08-05,False,Normal
+PLFS-2026-00251,HH-2026-01062,4,2026,Delhi,North Delhi,Rural,Male,39,Currently Married,Secondary,31.0,Regular Salaried/Wage Employee,32,12585,No,ENUM-116,2026-05-29,False,Normal
+PLFS-2026-00252,HH-2026-01063,1,2026,Karnataka,Mangaluru,Rural,Female,38,Currently Married,Higher Secondary,31.0,Regular Salaried/Wage Employee,66,12645,No,ENUM-114,2026-10-18,False,Normal
+PLFS-2026-00253,HH-2026-01063,2,2026,Delhi,East Delhi,Urban,Female,18,Currently Married,Middle,11.0,Self-Employed (Own Account Worker),44,11467,No,ENUM-121,2026-08-30,False,Normal
+PLFS-2026-00254,HH-2026-01063,3,2026,Maharashtra,Pune,Urban,Female,47,Currently Married,Secondary,51.0,Casual Labour in Other Works,56,5476,No,ENUM-123,2026-05-07,False,Normal
+PLFS-2026-00255,HH-2026-01063,4,2026,Uttar Pradesh,Kanpur,Rural,Female,45,Never Married,Graduate,91.0,Attending Educational Institution,0,0,No,ENUM-105,2026-02-18,False,Normal
+PLFS-2026-00256,HH-2026-01064,1,2026,Delhi,Central Delhi,Urban,Female,49,Divorced/Separated,Primary,11.0,Self-Employed (Own Account Worker),50,17926,No,ENUM-106,2026-04-13,False,Normal
+PLFS-2026-00257,HH-2026-01064,2,2026,Maharashtra,Pune,Urban,Male,26,Currently Married,Below Primary,31.0,Regular Salaried/Wage Employee,49,19033,No,ENUM-108,2026-02-20,False,Normal
+PLFS-2026-00258,HH-2026-01064,3,2026,Uttar Pradesh,Kanpur,Rural,Female,52,Never Married,Primary,21.0,Unpaid Family Helper,0,0,No,ENUM-116,2026-09-27,False,Normal
+PLFS-2026-00259,HH-2026-01064,4,2026,Karnataka,Hubballi,Rural,Male,17,Never Married,Secondary,11.0,Self-Employed (Own Account Worker),42,4703,No,ENUM-102,2026-09-10,False,Normal
+PLFS-2026-00260,HH-2026-01065,1,2026,Delhi,Central Delhi,Rural,Female,21,Currently Married,Middle,12.0,Employer,64,64583,No,ENUM-115,2026-01-14,False,Normal
+PLFS-2026-00261,HH-2026-01065,2,2026,Delhi,Central Delhi,Rural,Male,43,Never Married,Higher Secondary,31.0,Regular Salaried/Wage Employee,32,14435,No,ENUM-117,2026-08-25,False,Normal
+PLFS-2026-00262,HH-2026-01065,3,2026,Karnataka,Bengaluru,Urban,Male,70,Currently Married,Graduate,97.0,"Others (Disabled, Elderly, etc.)",40,20000,No,ENUM-901,2026-01-16,True,enumerator_digit_preference
+PLFS-2026-00263,HH-2026-01065,4,2026,Maharashtra,Pune,Urban,Female,67,Currently Married,Illiterate,97.0,"Others (Disabled, Elderly, etc.)",170,0,No,ENUM-118,2026-10-02,True,statistical_impossible_hours
+PLFS-2026-00264,HH-2026-01066,1,2026,Uttar Pradesh,Varanasi,Urban,Male,33,Currently Married,Higher Secondary,41.0,Casual Labour in Public Works,53,8083,No,ENUM-103,2026-07-26,False,Normal
+PLFS-2026-00265,HH-2026-01066,2,2026,Delhi,South Delhi,Urban,Male,25,Currently Married,Below Primary,31.0,Regular Salaried/Wage Employee,47,44090,No,ENUM-116,2026-01-21,False,Normal
+PLFS-2026-00266,HH-2026-01066,3,2026,Uttar Pradesh,Kanpur,Urban,Male,51,Never Married,Graduate,31.0,Regular Salaried/Wage Employee,40,25000,Hybrid Remote,ENUM-901,2026-07-26,True,enumerator_digit_preference
+PLFS-2026-00267,HH-2026-01066,4,2026,Uttar Pradesh,Varanasi,Rural,Male,43,Never Married,Middle,51.0,Casual Labour in Other Works,58,11439,No,ENUM-112,2026-05-19,False,Normal
+PLFS-2026-00268,HH-2026-01067,1,2026,Karnataka,Bengaluru,Urban,Male,38,Currently Married,Middle,31.0,Regular Salaried/Wage Employee,42,10867,Hybrid Remote,ENUM-106,2026-09-29,False,Normal
+PLFS-2026-00269,HH-2026-01067,2,2026,Delhi,North Delhi,Urban,Male,23,Never Married,Illiterate,41.0,Casual Labour in Public Works,38,8054,No,ENUM-116,2026-09-02,False,Normal
+PLFS-2026-00270,HH-2026-01067,3,2026,Delhi,Central Delhi,Urban,Female,69,Currently Married,Post Graduate & Above,,MISSING,0,0,No,ENUM-119,2026-08-23,True,existential_missing_activity
+PLFS-2026-00271,HH-2026-01067,4,2026,Uttar Pradesh,Kanpur,Urban,Male,44,Currently Married,Higher Secondary,41.0,Casual Labour in Public Works,41,7825,No,ENUM-124,2026-05-04,False,Normal
+PLFS-2026-00272,HH-2026-01068,1,2026,Uttar Pradesh,Lucknow,Rural,Male,2,Never Married,Illiterate,91.0,Attending Educational Institution,0,0,No,ENUM-104,2026-07-18,False,Normal
+PLFS-2026-00273,HH-2026-01068,2,2026,Maharashtra,Nashik,Urban,Male,45,Divorced/Separated,Secondary,31.0,Regular Salaried/Wage Employee,31,6059,No,ENUM-110,2026-10-06,False,Normal
+PLFS-2026-00274,HH-2026-01068,3,2026,Tamil Nadu,Chennai,Urban,Male,32,Divorced/Separated,Primary,81.0,Unemployed (Seeking/Available for Work),0,0,No,ENUM-120,2026-07-15,False,Normal
+PLFS-2026-00275,HH-2026-01068,4,2026,Delhi,North Delhi,Urban,Male,59,Currently Married,Below Primary,11.0,Self-Employed (Own Account Worker),43,20039,No,ENUM-122,2026-10-20,False,Normal
+PLFS-2026-00276,HH-2026-01069,1,2026,Maharashtra,Pune,Urban,Female,51,Currently Married,Higher Secondary,11.0,Self-Employed (Own Account Worker),40,41313,No,ENUM-117,2026-05-06,False,Normal
+PLFS-2026-00277,HH-2026-01069,2,2026,Uttar Pradesh,Kanpur,Urban,Female,24,Currently Married,Higher Secondary,31.0,Regular Salaried/Wage Employee,56,10332,No,ENUM-106,2026-08-06,False,Normal
+PLFS-2026-00278,HH-2026-01069,3,2026,Karnataka,Hubballi,Urban,Female,43,Currently Married,Middle,31.0,Regular Salaried/Wage Employee,167,19003,Hybrid Remote,ENUM-102,2026-06-07,True,statistical_impossible_hours
+PLFS-2026-00279,HH-2026-01069,4,2026,Tamil Nadu,Madurai,Urban,Male,47,Currently Married,Post Graduate & Above,21.0,Unpaid Family Helper,0,0,No,ENUM-103,2026-03-16,False,Normal
+PLFS-2026-00280,HH-2026-01070,1,2026,Uttar Pradesh,Agra,Rural,Female,26,Currently Married,Illiterate,12.0,Employer,60,5546,No,ENUM-118,2026-05-07,False,Normal
+PLFS-2026-00281,HH-2026-01070,2,2026,Tamil Nadu,Madurai,Rural,Male,83,Currently Married,Primary,97.0,"Others (Disabled, Elderly, etc.)",40,20000,No,ENUM-901,2026-07-27,True,enumerator_digit_preference
+PLFS-2026-00282,HH-2026-01070,3,2026,Uttar Pradesh,Agra,Rural,Female,22,Currently Married,Secondary,31.0,Regular Salaried/Wage Employee,44,8337,Hybrid Remote,ENUM-110,2026-03-25,False,Normal
+PLFS-2026-00283,HH-2026-01070,4,2026,Tamil Nadu,Coimbatore,Urban,Male,39,Currently Married,Middle,21.0,Unpaid Family Helper,0,0,No,ENUM-121,2026-06-26,False,Normal
+PLFS-2026-00284,HH-2026-01071,1,2026,Uttar Pradesh,Varanasi,Rural,Male,31,Currently Married,Higher Secondary,41.0,Casual Labour in Public Works,49,7194,No,ENUM-105,2026-08-27,False,Normal
+PLFS-2026-00285,HH-2026-01071,2,2026,Uttar Pradesh,Kanpur,Rural,Female,40,Currently Married,Below Primary,21.0,Unpaid Family Helper,0,0,No,ENUM-107,2026-06-02,False,Normal
+PLFS-2026-00286,HH-2026-01071,3,2026,Delhi,Central Delhi,Urban,Male,31,Currently Married,Illiterate,11.0,Self-Employed (Own Account Worker),43,20117,No,ENUM-115,2026-01-10,False,Normal
+PLFS-2026-00287,HH-2026-01071,4,2026,Uttar Pradesh,Agra,Urban,Female,53,Currently Married,Illiterate,92.0,Attending Domestic Duties,0,0,No,ENUM-105,2026-08-10,False,Normal
+PLFS-2026-00288,HH-2026-01072,1,2026,Karnataka,Bengaluru,Rural,Female,37,Currently Married,Below Primary,12.0,Employer,45,10750,No,ENUM-111,2026-05-14,False,Normal
+PLFS-2026-00289,HH-2026-01072,2,2026,Tamil Nadu,Madurai,Urban,Female,37,Currently Married,Illiterate,51.0,Casual Labour in Other Works,26,7091,No,ENUM-116,2026-02-08,False,Normal
+PLFS-2026-00290,HH-2026-01072,3,2026,Karnataka,Mysuru,Rural,Male,32,Currently Married,Higher Secondary,51.0,Casual Labour in Other Works,30,6760,No,ENUM-108,2026-08-27,False,Normal
+PLFS-2026-00291,HH-2026-01072,4,2026,Karnataka,Mysuru,Urban,Male,41,Currently Married,Illiterate,92.0,Attending Domestic Duties,0,0,No,ENUM-108,2026-09-30,False,Normal
+PLFS-2026-00292,HH-2026-01073,1,2026,Maharashtra,Mumbai,Urban,Female,28,Never Married,Diploma/Certificate,31.0,Regular Salaried/Wage Employee,40,20000,No,ENUM-901,2026-08-25,True,enumerator_digit_preference
+PLFS-2026-00293,HH-2026-01073,2,2026,Uttar Pradesh,Kanpur,Rural,Female,22,Never Married,Higher Secondary,41.0,Casual Labour in Public Works,45,9353,No,ENUM-112,2026-01-17,False,Normal
+PLFS-2026-00294,HH-2026-01073,3,2026,Tamil Nadu,Madurai,Rural,Male,10,Never Married,Illiterate,91.0,Attending Educational Institution,40,20000,No,ENUM-901,2026-06-07,True,enumerator_digit_preference
+PLFS-2026-00295,HH-2026-01073,4,2026,Tamil Nadu,Coimbatore,Urban,Female,8,Never Married,Primary,31.0,Regular Salaried/Wage Employee,55,65000,No,ENUM-111,2026-09-02,True,referential_age_child_earner
+PLFS-2026-00296,HH-2026-01074,1,2026,Karnataka,Bengaluru,Rural,Male,19,Never Married,Illiterate,,MISSING,37,6837,No,ENUM-115,2026-01-07,True,existential_missing_activity
+PLFS-2026-00297,HH-2026-01074,2,2026,Delhi,East Delhi,Urban,Male,9,Never Married,Below Primary,91.0,Attending Educational Institution,0,0,No,ENUM-112,2026-09-20,False,Normal
+PLFS-2026-00298,HH-2026-01074,3,2026,Delhi,Central Delhi,Urban,Female,22,Currently Married,Primary,97.0,"Others (Disabled, Elderly, etc.)",177,0,No,ENUM-106,2026-04-28,True,statistical_impossible_hours
+PLFS-2026-00299,HH-2026-01074,4,2026,Uttar Pradesh,Kanpur,Urban,Female,46,Never Married,Below Primary,21.0,Unpaid Family Helper,0,0,No,ENUM-111,2026-03-29,False,Normal
+PLFS-2026-00300,HH-2026-01075,1,2026,Tamil Nadu,Madurai,Urban,Male,41,Currently Married,Secondary,51.0,Casual Labour in Other Works,51,7050,No,ENUM-111,2026-05-14,False,Normal
+PLFS-2026-00301,HH-2026-01075,2,2026,Karnataka,Mangaluru,Rural,Male,2,Never Married,Illiterate,91.0,Attending Educational Institution,0,0,No,ENUM-114,2026-06-07,False,Normal
+PLFS-2026-00302,HH-2026-01075,3,2026,Karnataka,Bengaluru,Urban,Male,40,Widowed,Primary,31.0,Regular Salaried/Wage Employee,31,21035,No,ENUM-101,2026-07-05,False,Normal
+PLFS-2026-00303,HH-2026-01075,4,2026,Uttar Pradesh,Kanpur,Urban,Female,16,Never Married,Secondary,51.0,Casual Labour in Other Works,38,12410,No,ENUM-110,2026-02-09,False,Normal
+PLFS-2026-00304,HH-2026-01076,1,2026,Uttar Pradesh,Varanasi,Urban,Male,32,Widowed,Secondary,31.0,Regular Salaried/Wage Employee,42,27532,No,ENUM-124,2026-08-31,False,Normal
+PLFS-2026-00305,HH-2026-01076,2,2026,Delhi,North Delhi,Rural,Female,45,Currently Married,Primary,12.0,Employer,27,71025,No,ENUM-124,2026-04-07,False,Normal
+PLFS-2026-00306,HH-2026-01076,3,2026,Karnataka,Mangaluru,Urban,Female,51,Currently Married,Higher Secondary,31.0,Regular Salaried/Wage Employee,40,17053,No,ENUM-114,2026-06-16,False,Normal
+PLFS-2026-00307,HH-2026-01076,4,2026,Karnataka,Hubballi,Rural,Female,72,Currently Married,Secondary,97.0,"Others (Disabled, Elderly, etc.)",0,0,No,ENUM-108,2026-04-25,False,Normal
+PLFS-2026-00308,HH-2026-01077,1,2026,Maharashtra,Nashik,Urban,Female,13,Never Married,Illiterate,91.0,Attending Educational Institution,0,0,No,ENUM-124,2026-02-28,False,Normal
+PLFS-2026-00309,HH-2026-01077,2,2026,Uttar Pradesh,Kanpur,Rural,Male,2,Never Married,Illiterate,91.0,Attending Educational Institution,0,0,No,ENUM-112,2026-07-08,False,Normal
+PLFS-2026-00310,HH-2026-01077,3,2026,Karnataka,Bengaluru,Rural,Female,16,Never Married,Middle,51.0,Casual Labour in Other Works,44,4978,No,ENUM-103,2026-10-21,False,Normal
+PLFS-2026-00311,HH-2026-01077,4,2026,Maharashtra,Pune,Urban,Female,80,Widowed,Illiterate,97.0,"Others (Disabled, Elderly, etc.)",0,0,No,ENUM-117,2026-09-07,False,Normal
+PLFS-2026-00312,HH-2026-01078,1,2026,Uttar Pradesh,Agra,Rural,Male,49,Currently Married,Secondary,91.0,Attending Educational Institution,0,0,No,ENUM-118,2026-05-31,False,Normal
+PLFS-2026-00313,HH-2026-01078,2,2026,Uttar Pradesh,Kanpur,Urban,Female,22,Never Married,Below Primary,51.0,Casual Labour in Other Works,42,8202,No,ENUM-118,2026-10-21,False,Normal
+PLFS-2026-00314,HH-2026-01078,3,2026,Uttar Pradesh,Kanpur,Rural,Male,56,Currently Married,Primary,31.0,Regular Salaried/Wage Employee,36,31271,Full Remote,ENUM-117,2026-04-21,False,Normal
+PLFS-2026-00315,HH-2026-01078,4,2026,Uttar Pradesh,Varanasi,Urban,Male,38,Never Married,Secondary,31.0,Regular Salaried/Wage Employee,38,15065,No,ENUM-121,2026-07-30,False,Normal
+PLFS-2026-00316,HH-2026-01079,1,2026,Karnataka,Hubballi,Urban,Female,15,Never Married,Middle,81.0,Unemployed (Seeking/Available for Work),0,0,No,ENUM-107,2026-10-08,False,Normal
+PLFS-2026-00317,HH-2026-01079,2,2026,Delhi,North Delhi,Urban,Female,47,Currently Married,Illiterate,21.0,Unpaid Family Helper,0,0,No,ENUM-106,2026-08-17,False,Normal
+PLFS-2026-00318,HH-2026-01079,3,2026,Uttar Pradesh,Varanasi,Urban,Female,11,Never Married,Post Graduate & Above,91.0,Attending Educational Institution,0,0,No,ENUM-112,2026-08-03,True,referential_age_postgrad
+PLFS-2026-00319,HH-2026-01079,4,2026,Karnataka,Bengaluru,Urban,Male,43,Currently Married,Illiterate,11.0,Self-Employed (Own Account Worker),40,20000,No,ENUM-901,2026-04-15,True,enumerator_digit_preference
+PLFS-2026-00320,HH-2026-01080,1,2026,Karnataka,Mangaluru,Urban,Male,24,Divorced/Separated,Primary,31.0,Regular Salaried/Wage Employee,48,28527,No,ENUM-112,2026-06-02,False,Normal
+PLFS-2026-00321,HH-2026-01080,2,2026,Karnataka,Mangaluru,Rural,Male,26,Currently Married,Secondary,51.0,Casual Labour in Other Works,42,5701,No,ENUM-124,2026-07-07,False,Normal
+PLFS-2026-00322,HH-2026-01080,3,2026,Tamil Nadu,Coimbatore,Urban,Male,48,Currently Married,Illiterate,31.0,Regular Salaried/Wage Employee,48,27727,No,ENUM-122,2026-09-26,False,Normal
+PLFS-2026-00323,HH-2026-01080,4,2026,Uttar Pradesh,Kanpur,Urban,Male,29,Never Married,Illiterate,11.0,Self-Employed (Own Account Worker),42,22909,No,ENUM-119,2026-05-28,False,Normal
+PLFS-2026-00324,HH-2026-01081,1,2026,Maharashtra,Nagpur,Rural,Female,51,Currently Married,Middle,51.0,Casual Labour in Other Works,42,4660,No,ENUM-106,2026-08-10,False,Normal
+PLFS-2026-00325,HH-2026-01081,2,2026,Karnataka,Mangaluru,Rural,Female,11,Never Married,Illiterate,91.0,Attending Educational Institution,0,0,No,ENUM-102,2026-10-28,False,Normal
+PLFS-2026-00326,HH-2026-01081,3,2026,Delhi,South Delhi,Urban,Female,20,Never Married,Secondary,31.0,Regular Salaried/Wage Employee,41,6748,No,ENUM-108,2026-08-05,False,Normal
+PLFS-2026-00327,HH-2026-01081,4,2026,Uttar Pradesh,Agra,Rural,Female,62,Currently Married,Illiterate,51.0,Casual Labour in Other Works,26,6068,No,ENUM-102,2026-02-06,False,Normal
+PLFS-2026-00328,HH-2026-01082,1,2026,Maharashtra,Pune,Urban,Female,58,Never Married,Illiterate,11.0,Self-Employed (Own Account Worker),28,74202,No,ENUM-103,2026-03-23,False,Normal
+PLFS-2026-00329,HH-2026-01082,2,2026,Uttar Pradesh,Lucknow,Urban,Female,2,Never Married,Illiterate,91.0,Attending Educational Institution,0,0,No,ENUM-120,2026-09-22,False,Normal
+PLFS-2026-00330,HH-2026-01082,3,2026,Maharashtra,Mumbai,Urban,Female,10,Never Married,Middle,91.0,Attending Educational Institution,0,0,No,ENUM-107,2026-03-23,False,Normal
+PLFS-2026-00331,HH-2026-01082,4,2026,Delhi,South Delhi,Urban,Female,61,Currently Married,Primary,31.0,Regular Salaried/Wage Employee,51,36772,No,ENUM-122,2026-04-13,False,Normal
+PLFS-2026-00332,HH-2026-01083,1,2026,Tamil Nadu,Salem,Urban,Male,51,Currently Married,Illiterate,31.0,Regular Salaried/Wage Employee,36,30852,Hybrid Remote,ENUM-116,2026-08-25,False,Normal
+PLFS-2026-00333,HH-2026-01083,2,2026,Maharashtra,Nagpur,Urban,Female,31,Currently Married,Middle,51.0,Casual Labour in Other Works,46,7517,No,ENUM-102,2026-04-14,False,Normal
+PLFS-2026-00334,HH-2026-01083,3,2026,Delhi,South Delhi,Rural,Male,69,Currently Married,Secondary,11.0,Self-Employed (Own Account Worker),17,6365,No,ENUM-110,2026-01-12,False,Normal
+PLFS-2026-00335,HH-2026-01083,4,2026,Uttar Pradesh,Lucknow,Rural,Female,34,Never Married,Below Primary,92.0,Attending Domestic Duties,0,0,No,ENUM-123,2026-06-09,False,Normal
+PLFS-2026-00336,HH-2026-01084,1,2026,Maharashtra,Nagpur,Rural,Male,51,Never Married,Secondary,92.0,Attending Domestic Duties,0,0,No,ENUM-123,2026-01-26,False,Normal
+PLFS-2026-00337,HH-2026-01084,2,2026,Uttar Pradesh,Lucknow,Rural,Female,30,Currently Married,Middle,11.0,Self-Employed (Own Account Worker),41,17192,No,ENUM-110,2026-03-06,False,Normal
+PLFS-2026-00338,HH-2026-01084,3,2026,Delhi,Central Delhi,Urban,Male,24,Never Married,Higher Secondary,31.0,Regular Salaried/Wage Employee,57,16337,No,ENUM-106,2026-02-03,False,Normal
+PLFS-2026-00339,HH-2026-01084,4,2026,Uttar Pradesh,Kanpur,Urban,Male,32,Widowed,Secondary,91.0,Attending Educational Institution,0,0,No,ENUM-107,2026-04-06,False,Normal
+PLFS-2026-00340,HH-2026-01085,1,2026,Maharashtra,Nashik,Urban,Female,43,Currently Married,Higher Secondary,21.0,Unpaid Family Helper,0,0,No,ENUM-116,2026-01-13,False,Normal
+PLFS-2026-00341,HH-2026-01085,2,2026,Tamil Nadu,Coimbatore,Urban,Male,55,Never Married,Illiterate,11.0,Self-Employed (Own Account Worker),40,8671,No,ENUM-102,2026-06-10,False,Normal
+PLFS-2026-00342,HH-2026-01085,3,2026,Delhi,North Delhi,Urban,Male,58,Currently Married,Secondary,31.0,Regular Salaried/Wage Employee,36,12825,No,ENUM-119,2026-04-29,False,Normal
+PLFS-2026-00343,HH-2026-01085,4,2026,Tamil Nadu,Madurai,Rural,Male,34,Currently Married,Graduate,81.0,Unemployed (Seeking/Available for Work),0,0,No,ENUM-106,2026-02-24,False,Normal
+PLFS-2026-00344,HH-2026-01086,1,2026,Maharashtra,Pune,Rural,Female,5,Never Married,Illiterate,91.0,Attending Educational Institution,0,0,No,ENUM-109,2026-09-01,False,Normal
+PLFS-2026-00345,HH-2026-01086,2,2026,Karnataka,Hubballi,Urban,Female,55,Currently Married,Illiterate,31.0,Regular Salaried/Wage Employee,50,14464,Hybrid Remote,ENUM-110,2026-06-23,False,Normal
+PLFS-2026-00346,HH-2026-01086,3,2026,Tamil Nadu,Coimbatore,Urban,Male,14,Never Married,Middle,12.0,Employer,50,5796,No,ENUM-113,2026-01-04,False,Normal
+PLFS-2026-00347,HH-2026-01086,4,2026,Tamil Nadu,Chennai,Urban,Female,32,Currently Married,Below Primary,91.0,Attending Educational Institution,0,0,No,ENUM-107,2026-01-29,False,Normal
+PLFS-2026-00348,HH-2026-01087,1,2026,Karnataka,Bengaluru,Urban,Female,2,Never Married,Illiterate,91.0,Attending Educational Institution,0,0,No,ENUM-102,2026-10-12,False,Normal
+PLFS-2026-00349,HH-2026-01087,2,2026,Delhi,South Delhi,Urban,Female,14,Never Married,Higher Secondary,31.0,Regular Salaried/Wage Employee,42,14257,Hybrid Remote,ENUM-112,2026-01-16,False,Normal
+PLFS-2026-00350,HH-2026-01087,3,2026,Delhi,East Delhi,Rural,Male,48,Currently Married,Illiterate,21.0,Unpaid Family Helper,0,0,No,ENUM-105,2026-02-17,False,Normal
+PLFS-2026-00351,HH-2026-01087,4,2026,Uttar Pradesh,Varanasi,Urban,Male,26,Currently Married,Secondary,31.0,Regular Salaried/Wage Employee,34,20765,No,ENUM-103,2026-01-23,False,Normal
+PLFS-2026-00352,HH-2026-01088,1,2026,Delhi,East Delhi,Rural,Male,32,Currently Married,Higher Secondary,12.0,Employer,32,25109,No,ENUM-108,2026-03-05,False,Normal
+PLFS-2026-00353,HH-2026-01088,2,2026,Uttar Pradesh,Lucknow,Rural,Female,54,Never Married,Illiterate,81.0,Unemployed (Seeking/Available for Work),0,0,No,ENUM-110,2026-09-30,False,Normal
+PLFS-2026-00354,HH-2026-01088,3,2026,Tamil Nadu,Coimbatore,Rural,Male,18,Currently Married,Illiterate,81.0,Unemployed (Seeking/Available for Work),0,0,No,ENUM-113,2026-02-21,False,Normal
+PLFS-2026-00355,HH-2026-01088,4,2026,Uttar Pradesh,Lucknow,Rural,Female,53,Currently Married,Primary,11.0,Self-Employed (Own Account Worker),37,6986,No,ENUM-124,2026-08-28,False,Normal
+PLFS-2026-00356,HH-2026-01089,1,2026,Delhi,North Delhi,Rural,Transgender,40,Currently Married,Illiterate,81.0,Unemployed (Seeking/Available for Work),0,0,No,ENUM-113,2026-03-05,False,Normal
+PLFS-2026-00357,HH-2026-01089,2,2026,Tamil Nadu,Salem,Rural,Male,36,Currently Married,Illiterate,92.0,Attending Domestic Duties,0,0,No,ENUM-113,2026-04-12,False,Normal
+PLFS-2026-00358,HH-2026-01089,3,2026,Uttar Pradesh,Agra,Urban,Male,30,Widowed,Primary,11.0,Self-Employed (Own Account Worker),40,6174,No,ENUM-118,2026-07-20,False,Normal
+PLFS-2026-00359,HH-2026-01089,4,2026,Delhi,Central Delhi,Urban,Male,58,Currently Married,Secondary,,MISSING,46,6370,No,ENUM-107,2026-04-27,True,existential_missing_activity
+PLFS-2026-00360,HH-2026-01090,1,2026,Uttar Pradesh,Varanasi,Rural,Male,11,Never Married,Post Graduate & Above,91.0,Attending Educational Institution,0,0,No,ENUM-108,2026-09-13,True,referential_age_postgrad
+PLFS-2026-00361,HH-2026-01090,2,2026,Maharashtra,Mumbai,Urban,Female,29,Currently Married,Secondary,31.0,Regular Salaried/Wage Employee,36,10199,No,ENUM-124,2026-10-12,False,Normal
+PLFS-2026-00362,HH-2026-01090,3,2026,Delhi,East Delhi,Rural,Female,46,Never Married,Primary,51.0,Casual Labour in Other Works,34,7090,No,ENUM-110,2026-03-31,False,Normal
+PLFS-2026-00363,HH-2026-01090,4,2026,Uttar Pradesh,Varanasi,Rural,Male,54,Widowed,Primary,21.0,Unpaid Family Helper,0,0,No,ENUM-115,2026-02-21,False,Normal
+PLFS-2026-00364,HH-2026-01091,1,2026,Karnataka,Bengaluru,Urban,Female,19,Never Married,Graduate,21.0,Unpaid Family Helper,0,0,No,ENUM-122,2026-10-17,False,Normal
+PLFS-2026-00365,HH-2026-01091,2,2026,Karnataka,Mysuru,Rural,Female,57,Currently Married,Diploma/Certificate,31.0,Regular Salaried/Wage Employee,21,21912,No,ENUM-109,2026-02-21,False,Normal
+PLFS-2026-00366,HH-2026-01091,3,2026,Delhi,East Delhi,Urban,Transgender,47,Currently Married,Illiterate,11.0,Self-Employed (Own Account Worker),48,5373,No,ENUM-104,2026-08-01,False,Normal
+PLFS-2026-00367,HH-2026-01091,4,2026,Maharashtra,Nashik,Rural,Female,27,Never Married,Secondary,51.0,Casual Labour in Other Works,43,8100,No,ENUM-102,2026-03-07,False,Normal
+PLFS-2026-00368,HH-2026-01092,1,2026,Tamil Nadu,Coimbatore,Rural,Female,30,Divorced/Separated,Middle,92.0,Attending Domestic Duties,0,0,No,ENUM-113,2026-06-30,False,Normal
+PLFS-2026-00369,HH-2026-01092,2,2026,Maharashtra,Mumbai,Rural,Male,8,Never Married,Middle,91.0,Attending Educational Institution,0,0,No,ENUM-105,2026-08-23,False,Normal
+PLFS-2026-00370,HH-2026-01092,3,2026,Uttar Pradesh,Kanpur,Urban,Male,56,Currently Married,Higher Secondary,31.0,Regular Salaried/Wage Employee,46,14698,Full Remote,ENUM-106,2026-01-16,False,Normal
+PLFS-2026-00371,HH-2026-01092,4,2026,Karnataka,Bengaluru,Rural,Female,2,Never Married,Illiterate,51.0,Casual Labour in Other Works,0,767368,No,ENUM-113,2026-05-23,True,statistical_casual_income_outlier
+PLFS-2026-00372,HH-2026-01093,1,2026,Delhi,East Delhi,Urban,Male,31,Widowed,Graduate,31.0,Regular Salaried/Wage Employee,57,23923,No,ENUM-103,2026-05-14,False,Normal
+PLFS-2026-00373,HH-2026-01093,2,2026,Maharashtra,Nagpur,Urban,Female,2,Never Married,Illiterate,91.0,Attending Educational Institution,0,0,No,ENUM-122,2026-09-08,False,Normal
+PLFS-2026-00374,HH-2026-01093,3,2026,Uttar Pradesh,Kanpur,Rural,Male,82,Currently Married,Illiterate,11.0,Self-Employed (Own Account Worker),3,8113,No,ENUM-121,2026-06-15,False,Normal
+PLFS-2026-00375,HH-2026-01093,4,2026,Karnataka,Hubballi,Rural,Female,37,Currently Married,Higher Secondary,11.0,Self-Employed (Own Account Worker),51,14589,No,ENUM-116,2026-02-18,False,Normal
+PLFS-2026-00376,HH-2026-01094,1,2026,Uttar Pradesh,Lucknow,Urban,Male,15,Never Married,Middle,11.0,Self-Employed (Own Account Worker),40,20000,No,ENUM-901,2026-09-20,True,enumerator_digit_preference
+PLFS-2026-00377,HH-2026-01094,2,2026,Delhi,North Delhi,Rural,Female,41,Currently Married,Secondary,31.0,Regular Salaried/Wage Employee,44,11443,Hybrid Remote,ENUM-102,2026-06-09,False,Normal
+PLFS-2026-00378,HH-2026-01094,3,2026,Uttar Pradesh,Lucknow,Rural,Female,85,Currently Married,Illiterate,97.0,"Others (Disabled, Elderly, etc.)",0,0,No,ENUM-108,2026-04-02,False,Normal
+PLFS-2026-00379,HH-2026-01094,4,2026,Uttar Pradesh,Kanpur,Rural,Female,41,Currently Married,Higher Secondary,11.0,Self-Employed (Own Account Worker),34,50504,No,ENUM-117,2026-08-01,False,Normal
+PLFS-2026-00380,HH-2026-01095,1,2026,Maharashtra,Pune,Rural,Female,66,Never Married,Illiterate,97.0,"Others (Disabled, Elderly, etc.)",0,0,No,ENUM-104,2026-03-02,False,Normal
+PLFS-2026-00381,HH-2026-01095,2,2026,Uttar Pradesh,Agra,Rural,Male,11,Never Married,Middle,91.0,Attending Educational Institution,0,0,No,ENUM-101,2026-04-08,False,Normal
+PLFS-2026-00382,HH-2026-01095,3,2026,Tamil Nadu,Salem,Urban,Female,43,Currently Married,Graduate,11.0,Self-Employed (Own Account Worker),35,6762,No,ENUM-120,2026-05-15,False,Normal
+PLFS-2026-00383,HH-2026-01095,4,2026,Karnataka,Bengaluru,Rural,Female,23,Currently Married,Middle,21.0,Unpaid Family Helper,0,0,No,ENUM-115,2026-03-03,False,Normal
+PLFS-2026-00384,HH-2026-01096,1,2026,Karnataka,Mangaluru,Rural,Female,54,Currently Married,Illiterate,51.0,Casual Labour in Other Works,46,8773,No,ENUM-107,2026-07-22,False,Normal
+PLFS-2026-00385,HH-2026-01096,2,2026,Maharashtra,Mumbai,Urban,Female,39,Currently Married,Primary,91.0,Attending Educational Institution,0,0,No,ENUM-113,2026-03-18,False,Normal
+PLFS-2026-00386,HH-2026-01096,3,2026,Uttar Pradesh,Lucknow,Rural,Female,39,Currently Married,Middle,11.0,Self-Employed (Own Account Worker),43,11691,No,ENUM-112,2026-09-12,False,Normal
+PLFS-2026-00387,HH-2026-01096,4,2026,Karnataka,Mysuru,Rural,Male,12,Never Married,Below Primary,91.0,Attending Educational Institution,0,0,No,ENUM-104,2026-08-04,False,Normal
+PLFS-2026-00388,HH-2026-01097,1,2026,Tamil Nadu,Coimbatore,Rural,Female,49,Currently Married,Below Primary,81.0,Unemployed (Seeking/Available for Work),0,0,No,ENUM-110,2026-09-28,False,Normal
+PLFS-2026-00389,HH-2026-01097,2,2026,Uttar Pradesh,Lucknow,Rural,Female,34,Currently Married,Middle,91.0,Attending Educational Institution,0,0,No,ENUM-103,2026-10-23,False,Normal
+PLFS-2026-00390,HH-2026-01097,3,2026,Delhi,South Delhi,Rural,Male,52,Currently Married,Post Graduate & Above,51.0,Casual Labour in Other Works,36,7109,No,ENUM-120,2026-03-17,False,Normal
+PLFS-2026-00391,HH-2026-01097,4,2026,Karnataka,Hubballi,Urban,Male,18,Never Married,Higher Secondary,81.0,Unemployed (Seeking/Available for Work),0,0,No,ENUM-105,2026-01-22,False,Normal
+PLFS-2026-00392,HH-2026-01098,1,2026,Karnataka,Bengaluru,Rural,Male,67,Currently Married,Illiterate,97.0,"Others (Disabled, Elderly, etc.)",0,0,No,ENUM-111,2026-10-11,False,Normal
+PLFS-2026-00393,HH-2026-01098,2,2026,Karnataka,Mangaluru,Urban,Male,52,Currently Married,Illiterate,91.0,Attending Educational Institution,0,0,No,ENUM-111,2026-03-18,False,Normal
+PLFS-2026-00394,HH-2026-01098,3,2026,Delhi,South Delhi,Rural,Female,47,Currently Married,Diploma/Certificate,91.0,Attending Educational Institution,0,0,No,ENUM-105,2026-06-07,False,Normal
+PLFS-2026-00395,HH-2026-01098,4,2026,Uttar Pradesh,Lucknow,Rural,Female,41,Never Married,Higher Secondary,11.0,Self-Employed (Own Account Worker),143,15004,No,ENUM-121,2026-10-28,True,statistical_impossible_hours
+PLFS-2026-00396,HH-2026-01099,1,2026,Delhi,East Delhi,Rural,Female,15,Never Married,Secondary,21.0,Unpaid Family Helper,0,0,No,ENUM-117,2026-10-08,False,Normal
+PLFS-2026-00397,HH-2026-01099,2,2026,Tamil Nadu,Coimbatore,Urban,Male,35,Currently Married,Below Primary,41.0,Casual Labour in Public Works,28,6930,No,ENUM-101,2026-08-23,False,Normal
+PLFS-2026-00398,HH-2026-01099,3,2026,Tamil Nadu,Madurai,Rural,Male,39,Currently Married,Illiterate,41.0,Casual Labour in Public Works,41,7230,No,ENUM-103,2026-04-01,False,Normal
+PLFS-2026-00399,HH-2026-01099,4,2026,Karnataka,Hubballi,Urban,Female,2,Never Married,Illiterate,91.0,Attending Educational Institution,0,0,No,ENUM-105,2026-01-11,False,Normal
+PLFS-2026-00400,HH-2026-01100,1,2026,Maharashtra,Nashik,Rural,Female,46,Widowed,Primary,91.0,Attending Educational Institution,0,0,No,ENUM-121,2026-10-09,False,Normal
+PLFS-2026-00401,HH-2026-01100,2,2026,Uttar Pradesh,Kanpur,Urban,Female,2,Never Married,Illiterate,91.0,Attending Educational Institution,0,0,No,ENUM-115,2026-08-12,False,Normal
+PLFS-2026-00402,HH-2026-01100,3,2026,Tamil Nadu,Chennai,Rural,Female,2,Never Married,Illiterate,,MISSING,0,0,No,ENUM-121,2026-02-23,True,existential_missing_activity
+PLFS-2026-00403,HH-2026-01100,4,2026,Karnataka,Mysuru,Urban,Female,58,Currently Married,Higher Secondary,31.0,Regular Salaried/Wage Employee,55,80152,Hybrid Remote,ENUM-102,2026-02-27,False,Normal
+PLFS-2026-00404,HH-2026-01101,1,2026,Maharashtra,Nagpur,Rural,Female,50,Currently Married,Illiterate,31.0,Regular Salaried/Wage Employee,40,26732,No,ENUM-101,2026-02-24,False,Normal
+PLFS-2026-00405,HH-2026-01101,2,2026,Maharashtra,Nashik,Rural,Male,19,Never Married,Graduate,11.0,Self-Employed (Own Account Worker),29,4435,No,ENUM-117,2026-09-24,False,Normal
+PLFS-2026-00406,HH-2026-01101,3,2026,Karnataka,Mysuru,Rural,Male,44,Currently Married,Primary,11.0,Self-Employed (Own Account Worker),31,5258,No,ENUM-108,2026-10-07,False,Normal
+PLFS-2026-00407,HH-2026-01101,4,2026,Delhi,Central Delhi,Urban,Female,69,Currently Married,Middle,11.0,Self-Employed (Own Account Worker),2,11997,No,ENUM-104,2026-03-30,False,Normal
+PLFS-2026-00408,HH-2026-01102,1,2026,Delhi,East Delhi,Urban,Male,13,Never Married,Below Primary,91.0,Attending Educational Institution,0,0,No,ENUM-124,2026-06-17,False,Normal
+PLFS-2026-00409,HH-2026-01102,2,2026,Tamil Nadu,Madurai,Rural,Female,40,Currently Married,Secondary,31.0,Regular Salaried/Wage Employee,13,16064,No,ENUM-118,2026-09-02,False,Normal
+PLFS-2026-00410,HH-2026-01102,3,2026,Uttar Pradesh,Agra,Rural,Female,27,Never Married,Secondary,41.0,Casual Labour in Public Works,27,11236,No,ENUM-107,2026-10-16,False,Normal
+PLFS-2026-00411,HH-2026-01102,4,2026,Karnataka,Hubballi,Urban,Male,36,Currently Married,Graduate,51.0,Casual Labour in Other Works,43,10265,No,ENUM-113,2026-05-02,False,Normal
+PLFS-2026-00412,HH-2026-01103,1,2026,Karnataka,Bengaluru,Urban,Female,32,Currently Married,Illiterate,11.0,Self-Employed (Own Account Worker),23,4886,No,ENUM-102,2026-07-28,False,Normal
+PLFS-2026-00413,HH-2026-01103,2,2026,Delhi,North Delhi,Rural,Female,36,Currently Married,Illiterate,92.0,Attending Domestic Duties,0,0,No,ENUM-104,2026-08-20,False,Normal
+PLFS-2026-00414,HH-2026-01103,3,2026,Tamil Nadu,Salem,Urban,Male,44,Currently Married,Secondary,41.0,Casual Labour in Public Works,43,7796,No,ENUM-116,2026-07-20,False,Normal
+PLFS-2026-00415,HH-2026-01103,4,2026,Maharashtra,Nashik,Rural,Female,36,Widowed,Secondary,21.0,Unpaid Family Helper,0,0,No,ENUM-118,2026-09-01,False,Normal
+PLFS-2026-00416,HH-2026-01104,1,2026,Karnataka,Mangaluru,Urban,Female,28,Currently Married,Secondary,11.0,Self-Employed (Own Account Worker),47,42718,No,ENUM-122,2026-10-22,False,Normal
+PLFS-2026-00417,HH-2026-01104,2,2026,Uttar Pradesh,Varanasi,Urban,Male,21,Currently Married,Higher Secondary,31.0,Regular Salaried/Wage Employee,16,48054,Full Remote,ENUM-101,2026-03-08,False,Normal
+PLFS-2026-00418,HH-2026-01104,3,2026,Maharashtra,Pune,Rural,Female,19,Currently Married,Middle,51.0,Casual Labour in Other Works,49,10027,No,ENUM-117,2026-01-08,False,Normal
+PLFS-2026-00419,HH-2026-01104,4,2026,Tamil Nadu,Madurai,Urban,Male,27,Currently Married,Higher Secondary,41.0,Casual Labour in Public Works,38,4857,No,ENUM-115,2026-10-18,False,Normal
+PLFS-2026-00420,HH-2026-01105,1,2026,Uttar Pradesh,Lucknow,Urban,Male,2,Never Married,Illiterate,91.0,Attending Educational Institution,0,0,No,ENUM-111,2026-02-05,False,Normal
+PLFS-2026-00421,HH-2026-01105,2,2026,Uttar Pradesh,Varanasi,Urban,Male,35,Currently Married,Middle,51.0,Casual Labour in Other Works,43,5548,No,ENUM-109,2026-10-22,False,Normal
+PLFS-2026-00422,HH-2026-01105,3,2026,Karnataka,Hubballi,Urban,Male,40,Currently Married,Illiterate,11.0,Self-Employed (Own Account Worker),58,12679,No,ENUM-106,2026-04-20,False,Normal
+PLFS-2026-00423,HH-2026-01105,4,2026,Maharashtra,Pune,Urban,Male,19,Currently Married,Secondary,91.0,Attending Educational Institution,0,0,No,ENUM-122,2026-04-20,False,Normal
+PLFS-2026-00424,HH-2026-01106,1,2026,Uttar Pradesh,Agra,Urban,Female,54,Never Married,Graduate,11.0,Self-Employed (Own Account Worker),35,10613,No,ENUM-110,2026-01-14,False,Normal
+PLFS-2026-00425,HH-2026-01106,2,2026,Tamil Nadu,Salem,Urban,Female,20,Currently Married,Graduate,31.0,Regular Salaried/Wage Employee,50,36776,Hybrid Remote,ENUM-123,2026-01-26,False,Normal
+PLFS-2026-00426,HH-2026-01106,3,2026,Delhi,Central Delhi,Urban,Female,64,Never Married,Diploma/Certificate,21.0,Unpaid Family Helper,0,0,No,ENUM-107,2026-05-08,False,Normal
+PLFS-2026-00427,HH-2026-01106,4,2026,Delhi,South Delhi,Urban,Male,42,Currently Married,Diploma/Certificate,51.0,Casual Labour in Other Works,0,883608,No,ENUM-123,2026-01-18,True,statistical_casual_income_outlier
+PLFS-2026-00428,HH-2026-01107,1,2026,Karnataka,Bengaluru,Rural,Female,16,Never Married,Middle,81.0,Unemployed (Seeking/Available for Work),0,0,No,ENUM-104,2026-02-25,False,Normal
+PLFS-2026-00429,HH-2026-01107,2,2026,Karnataka,Mysuru,Rural,Female,78,Currently Married,Secondary,97.0,"Others (Disabled, Elderly, etc.)",0,0,No,ENUM-121,2026-04-25,False,Normal
+PLFS-2026-00430,HH-2026-01107,3,2026,Karnataka,Hubballi,Rural,Male,26,Never Married,Graduate,31.0,Regular Salaried/Wage Employee,65,12768,No,ENUM-119,2026-05-10,False,Normal
+PLFS-2026-00431,HH-2026-01107,4,2026,Maharashtra,Nagpur,Rural,Male,42,Never Married,Higher Secondary,91.0,Attending Educational Institution,0,0,No,ENUM-106,2026-07-24,False,Normal
+PLFS-2026-00432,HH-2026-01108,1,2026,Tamil Nadu,Coimbatore,Rural,Female,17,Never Married,Middle,31.0,Regular Salaried/Wage Employee,47,13936,No,ENUM-113,2026-06-24,False,Normal
+PLFS-2026-00433,HH-2026-01108,2,2026,Maharashtra,Pune,Rural,Female,70,Never Married,Middle,97.0,"Others (Disabled, Elderly, etc.)",0,0,No,ENUM-102,2026-06-07,False,Normal
+PLFS-2026-00434,HH-2026-01108,3,2026,Karnataka,Mangaluru,Rural,Male,31,Currently Married,Secondary,91.0,Attending Educational Institution,0,0,No,ENUM-108,2026-06-19,False,Normal
+PLFS-2026-00435,HH-2026-01108,4,2026,Karnataka,Bengaluru,Urban,Male,38,Currently Married,Illiterate,11.0,Self-Employed (Own Account Worker),40,19056,No,ENUM-101,2026-04-08,False,Normal
+PLFS-2026-00436,HH-2026-01109,1,2026,Delhi,North Delhi,Rural,Female,57,Never Married,Middle,92.0,Attending Domestic Duties,0,0,No,ENUM-108,2026-08-11,False,Normal
+PLFS-2026-00437,HH-2026-01109,2,2026,Uttar Pradesh,Agra,Rural,Female,53,Never Married,Secondary,31.0,Regular Salaried/Wage Employee,47,24267,No,ENUM-106,2026-04-17,False,Normal
+PLFS-2026-00438,HH-2026-01109,3,2026,Karnataka,Mysuru,Rural,Male,32,Widowed,Illiterate,51.0,Casual Labour in Other Works,28,9262,No,ENUM-101,2026-03-04,False,Normal
+PLFS-2026-00439,HH-2026-01109,4,2026,Delhi,Central Delhi,Rural,Transgender,54,Never Married,Middle,51.0,Casual Labour in Other Works,40,25000,No,ENUM-901,2026-08-04,True,enumerator_digit_preference
+PLFS-2026-00440,HH-2026-01110,1,2026,Tamil Nadu,Salem,Rural,Female,73,Never Married,Primary,97.0,"Others (Disabled, Elderly, etc.)",0,0,No,ENUM-116,2026-06-04,False,Normal
+PLFS-2026-00441,HH-2026-01110,2,2026,Tamil Nadu,Salem,Rural,Female,23,Currently Married,Middle,11.0,Self-Employed (Own Account Worker),29,16198,No,ENUM-120,2026-02-12,False,Normal
+PLFS-2026-00442,HH-2026-01110,3,2026,Delhi,South Delhi,Urban,Male,33,Currently Married,Secondary,31.0,Regular Salaried/Wage Employee,51,20281,No,ENUM-118,2026-03-30,False,Normal
+PLFS-2026-00443,HH-2026-01110,4,2026,Karnataka,Mangaluru,Rural,Female,11,Currently Married,Post Graduate & Above,21.0,Unpaid Family Helper,0,0,No,ENUM-123,2026-05-23,True,referential_age_postgrad
+PLFS-2026-00444,HH-2026-01111,1,2026,Tamil Nadu,Chennai,Urban,Male,61,Currently Married,Illiterate,31.0,Regular Salaried/Wage Employee,42,17864,Hybrid Remote,ENUM-120,2026-10-20,False,Normal
+PLFS-2026-00445,HH-2026-01111,2,2026,Karnataka,Bengaluru,Rural,Female,58,Currently Married,Illiterate,11.0,Self-Employed (Own Account Worker),45,14831,No,ENUM-115,2026-06-23,False,Normal
+PLFS-2026-00446,HH-2026-01111,3,2026,Maharashtra,Nashik,Rural,Male,45,Widowed,Higher Secondary,51.0,Casual Labour in Other Works,48,461618,No,ENUM-106,2026-04-06,True,statistical_casual_income_outlier
+PLFS-2026-00447,HH-2026-01111,4,2026,Uttar Pradesh,Lucknow,Rural,Male,24,Never Married,Below Primary,31.0,Regular Salaried/Wage Employee,49,11014,No,ENUM-109,2026-02-23,False,Normal
+PLFS-2026-00448,HH-2026-01112,1,2026,Uttar Pradesh,Lucknow,Rural,Male,56,Never Married,Below Primary,31.0,Regular Salaried/Wage Employee,57,11462,No,ENUM-111,2026-05-09,False,Normal
+PLFS-2026-00449,HH-2026-01112,2,2026,Delhi,North Delhi,Rural,Female,25,Currently Married,Secondary,21.0,Unpaid Family Helper,0,0,No,ENUM-115,2026-07-09,False,Normal
+PLFS-2026-00450,HH-2026-01112,3,2026,Uttar Pradesh,Varanasi,Rural,Male,41,Never Married,Primary,31.0,Regular Salaried/Wage Employee,41,19659,No,ENUM-114,2026-03-03,False,Normal
+PLFS-2026-00451,HH-2026-01112,4,2026,Karnataka,Mangaluru,Rural,Female,52,Divorced/Separated,Primary,51.0,Casual Labour in Other Works,54,4553,No,ENUM-119,2026-08-02,False,Normal
+PLFS-2026-00452,HH-2026-01113,1,2026,Karnataka,Hubballi,Urban,Male,34,Currently Married,Higher Secondary,41.0,Casual Labour in Public Works,20,6128,No,ENUM-101,2026-03-21,False,Normal
+PLFS-2026-00453,HH-2026-01113,2,2026,Karnataka,Mangaluru,Rural,Female,57,Currently Married,Higher Secondary,,MISSING,29,23670,No,ENUM-112,2026-01-07,True,existential_missing_activity
+PLFS-2026-00454,HH-2026-01113,3,2026,Karnataka,Hubballi,Rural,Female,35,Currently Married,Illiterate,11.0,Self-Employed (Own Account Worker),40,11931,No,ENUM-118,2026-09-01,False,Normal
+PLFS-2026-00455,HH-2026-01113,4,2026,Tamil Nadu,Coimbatore,Urban,Male,40,Never Married,Secondary,51.0,Casual Labour in Other Works,0,643248,No,ENUM-122,2026-09-03,True,statistical_casual_income_outlier
+PLFS-2026-00456,HH-2026-01114,1,2026,Delhi,Central Delhi,Urban,Male,34,Never Married,Middle,92.0,Attending Domestic Duties,0,0,No,ENUM-121,2026-02-22,False,Normal
+PLFS-2026-00457,HH-2026-01114,2,2026,Delhi,South Delhi,Urban,Male,35,Currently Married,Illiterate,31.0,Regular Salaried/Wage Employee,29,29089,No,ENUM-108,2026-09-06,False,Normal
+PLFS-2026-00458,HH-2026-01114,3,2026,Karnataka,Mangaluru,Rural,Male,25,Currently Married,Secondary,31.0,Regular Salaried/Wage Employee,27,8995,No,ENUM-106,2026-08-11,False,Normal
+PLFS-2026-00459,HH-2026-01114,4,2026,Karnataka,Hubballi,Urban,Male,24,Widowed,Middle,97.0,"Others (Disabled, Elderly, etc.)",0,0,No,ENUM-119,2026-01-29,False,Normal
+PLFS-2026-00460,HH-2026-01115,1,2026,Tamil Nadu,Coimbatore,Urban,Female,54,Currently Married,Secondary,11.0,Self-Employed (Own Account Worker),40,20000,No,ENUM-901,2026-09-12,True,enumerator_digit_preference
+PLFS-2026-00461,HH-2026-01115,2,2026,Tamil Nadu,Chennai,Urban,Male,8,Never Married,Illiterate,91.0,Attending Educational Institution,0,0,No,ENUM-102,2026-05-24,False,Normal
+PLFS-2026-00462,HH-2026-01115,3,2026,Uttar Pradesh,Varanasi,Urban,Female,36,Currently Married,Middle,11.0,Self-Employed (Own Account Worker),50,24470,No,ENUM-105,2026-05-27,False,Normal
+PLFS-2026-00463,HH-2026-01115,4,2026,Uttar Pradesh,Varanasi,Urban,Male,19,Currently Married,Graduate,31.0,Regular Salaried/Wage Employee,36,32780,Full Remote,ENUM-124,2026-08-04,False,Normal
+PLFS-2026-00464,HH-2026-01116,1,2026,Karnataka,Bengaluru,Rural,Female,2,Never Married,Illiterate,91.0,Attending Educational Institution,0,0,No,ENUM-119,2026-08-05,False,Normal
+PLFS-2026-00465,HH-2026-01116,2,2026,Karnataka,Mysuru,Rural,Male,59,Never Married,Primary,21.0,Unpaid Family Helper,0,0,No,ENUM-108,2026-03-19,False,Normal
+PLFS-2026-00466,HH-2026-01116,3,2026,Maharashtra,Mumbai,Rural,Female,31,Currently Married,Primary,41.0,Casual Labour in Public Works,35,7411,No,ENUM-102,2026-04-21,False,Normal
+PLFS-2026-00467,HH-2026-01116,4,2026,Uttar Pradesh,Lucknow,Urban,Male,29,Currently Married,Below Primary,12.0,Employer,32,14210,No,ENUM-104,2026-10-22,False,Normal
+PLFS-2026-00468,HH-2026-01117,1,2026,Maharashtra,Nagpur,Urban,Male,40,Currently Married,Illiterate,91.0,Attending Educational Institution,0,0,No,ENUM-123,2026-07-02,False,Normal
+PLFS-2026-00469,HH-2026-01117,2,2026,Maharashtra,Nashik,Urban,Female,12,Never Married,Below Primary,91.0,Attending Educational Institution,0,0,No,ENUM-113,2026-08-25,False,Normal
+PLFS-2026-00470,HH-2026-01117,3,2026,Karnataka,Mysuru,Rural,Male,30,Currently Married,Secondary,11.0,Self-Employed (Own Account Worker),41,30611,No,ENUM-107,2026-07-19,False,Normal
+PLFS-2026-00471,HH-2026-01117,4,2026,Maharashtra,Nashik,Urban,Female,15,Never Married,Higher Secondary,12.0,Employer,34,9386,No,ENUM-107,2026-09-24,False,Normal
+PLFS-2026-00472,HH-2026-01118,1,2026,Tamil Nadu,Chennai,Urban,Female,63,Currently Married,Primary,31.0,Regular Salaried/Wage Employee,30,39640,No,ENUM-101,2026-09-11,False,Normal
+PLFS-2026-00473,HH-2026-01118,2,2026,Uttar Pradesh,Lucknow,Urban,Male,10,Never Married,Primary,31.0,Regular Salaried/Wage Employee,55,65000,No,ENUM-117,2026-09-28,True,referential_age_child_earner
+PLFS-2026-00474,HH-2026-01118,3,2026,Karnataka,Mysuru,Rural,Male,48,Currently Married,Illiterate,81.0,Unemployed (Seeking/Available for Work),0,0,No,ENUM-113,2026-08-13,False,Normal
+PLFS-2026-00475,HH-2026-01118,4,2026,Tamil Nadu,Madurai,Rural,Female,37,Currently Married,Graduate,31.0,Regular Salaried/Wage Employee,37,13603,No,ENUM-101,2026-07-26,False,Normal
+PLFS-2026-00476,HH-2026-01119,1,2026,Maharashtra,Pune,Urban,Female,30,Currently Married,Illiterate,41.0,Casual Labour in Public Works,39,7839,No,ENUM-124,2026-09-07,False,Normal
+PLFS-2026-00477,HH-2026-01119,2,2026,Maharashtra,Pune,Urban,Male,30,Never Married,Secondary,,MISSING,0,0,No,ENUM-120,2026-06-30,True,existential_missing_activity
+PLFS-2026-00478,HH-2026-01119,3,2026,Maharashtra,Mumbai,Rural,Female,47,Currently Married,Illiterate,97.0,"Others (Disabled, Elderly, etc.)",0,0,No,ENUM-105,2026-06-24,False,Normal
+PLFS-2026-00479,HH-2026-01119,4,2026,Delhi,Central Delhi,Urban,Female,67,Currently Married,Illiterate,97.0,"Others (Disabled, Elderly, etc.)",0,0,No,ENUM-107,2026-06-10,False,Normal
+PLFS-2026-00480,HH-2026-01120,1,2026,Uttar Pradesh,Agra,Rural,Female,38,Currently Married,Graduate,51.0,Casual Labour in Other Works,43,6471,No,ENUM-107,2026-09-04,False,Normal
+PLFS-2026-00481,HH-2026-01120,2,2026,Tamil Nadu,Madurai,Urban,Male,40,Currently Married,Higher Secondary,31.0,Regular Salaried/Wage Employee,50,12829,No,ENUM-102,2026-06-12,False,Normal
+PLFS-2026-00482,HH-2026-01120,3,2026,Maharashtra,Nashik,Urban,Female,20,Currently Married,Higher Secondary,51.0,Casual Labour in Other Works,63,7797,No,ENUM-106,2026-01-01,False,Normal
+PLFS-2026-00483,HH-2026-01120,4,2026,Karnataka,Hubballi,Rural,Female,3,Never Married,Illiterate,91.0,Attending Educational Institution,0,0,No,ENUM-122,2026-10-28,False,Normal
+PLFS-2026-00484,HH-2026-01121,1,2026,Uttar Pradesh,Varanasi,Rural,Male,12,Never Married,Middle,91.0,Attending Educational Institution,0,0,No,ENUM-114,2026-06-19,False,Normal
+PLFS-2026-00485,HH-2026-01121,2,2026,Delhi,South Delhi,Rural,Female,43,Currently Married,Middle,11.0,Self-Employed (Own Account Worker),52,5928,No,ENUM-118,2026-01-19,False,Normal
+PLFS-2026-00486,HH-2026-01121,3,2026,Uttar Pradesh,Lucknow,Urban,Male,33,Currently Married,Primary,81.0,Unemployed (Seeking/Available for Work),0,0,No,ENUM-107,2026-04-30,False,Normal
+PLFS-2026-00487,HH-2026-01121,4,2026,Karnataka,Hubballi,Rural,Female,7,Never Married,Primary,91.0,Attending Educational Institution,0,0,No,ENUM-102,2026-03-06,False,Normal
+PLFS-2026-00488,HH-2026-01122,1,2026,Tamil Nadu,Coimbatore,Urban,Female,39,Currently Married,Primary,31.0,Regular Salaried/Wage Employee,41,7596,Hybrid Remote,ENUM-109,2026-04-02,False,Normal
+PLFS-2026-00489,HH-2026-01122,2,2026,Uttar Pradesh,Kanpur,Urban,Female,37,Currently Married,Below Primary,81.0,Unemployed (Seeking/Available for Work),40,20000,No,ENUM-901,2026-09-18,True,enumerator_digit_preference
+PLFS-2026-00490,HH-2026-01122,3,2026,Maharashtra,Nashik,Rural,Female,39,Widowed,Illiterate,21.0,Unpaid Family Helper,0,0,No,ENUM-119,2026-08-29,False,Normal
+PLFS-2026-00491,HH-2026-01122,4,2026,Karnataka,Hubballi,Rural,Female,32,Currently Married,Primary,11.0,Self-Employed (Own Account Worker),27,3063,No,ENUM-108,2026-01-20,False,Normal
+PLFS-2026-00492,HH-2026-01123,1,2026,Karnataka,Hubballi,Rural,Female,31,Divorced/Separated,Illiterate,31.0,Regular Salaried/Wage Employee,35,16867,No,ENUM-104,2026-04-13,False,Normal
+PLFS-2026-00493,HH-2026-01123,2,2026,Delhi,South Delhi,Rural,Female,34,Currently Married,Higher Secondary,92.0,Attending Domestic Duties,0,0,No,ENUM-122,2026-03-23,False,Normal
+PLFS-2026-00494,HH-2026-01123,3,2026,Maharashtra,Mumbai,Rural,Female,32,Currently Married,Secondary,31.0,Regular Salaried/Wage Employee,56,31545,No,ENUM-122,2026-03-01,False,Normal
+PLFS-2026-00495,HH-2026-01123,4,2026,Delhi,South Delhi,Urban,Female,41,Never Married,Secondary,21.0,Unpaid Family Helper,0,0,No,ENUM-101,2026-01-05,False,Normal
+PLFS-2026-00496,HH-2026-01124,1,2026,Maharashtra,Pune,Rural,Male,51,Currently Married,Primary,31.0,Regular Salaried/Wage Employee,33,32379,No,ENUM-122,2026-01-19,False,Normal
+PLFS-2026-00497,HH-2026-01124,2,2026,Delhi,South Delhi,Urban,Male,35,Currently Married,Middle,51.0,Casual Labour in Other Works,40,20000,No,ENUM-901,2026-04-25,True,enumerator_digit_preference
+PLFS-2026-00498,HH-2026-01124,3,2026,Tamil Nadu,Chennai,Urban,Male,49,Never Married,Middle,51.0,Casual Labour in Other Works,30,11367,No,ENUM-103,2026-07-27,False,Normal
+PLFS-2026-00499,HH-2026-01124,4,2026,Maharashtra,Pune,Rural,Male,46,Never Married,Below Primary,11.0,Self-Employed (Own Account Worker),27,11476,No,ENUM-109,2026-08-23,False,Normal
+PLFS-2026-00500,HH-2026-01125,1,2026,Tamil Nadu,Salem,Rural,Female,32,Currently Married,Primary,31.0,Regular Salaried/Wage Employee,36,7331,No,ENUM-115,2026-04-01,False,Normal
+PLFS-2026-00501,HH-2026-01125,2,2026,Delhi,East Delhi,Rural,Female,44,Currently Married,Graduate,11.0,Self-Employed (Own Account Worker),38,10205,No,ENUM-122,2026-02-01,False,Normal
+PLFS-2026-00502,HH-2026-01125,3,2026,Karnataka,Hubballi,Rural,Female,2,Never Married,Illiterate,,MISSING,0,0,No,ENUM-112,2026-08-18,True,existential_missing_activity
+PLFS-2026-00503,HH-2026-01125,4,2026,Tamil Nadu,Salem,Urban,Male,21,Currently Married,Middle,31.0,Regular Salaried/Wage Employee,17,128581,No,ENUM-124,2026-08-03,False,Normal
+PLFS-2026-00504,HH-2026-01126,1,2026,Karnataka,Bengaluru,Rural,Male,20,Widowed,Secondary,41.0,Casual Labour in Public Works,36,4816,No,ENUM-112,2026-03-13,False,Normal
+PLFS-2026-00505,HH-2026-01126,2,2026,Maharashtra,Mumbai,Rural,Male,29,Never Married,Higher Secondary,31.0,Regular Salaried/Wage Employee,51,23436,Full Remote,ENUM-104,2026-07-12,False,Normal
+PLFS-2026-00506,HH-2026-01126,3,2026,Tamil Nadu,Madurai,Urban,Female,41,Widowed,Illiterate,31.0,Regular Salaried/Wage Employee,40,25000,No,ENUM-901,2026-07-24,True,enumerator_digit_preference
+PLFS-2026-00507,HH-2026-01126,4,2026,Tamil Nadu,Madurai,Urban,Male,73,Never Married,Higher Secondary,97.0,"Others (Disabled, Elderly, etc.)",0,0,No,ENUM-111,2026-07-01,False,Normal
+PLFS-2026-00508,HH-2026-01127,1,2026,Tamil Nadu,Coimbatore,Rural,Male,71,Currently Married,Graduate,92.0,Attending Domestic Duties,0,0,No,ENUM-113,2026-02-17,False,Normal
+PLFS-2026-00509,HH-2026-01127,2,2026,Maharashtra,Pune,Urban,Male,16,Never Married,Secondary,11.0,Self-Employed (Own Account Worker),47,21546,No,ENUM-124,2026-05-15,False,Normal
+PLFS-2026-00510,HH-2026-01127,3,2026,Karnataka,Mangaluru,Rural,Female,63,Divorced/Separated,Higher Secondary,11.0,Self-Employed (Own Account Worker),41,38699,No,ENUM-119,2026-06-28,False,Normal
+PLFS-2026-00511,HH-2026-01127,4,2026,Delhi,East Delhi,Urban,Male,22,Never Married,Illiterate,91.0,Attending Educational Institution,0,0,No,ENUM-115,2026-03-22,False,Normal
+PLFS-2026-00512,HH-2026-01128,1,2026,Maharashtra,Mumbai,Urban,Male,55,Currently Married,Middle,31.0,Regular Salaried/Wage Employee,50,16720,No,ENUM-118,2026-01-20,False,Normal
+PLFS-2026-00513,HH-2026-01128,2,2026,Uttar Pradesh,Agra,Rural,Male,46,Currently Married,Middle,97.0,"Others (Disabled, Elderly, etc.)",0,0,No,ENUM-122,2026-05-16,False,Normal
+PLFS-2026-00514,HH-2026-01128,3,2026,Tamil Nadu,Chennai,Rural,Male,35,Never Married,Illiterate,31.0,Regular Salaried/Wage Employee,42,19846,Full Remote,ENUM-122,2026-06-09,False,Normal
+PLFS-2026-00515,HH-2026-01128,4,2026,Tamil Nadu,Chennai,Rural,Female,47,Currently Married,Middle,92.0,Attending Domestic Duties,0,0,No,ENUM-105,2026-08-03,False,Normal
+PLFS-2026-00516,HH-2026-01129,1,2026,Delhi,North Delhi,Urban,Female,6,Currently Married,Primary,31.0,Regular Salaried/Wage Employee,55,65000,No,ENUM-109,2026-01-13,True,referential_age_child_earner
+PLFS-2026-00517,HH-2026-01129,2,2026,Maharashtra,Pune,Urban,Male,22,Currently Married,Higher Secondary,51.0,Casual Labour in Other Works,52,6819,No,ENUM-118,2026-07-10,False,Normal
+PLFS-2026-00518,HH-2026-01129,3,2026,Delhi,East Delhi,Urban,Female,52,Never Married,Higher Secondary,31.0,Regular Salaried/Wage Employee,44,23075,Full Remote,ENUM-106,2026-09-28,False,Normal
+PLFS-2026-00519,HH-2026-01129,4,2026,Karnataka,Hubballi,Rural,Male,48,Never Married,Primary,21.0,Unpaid Family Helper,0,0,No,ENUM-120,2026-08-10,False,Normal
+PLFS-2026-00520,HH-2026-01130,1,2026,Karnataka,Hubballi,Urban,Female,36,Currently Married,Higher Secondary,31.0,Regular Salaried/Wage Employee,54,12663,No,ENUM-101,2026-03-08,False,Normal
+PLFS-2026-00521,HH-2026-01130,2,2026,Uttar Pradesh,Lucknow,Urban,Male,17,Never Married,Middle,11.0,Self-Employed (Own Account Worker),38,15827,No,ENUM-114,2026-09-27,False,Normal
+PLFS-2026-00522,HH-2026-01130,3,2026,Maharashtra,Nagpur,Urban,Male,48,Currently Married,Primary,31.0,Regular Salaried/Wage Employee,50,32877,No,ENUM-123,2026-10-02,False,Normal
+PLFS-2026-00523,HH-2026-01130,4,2026,Uttar Pradesh,Varanasi,Urban,Male,30,Currently Married,Higher Secondary,51.0,Casual Labour in Other Works,60,7209,No,ENUM-120,2026-01-01,False,Normal
+PLFS-2026-00524,HH-2026-01131,1,2026,Uttar Pradesh,Kanpur,Urban,Male,51,Currently Married,Illiterate,31.0,Regular Salaried/Wage Employee,42,5000,No,ENUM-105,2026-04-22,False,Normal
+PLFS-2026-00525,HH-2026-01131,2,2026,Maharashtra,Pune,Urban,Male,10,Never Married,Below Primary,91.0,Attending Educational Institution,0,0,No,ENUM-121,2026-10-17,False,Normal
+PLFS-2026-00526,HH-2026-01131,3,2026,Uttar Pradesh,Agra,Urban,Female,60,Currently Married,Secondary,97.0,"Others (Disabled, Elderly, etc.)",0,0,No,ENUM-106,2026-09-30,False,Normal
+PLFS-2026-00527,HH-2026-01131,4,2026,Maharashtra,Pune,Rural,Female,40,Never Married,Graduate,91.0,Attending Educational Institution,0,0,No,ENUM-108,2026-04-05,False,Normal
+PLFS-2026-00528,HH-2026-01132,1,2026,Delhi,South Delhi,Rural,Male,40,Currently Married,Graduate,11.0,Self-Employed (Own Account Worker),54,11691,No,ENUM-109,2026-06-20,False,Normal
+PLFS-2026-00529,HH-2026-01132,2,2026,Karnataka,Mangaluru,Urban,Female,38,Currently Married,Illiterate,11.0,Self-Employed (Own Account Worker),48,14601,No,ENUM-106,2026-07-14,False,Normal
+PLFS-2026-00530,HH-2026-01132,3,2026,Delhi,North Delhi,Rural,Female,44,Currently Married,Illiterate,11.0,Self-Employed (Own Account Worker),35,109178,No,ENUM-111,2026-10-24,False,Normal
+PLFS-2026-00531,HH-2026-01132,4,2026,Maharashtra,Nagpur,Rural,Female,7,Never Married,Below Primary,91.0,Attending Educational Institution,0,0,No,ENUM-121,2026-08-13,False,Normal
+PLFS-2026-00532,HH-2026-01133,1,2026,Tamil Nadu,Madurai,Rural,Female,35,Never Married,Primary,31.0,Regular Salaried/Wage Employee,36,7918,No,ENUM-113,2026-09-03,False,Normal
+PLFS-2026-00533,HH-2026-01133,2,2026,Karnataka,Mangaluru,Rural,Male,65,Currently Married,Secondary,97.0,"Others (Disabled, Elderly, etc.)",0,0,No,ENUM-120,2026-04-17,False,Normal
+PLFS-2026-00534,HH-2026-01133,3,2026,Tamil Nadu,Chennai,Urban,Male,44,Currently Married,Higher Secondary,21.0,Unpaid Family Helper,0,0,No,ENUM-114,2026-02-01,False,Normal
+PLFS-2026-00535,HH-2026-01133,4,2026,Tamil Nadu,Chennai,Rural,Male,14,Never Married,Secondary,11.0,Self-Employed (Own Account Worker),40,20000,No,ENUM-901,2026-06-29,True,enumerator_digit_preference
+PLFS-2026-00536,HH-2026-01134,1,2026,Maharashtra,Pune,Rural,Male,34,Widowed,Middle,11.0,Self-Employed (Own Account Worker),37,83304,No,ENUM-105,2026-03-08,False,Normal
+PLFS-2026-00537,HH-2026-01134,2,2026,Maharashtra,Nashik,Urban,Female,24,Never Married,Secondary,11.0,Self-Employed (Own Account Worker),39,35033,No,ENUM-115,2026-03-29,False,Normal
+PLFS-2026-00538,HH-2026-01134,3,2026,Uttar Pradesh,Varanasi,Urban,Male,46,Currently Married,Below Primary,91.0,Attending Educational Institution,0,0,No,ENUM-113,2026-05-28,False,Normal
+PLFS-2026-00539,HH-2026-01134,4,2026,Uttar Pradesh,Agra,Urban,Female,10,Never Married,Below Primary,91.0,Attending Educational Institution,0,0,No,ENUM-111,2026-09-06,False,Normal
+PLFS-2026-00540,HH-2026-01135,1,2026,Tamil Nadu,Salem,Rural,Female,44,Widowed,Middle,31.0,Regular Salaried/Wage Employee,38,11896,Hybrid Remote,ENUM-113,2026-08-22,False,Normal
+PLFS-2026-00541,HH-2026-01135,2,2026,Uttar Pradesh,Varanasi,Urban,Male,10,Never Married,Middle,91.0,Attending Educational Institution,0,0,No,ENUM-119,2026-05-18,False,Normal
+PLFS-2026-00542,HH-2026-01135,3,2026,Maharashtra,Mumbai,Urban,Male,42,Currently Married,Illiterate,41.0,Casual Labour in Public Works,20,8676,No,ENUM-101,2026-05-16,False,Normal
+PLFS-2026-00543,HH-2026-01135,4,2026,Maharashtra,Nashik,Rural,Male,61,Never Married,Middle,41.0,Casual Labour in Public Works,32,6047,No,ENUM-123,2026-06-12,False,Normal
+PLFS-2026-00544,HH-2026-01136,1,2026,Maharashtra,Nashik,Rural,Female,71,Currently Married,Primary,97.0,"Others (Disabled, Elderly, etc.)",0,0,No,ENUM-111,2026-02-26,False,Normal
+PLFS-2026-00545,HH-2026-01136,2,2026,Uttar Pradesh,Kanpur,Urban,Male,34,Never Married,Primary,31.0,Regular Salaried/Wage Employee,47,39822,Hybrid Remote,ENUM-102,2026-04-21,False,Normal
+PLFS-2026-00546,HH-2026-01136,3,2026,Maharashtra,Mumbai,Urban,Male,59,Currently Married,Middle,51.0,Casual Labour in Other Works,40,25000,No,ENUM-901,2026-04-20,True,enumerator_digit_preference
+PLFS-2026-00547,HH-2026-01136,4,2026,Maharashtra,Pune,Urban,Male,30,Currently Married,Illiterate,11.0,Self-Employed (Own Account Worker),39,10462,No,ENUM-106,2026-06-21,False,Normal
+PLFS-2026-00548,HH-2026-01137,1,2026,Delhi,North Delhi,Urban,Male,45,Currently Married,Graduate,21.0,Unpaid Family Helper,0,0,No,ENUM-120,2026-08-05,False,Normal
+PLFS-2026-00549,HH-2026-01137,2,2026,Uttar Pradesh,Varanasi,Rural,Male,22,Currently Married,Higher Secondary,21.0,Unpaid Family Helper,0,0,No,ENUM-110,2026-07-05,False,Normal
+PLFS-2026-00550,HH-2026-01137,3,2026,Karnataka,Mysuru,Urban,Female,21,Never Married,Higher Secondary,91.0,Attending Educational Institution,0,0,No,ENUM-113,2026-07-17,False,Normal
+PLFS-2026-00551,HH-2026-01137,4,2026,Karnataka,Mysuru,Rural,Female,25,Currently Married,Higher Secondary,41.0,Casual Labour in Public Works,36,12660,No,ENUM-118,2026-05-24,False,Normal
+PLFS-2026-00552,HH-2026-01138,1,2026,Tamil Nadu,Chennai,Rural,Male,6,Never Married,Below Primary,91.0,Attending Educational Institution,0,0,No,ENUM-108,2026-08-04,False,Normal
+PLFS-2026-00553,HH-2026-01138,2,2026,Maharashtra,Nashik,Urban,Female,52,Never Married,Post Graduate & Above,31.0,Regular Salaried/Wage Employee,28,19720,No,ENUM-103,2026-10-01,False,Normal
+PLFS-2026-00554,HH-2026-01138,3,2026,Maharashtra,Mumbai,Urban,Male,8,Never Married,Primary,91.0,Attending Educational Institution,40,20000,No,ENUM-901,2026-05-16,True,enumerator_digit_preference
+PLFS-2026-00555,HH-2026-01138,4,2026,Karnataka,Bengaluru,Rural,Female,22,Currently Married,Secondary,11.0,Self-Employed (Own Account Worker),38,15375,No,ENUM-104,2026-08-14,False,Normal
+PLFS-2026-00556,HH-2026-01139,1,2026,Delhi,North Delhi,Urban,Female,30,Currently Married,Higher Secondary,31.0,Regular Salaried/Wage Employee,44,33123,No,ENUM-114,2026-09-14,False,Normal
+PLFS-2026-00557,HH-2026-01139,2,2026,Uttar Pradesh,Lucknow,Rural,Male,31,Never Married,Graduate,92.0,Attending Domestic Duties,0,0,No,ENUM-122,2026-05-02,False,Normal
+PLFS-2026-00558,HH-2026-01139,3,2026,Delhi,North Delhi,Urban,Male,45,Currently Married,Higher Secondary,92.0,Attending Domestic Duties,0,0,No,ENUM-113,2026-09-13,False,Normal
+PLFS-2026-00559,HH-2026-01139,4,2026,Delhi,Central Delhi,Rural,Female,9,Never Married,Below Primary,91.0,Attending Educational Institution,0,0,No,ENUM-123,2026-06-09,False,Normal
+PLFS-2026-00560,HH-2026-01140,1,2026,Karnataka,Bengaluru,Rural,Female,53,Currently Married,Middle,11.0,Self-Employed (Own Account Worker),48,52800,No,ENUM-120,2026-06-10,False,Normal
+PLFS-2026-00561,HH-2026-01140,2,2026,Uttar Pradesh,Lucknow,Rural,Female,51,Widowed,Below Primary,92.0,Attending Domestic Duties,0,0,No,ENUM-113,2026-09-02,False,Normal
+PLFS-2026-00562,HH-2026-01140,3,2026,Tamil Nadu,Coimbatore,Urban,Male,27,Currently Married,Higher Secondary,31.0,Regular Salaried/Wage Employee,49,9104,No,ENUM-108,2026-02-02,False,Normal
+PLFS-2026-00563,HH-2026-01140,4,2026,Tamil Nadu,Coimbatore,Rural,Male,5,Never Married,Illiterate,91.0,Attending Educational Institution,0,0,No,ENUM-102,2026-08-16,False,Normal
+PLFS-2026-00564,HH-2026-01141,1,2026,Uttar Pradesh,Agra,Rural,Male,37,Never Married,Higher Secondary,21.0,Unpaid Family Helper,0,0,No,ENUM-106,2026-08-06,False,Normal
+PLFS-2026-00565,HH-2026-01141,2,2026,Maharashtra,Nashik,Urban,Male,51,Currently Married,Below Primary,81.0,Unemployed (Seeking/Available for Work),0,0,No,ENUM-102,2026-10-13,False,Normal
+PLFS-2026-00566,HH-2026-01141,3,2026,Tamil Nadu,Chennai,Rural,Male,52,Currently Married,Graduate,11.0,Self-Employed (Own Account Worker),38,30928,No,ENUM-111,2026-10-09,False,Normal
+PLFS-2026-00567,HH-2026-01141,4,2026,Maharashtra,Pune,Urban,Male,40,Currently Married,Middle,91.0,Attending Educational Institution,0,0,No,ENUM-111,2026-01-22,False,Normal
+PLFS-2026-00568,HH-2026-01142,1,2026,Karnataka,Bengaluru,Urban,Male,33,Never Married,Middle,81.0,Unemployed (Seeking/Available for Work),0,0,No,ENUM-107,2026-05-19,False,Normal
+PLFS-2026-00569,HH-2026-01142,2,2026,Maharashtra,Nagpur,Urban,Male,18,Currently Married,Primary,51.0,Casual Labour in Other Works,59,5384,No,ENUM-111,2026-06-19,False,Normal
+PLFS-2026-00570,HH-2026-01142,3,2026,Karnataka,Mangaluru,Rural,Male,15,Never Married,Higher Secondary,31.0,Regular Salaried/Wage Employee,37,21286,No,ENUM-114,2026-10-08,False,Normal
+PLFS-2026-00571,HH-2026-01142,4,2026,Karnataka,Mangaluru,Rural,Female,16,Never Married,Secondary,91.0,Attending Educational Institution,0,0,No,ENUM-106,2026-03-26,False,Normal
+PLFS-2026-00572,HH-2026-01143,1,2026,Karnataka,Mangaluru,Rural,Female,34,Never Married,Secondary,11.0,Self-Employed (Own Account Worker),41,4388,No,ENUM-115,2026-09-29,False,Normal
+PLFS-2026-00573,HH-2026-01143,2,2026,Tamil Nadu,Salem,Urban,Female,51,Currently Married,Primary,31.0,Regular Salaried/Wage Employee,26,24873,No,ENUM-109,2026-10-26,False,Normal
+PLFS-2026-00574,HH-2026-01143,3,2026,Maharashtra,Nashik,Urban,Female,15,Never Married,Secondary,11.0,Self-Employed (Own Account Worker),62,20537,No,ENUM-119,2026-01-05,False,Normal
+PLFS-2026-00575,HH-2026-01143,4,2026,Karnataka,Mangaluru,Rural,Male,69,Currently Married,Graduate,97.0,"Others (Disabled, Elderly, etc.)",0,0,No,ENUM-105,2026-06-07,False,Normal
+PLFS-2026-00576,HH-2026-01144,1,2026,Delhi,North Delhi,Urban,Female,58,Never Married,Below Primary,11.0,Self-Employed (Own Account Worker),22,4548,No,ENUM-111,2026-01-25,False,Normal
+PLFS-2026-00577,HH-2026-01144,2,2026,Uttar Pradesh,Kanpur,Urban,Male,32,Never Married,Primary,11.0,Self-Employed (Own Account Worker),34,58989,No,ENUM-106,2026-10-12,False,Normal
+PLFS-2026-00578,HH-2026-01144,3,2026,Karnataka,Mysuru,Urban,Female,30,Currently Married,Illiterate,91.0,Attending Educational Institution,0,0,No,ENUM-107,2026-09-27,False,Normal
+PLFS-2026-00579,HH-2026-01144,4,2026,Maharashtra,Pune,Rural,Female,46,Currently Married,Illiterate,21.0,Unpaid Family Helper,0,0,No,ENUM-108,2026-06-16,False,Normal
+PLFS-2026-00580,HH-2026-01145,1,2026,Uttar Pradesh,Lucknow,Urban,Male,24,Currently Married,Middle,31.0,Regular Salaried/Wage Employee,50,13430,No,ENUM-114,2026-05-27,False,Normal
+PLFS-2026-00581,HH-2026-01145,2,2026,Delhi,North Delhi,Urban,Female,49,Currently Married,Secondary,51.0,Casual Labour in Other Works,34,689556,No,ENUM-101,2026-07-16,True,statistical_casual_income_outlier
+PLFS-2026-00582,HH-2026-01145,3,2026,Delhi,Central Delhi,Urban,Female,52,Divorced/Separated,Illiterate,11.0,Self-Employed (Own Account Worker),49,23457,No,ENUM-121,2026-05-25,False,Normal
+PLFS-2026-00583,HH-2026-01145,4,2026,Tamil Nadu,Salem,Urban,Female,33,Currently Married,Diploma/Certificate,11.0,Self-Employed (Own Account Worker),33,5685,No,ENUM-106,2026-04-29,False,Normal
+PLFS-2026-00584,HH-2026-01146,1,2026,Maharashtra,Nashik,Rural,Female,37,Never Married,Graduate,51.0,Casual Labour in Other Works,30,10309,No,ENUM-102,2026-02-08,False,Normal
+PLFS-2026-00585,HH-2026-01146,2,2026,Tamil Nadu,Chennai,Rural,Female,40,Currently Married,Secondary,81.0,Unemployed (Seeking/Available for Work),0,0,No,ENUM-110,2026-08-02,False,Normal
+PLFS-2026-00586,HH-2026-01146,3,2026,Delhi,North Delhi,Urban,Female,65,Never Married,Middle,92.0,Attending Domestic Duties,0,0,No,ENUM-116,2026-05-31,False,Normal
+PLFS-2026-00587,HH-2026-01146,4,2026,Uttar Pradesh,Kanpur,Rural,Male,31,Currently Married,Secondary,12.0,Employer,43,13539,No,ENUM-104,2026-08-16,False,Normal
+PLFS-2026-00588,HH-2026-01147,1,2026,Delhi,North Delhi,Rural,Female,51,Widowed,Graduate,31.0,Regular Salaried/Wage Employee,41,9202,Hybrid Remote,ENUM-114,2026-01-01,False,Normal
+PLFS-2026-00589,HH-2026-01147,2,2026,Uttar Pradesh,Kanpur,Rural,Female,55,Never Married,Illiterate,11.0,Self-Employed (Own Account Worker),34,6728,No,ENUM-113,2026-02-03,False,Normal
+PLFS-2026-00590,HH-2026-01147,3,2026,Karnataka,Bengaluru,Rural,Female,16,Never Married,Higher Secondary,31.0,Regular Salaried/Wage Employee,51,8115,No,ENUM-111,2026-04-10,False,Normal
+PLFS-2026-00591,HH-2026-01147,4,2026,Maharashtra,Mumbai,Urban,Male,49,Currently Married,Illiterate,31.0,Regular Salaried/Wage Employee,40,20000,No,ENUM-901,2026-08-18,True,enumerator_digit_preference
+PLFS-2026-00592,HH-2026-01148,1,2026,Tamil Nadu,Chennai,Rural,Male,22,Currently Married,Middle,11.0,Self-Employed (Own Account Worker),52,15397,No,ENUM-116,2026-09-05,False,Normal
+PLFS-2026-00593,HH-2026-01148,2,2026,Karnataka,Mysuru,Urban,Male,16,Never Married,Middle,11.0,Self-Employed (Own Account Worker),42,10496,No,ENUM-101,2026-06-24,False,Normal
+PLFS-2026-00594,HH-2026-01148,3,2026,Maharashtra,Nashik,Urban,Male,3,Never Married,Illiterate,91.0,Attending Educational Institution,0,0,No,ENUM-124,2026-02-17,False,Normal
+PLFS-2026-00595,HH-2026-01148,4,2026,Karnataka,Hubballi,Urban,Female,25,Currently Married,Middle,92.0,Attending Domestic Duties,0,0,No,ENUM-109,2026-05-21,False,Normal
+PLFS-2026-00596,HH-2026-01149,1,2026,Tamil Nadu,Chennai,Rural,Female,64,Never Married,Middle,11.0,Self-Employed (Own Account Worker),54,19391,No,ENUM-103,2026-06-22,False,Normal
+PLFS-2026-00597,HH-2026-01149,2,2026,Maharashtra,Mumbai,Rural,Female,47,Currently Married,Middle,,MISSING,45,20347,Hybrid Remote,ENUM-124,2026-10-01,True,existential_missing_activity
+PLFS-2026-00598,HH-2026-01149,3,2026,Tamil Nadu,Chennai,Rural,Female,10,Never Married,Illiterate,91.0,Attending Educational Institution,0,0,No,ENUM-107,2026-05-01,False,Normal
+PLFS-2026-00599,HH-2026-01149,4,2026,Delhi,East Delhi,Rural,Male,36,Currently Married,Primary,31.0,Regular Salaried/Wage Employee,30,23630,No,ENUM-124,2026-01-17,False,Normal
+PLFS-2026-00600,HH-2026-01150,1,2026,Uttar Pradesh,Kanpur,Rural,Male,13,Never Married,Middle,91.0,Attending Educational Institution,0,0,No,ENUM-117,2026-05-23,False,Normal
+PLFS-2026-00601,HH-2026-01150,2,2026,Delhi,East Delhi,Rural,Female,52,Currently Married,Graduate,51.0,Casual Labour in Other Works,27,7069,No,ENUM-119,2026-05-09,False,Normal
+PLFS-2026-00602,HH-2026-01150,3,2026,Maharashtra,Nashik,Urban,Female,39,Never Married,Higher Secondary,11.0,Self-Employed (Own Account Worker),25,7875,No,ENUM-111,2026-05-08,False,Normal
+PLFS-2026-00603,HH-2026-01150,4,2026,Karnataka,Mysuru,Urban,Male,40,Currently Married,Secondary,91.0,Attending Educational Institution,162,0,No,ENUM-122,2026-07-13,True,statistical_impossible_hours
+PLFS-2026-00604,HH-2026-01151,1,2026,Maharashtra,Nagpur,Urban,Transgender,40,Never Married,Primary,51.0,Casual Labour in Other Works,36,5520,No,ENUM-113,2026-05-30,False,Normal
+PLFS-2026-00605,HH-2026-01151,2,2026,Karnataka,Mangaluru,Rural,Female,13,Never Married,Primary,91.0,Attending Educational Institution,0,0,No,ENUM-124,2026-06-18,False,Normal
+PLFS-2026-00606,HH-2026-01151,3,2026,Delhi,Central Delhi,Rural,Female,39,Currently Married,Middle,92.0,Attending Domestic Duties,0,0,No,ENUM-108,2026-05-21,False,Normal
+PLFS-2026-00607,HH-2026-01151,4,2026,Karnataka,Hubballi,Urban,Female,26,Currently Married,Primary,11.0,Self-Employed (Own Account Worker),66,87197,No,ENUM-111,2026-09-08,False,Normal
+PLFS-2026-00608,HH-2026-01152,1,2026,Uttar Pradesh,Varanasi,Urban,Male,30,Currently Married,Secondary,11.0,Self-Employed (Own Account Worker),37,17855,No,ENUM-124,2026-06-09,False,Normal
+PLFS-2026-00609,HH-2026-01152,2,2026,Maharashtra,Mumbai,Urban,Male,49,Widowed,Primary,41.0,Casual Labour in Public Works,56,3589,No,ENUM-114,2026-07-07,False,Normal
+PLFS-2026-00610,HH-2026-01152,3,2026,Delhi,East Delhi,Rural,Male,56,Currently Married,Middle,51.0,Casual Labour in Other Works,41,659380,No,ENUM-116,2026-01-23,True,statistical_casual_income_outlier
+PLFS-2026-00611,HH-2026-01152,4,2026,Karnataka,Mangaluru,Rural,Female,21,Currently Married,Secondary,51.0,Casual Labour in Other Works,28,9638,No,ENUM-110,2026-06-25,False,Normal
+PLFS-2026-00612,HH-2026-01153,1,2026,Karnataka,Mangaluru,Rural,Male,11,Never Married,Below Primary,91.0,Attending Educational Institution,0,0,No,ENUM-120,2026-02-02,False,Normal
+PLFS-2026-00613,HH-2026-01153,2,2026,Tamil Nadu,Salem,Urban,Female,36,Never Married,Higher Secondary,31.0,Regular Salaried/Wage Employee,52,14717,Hybrid Remote,ENUM-121,2026-05-02,False,Normal
+PLFS-2026-00614,HH-2026-01153,3,2026,Delhi,South Delhi,Rural,Male,6,Currently Married,Primary,31.0,Regular Salaried/Wage Employee,55,65000,No,ENUM-104,2026-06-22,True,referential_age_child_earner
+PLFS-2026-00615,HH-2026-01153,4,2026,Tamil Nadu,Madurai,Rural,Male,16,Never Married,Higher Secondary,31.0,Regular Salaried/Wage Employee,44,43439,No,ENUM-104,2026-04-11,False,Normal
+PLFS-2026-00616,HH-2026-01154,1,2026,Maharashtra,Mumbai,Rural,Male,42,Currently Married,Middle,21.0,Unpaid Family Helper,0,0,No,ENUM-104,2026-10-16,False,Normal
+PLFS-2026-00617,HH-2026-01154,2,2026,Maharashtra,Pune,Rural,Male,2,Never Married,Illiterate,91.0,Attending Educational Institution,40,25000,No,ENUM-901,2026-09-11,True,enumerator_digit_preference
+PLFS-2026-00618,HH-2026-01154,3,2026,Karnataka,Mysuru,Rural,Female,30,Never Married,Higher Secondary,11.0,Self-Employed (Own Account Worker),40,75675,No,ENUM-102,2026-05-01,False,Normal
+PLFS-2026-00619,HH-2026-01154,4,2026,Tamil Nadu,Chennai,Urban,Male,36,Currently Married,Middle,91.0,Attending Educational Institution,0,0,No,ENUM-110,2026-02-19,False,Normal
+PLFS-2026-00620,HH-2026-01155,1,2026,Karnataka,Mangaluru,Rural,Female,20,Currently Married,Post Graduate & Above,11.0,Self-Employed (Own Account Worker),39,21183,No,ENUM-119,2026-05-21,False,Normal
+PLFS-2026-00621,HH-2026-01155,2,2026,Tamil Nadu,Chennai,Rural,Female,28,Currently Married,Post Graduate & Above,11.0,Self-Employed (Own Account Worker),47,4667,No,ENUM-124,2026-05-14,False,Normal
+PLFS-2026-00622,HH-2026-01155,3,2026,Maharashtra,Nagpur,Rural,Female,31,Currently Married,Higher Secondary,11.0,Self-Employed (Own Account Worker),35,10188,No,ENUM-110,2026-10-18,False,Normal
+PLFS-2026-00623,HH-2026-01155,4,2026,Uttar Pradesh,Agra,Rural,Male,50,Currently Married,Illiterate,31.0,Regular Salaried/Wage Employee,38,12491,No,ENUM-120,2026-01-21,False,Normal
+PLFS-2026-00624,HH-2026-01156,1,2026,Tamil Nadu,Chennai,Rural,Male,63,Never Married,Below Primary,51.0,Casual Labour in Other Works,46,8084,No,ENUM-118,2026-05-09,False,Normal
+PLFS-2026-00625,HH-2026-01156,2,2026,Tamil Nadu,Salem,Urban,Male,10,Never Married,Below Primary,91.0,Attending Educational Institution,0,0,No,ENUM-103,2026-04-25,False,Normal
+PLFS-2026-00626,HH-2026-01156,3,2026,Delhi,Central Delhi,Urban,Female,33,Never Married,Illiterate,31.0,Regular Salaried/Wage Employee,38,19235,No,ENUM-109,2026-10-08,False,Normal
+PLFS-2026-00627,HH-2026-01156,4,2026,Delhi,North Delhi,Rural,Female,33,Currently Married,Primary,,MISSING,37,4570,No,ENUM-123,2026-09-05,True,existential_missing_activity
+PLFS-2026-00628,HH-2026-01157,1,2026,Karnataka,Hubballi,Urban,Female,27,Divorced/Separated,Post Graduate & Above,21.0,Unpaid Family Helper,0,0,No,ENUM-109,2026-09-06,False,Normal
+PLFS-2026-00629,HH-2026-01157,2,2026,Tamil Nadu,Madurai,Urban,Female,7,Never Married,Below Primary,91.0,Attending Educational Institution,0,0,No,ENUM-104,2026-01-07,False,Normal
+PLFS-2026-00630,HH-2026-01157,3,2026,Karnataka,Bengaluru,Rural,Female,57,Currently Married,Secondary,31.0,Regular Salaried/Wage Employee,35,26769,No,ENUM-124,2026-03-11,False,Normal
+PLFS-2026-00631,HH-2026-01157,4,2026,Delhi,East Delhi,Rural,Female,23,Currently Married,Diploma/Certificate,11.0,Self-Employed (Own Account Worker),41,3000,No,ENUM-108,2026-09-24,False,Normal
+PLFS-2026-00632,HH-2026-01158,1,2026,Tamil Nadu,Chennai,Urban,Male,10,Never Married,Primary,91.0,Attending Educational Institution,0,0,No,ENUM-119,2026-09-25,False,Normal
+PLFS-2026-00633,HH-2026-01158,2,2026,Uttar Pradesh,Kanpur,Urban,Transgender,29,Currently Married,Middle,31.0,Regular Salaried/Wage Employee,44,23510,No,ENUM-110,2026-04-08,False,Normal
+PLFS-2026-00634,HH-2026-01158,3,2026,Karnataka,Hubballi,Urban,Male,63,Never Married,Secondary,11.0,Self-Employed (Own Account Worker),47,3151,No,ENUM-105,2026-05-22,False,Normal
+PLFS-2026-00635,HH-2026-01158,4,2026,Karnataka,Hubballi,Rural,Female,13,Never Married,Illiterate,91.0,Attending Educational Institution,0,0,No,ENUM-115,2026-04-22,False,Normal
+PLFS-2026-00636,HH-2026-01159,1,2026,Tamil Nadu,Madurai,Urban,Female,51,Currently Married,Primary,31.0,Regular Salaried/Wage Employee,38,38709,Hybrid Remote,ENUM-115,2026-02-10,False,Normal
+PLFS-2026-00637,HH-2026-01159,2,2026,Karnataka,Bengaluru,Rural,Female,26,Never Married,Middle,11.0,Self-Employed (Own Account Worker),33,9296,No,ENUM-124,2026-06-22,False,Normal
+PLFS-2026-00638,HH-2026-01159,3,2026,Maharashtra,Mumbai,Urban,Female,17,Never Married,Secondary,11.0,Self-Employed (Own Account Worker),40,62773,No,ENUM-119,2026-02-05,False,Normal
+PLFS-2026-00639,HH-2026-01159,4,2026,Uttar Pradesh,Kanpur,Rural,Male,3,Never Married,Illiterate,91.0,Attending Educational Institution,0,0,No,ENUM-107,2026-07-29,False,Normal
+PLFS-2026-00640,HH-2026-01160,1,2026,Tamil Nadu,Coimbatore,Rural,Male,58,Currently Married,Diploma/Certificate,21.0,Unpaid Family Helper,0,0,No,ENUM-122,2026-09-05,False,Normal
+PLFS-2026-00641,HH-2026-01160,2,2026,Karnataka,Hubballi,Rural,Male,20,Widowed,Primary,41.0,Casual Labour in Public Works,32,5493,No,ENUM-119,2026-08-27,False,Normal
+PLFS-2026-00642,HH-2026-01160,3,2026,Tamil Nadu,Madurai,Urban,Male,23,Currently Married,Graduate,31.0,Regular Salaried/Wage Employee,44,11613,No,ENUM-121,2026-07-10,False,Normal
+PLFS-2026-00643,HH-2026-01160,4,2026,Tamil Nadu,Chennai,Rural,Male,40,Currently Married,Illiterate,92.0,Attending Domestic Duties,0,0,No,ENUM-107,2026-01-01,False,Normal
+PLFS-2026-00644,HH-2026-01161,1,2026,Delhi,Central Delhi,Urban,Female,17,Never Married,Secondary,81.0,Unemployed (Seeking/Available for Work),0,0,No,ENUM-106,2026-02-22,False,Normal
+PLFS-2026-00645,HH-2026-01161,2,2026,Maharashtra,Nashik,Urban,Male,54,Currently Married,Middle,51.0,Casual Labour in Other Works,45,5526,No,ENUM-109,2026-07-28,False,Normal
+PLFS-2026-00646,HH-2026-01161,3,2026,Maharashtra,Pune,Urban,Male,10,Never Married,Middle,91.0,Attending Educational Institution,0,0,No,ENUM-105,2026-08-14,False,Normal
+PLFS-2026-00647,HH-2026-01161,4,2026,Uttar Pradesh,Lucknow,Urban,Female,44,Currently Married,Higher Secondary,11.0,Self-Employed (Own Account Worker),62,3000,No,ENUM-114,2026-02-10,False,Normal
+PLFS-2026-00648,HH-2026-01162,1,2026,Maharashtra,Nashik,Rural,Female,47,Currently Married,Secondary,11.0,Self-Employed (Own Account Worker),35,14935,No,ENUM-109,2026-05-02,False,Normal
+PLFS-2026-00649,HH-2026-01162,2,2026,Delhi,North Delhi,Rural,Female,28,Currently Married,Primary,31.0,Regular Salaried/Wage Employee,24,20896,No,ENUM-122,2026-05-22,False,Normal
+PLFS-2026-00650,HH-2026-01162,3,2026,Karnataka,Mysuru,Urban,Male,56,Currently Married,Secondary,92.0,Attending Domestic Duties,156,0,No,ENUM-119,2026-02-23,True,statistical_impossible_hours
+PLFS-2026-00651,HH-2026-01162,4,2026,Maharashtra,Mumbai,Rural,Female,35,Currently Married,Primary,11.0,Self-Employed (Own Account Worker),48,8769,No,ENUM-101,2026-05-13,False,Normal
+PLFS-2026-00652,HH-2026-01163,1,2026,Maharashtra,Nagpur,Rural,Female,2,Never Married,Illiterate,91.0,Attending Educational Institution,0,0,No,ENUM-109,2026-08-25,False,Normal
+PLFS-2026-00653,HH-2026-01163,2,2026,Delhi,North Delhi,Rural,Female,18,Currently Married,Higher Secondary,31.0,Regular Salaried/Wage Employee,49,31079,Full Remote,ENUM-117,2026-08-16,False,Normal
+PLFS-2026-00654,HH-2026-01163,3,2026,Karnataka,Mysuru,Urban,Female,72,Widowed,Illiterate,97.0,"Others (Disabled, Elderly, etc.)",0,0,No,ENUM-113,2026-08-19,False,Normal
+PLFS-2026-00655,HH-2026-01163,4,2026,Delhi,East Delhi,Rural,Male,18,Currently Married,Middle,11.0,Self-Employed (Own Account Worker),36,6861,No,ENUM-120,2026-06-18,False,Normal
+PLFS-2026-00656,HH-2026-01164,1,2026,Maharashtra,Nashik,Urban,Female,51,Never Married,Middle,91.0,Attending Educational Institution,0,0,No,ENUM-115,2026-02-16,False,Normal
+PLFS-2026-00657,HH-2026-01164,2,2026,Delhi,Central Delhi,Urban,Male,2,Never Married,Illiterate,91.0,Attending Educational Institution,0,0,No,ENUM-117,2026-04-16,False,Normal
+PLFS-2026-00658,HH-2026-01164,3,2026,Uttar Pradesh,Lucknow,Rural,Female,33,Currently Married,Illiterate,11.0,Self-Employed (Own Account Worker),50,10937,No,ENUM-108,2026-10-25,False,Normal
+PLFS-2026-00659,HH-2026-01164,4,2026,Tamil Nadu,Madurai,Urban,Female,48,Currently Married,Graduate,31.0,Regular Salaried/Wage Employee,51,39384,Hybrid Remote,ENUM-101,2026-04-02,False,Normal
+PLFS-2026-00660,HH-2026-01165,1,2026,Delhi,East Delhi,Urban,Female,42,Currently Married,Secondary,51.0,Casual Labour in Other Works,43,6921,No,ENUM-106,2026-08-02,False,Normal
+PLFS-2026-00661,HH-2026-01165,2,2026,Maharashtra,Nagpur,Urban,Female,27,Currently Married,Below Primary,11.0,Self-Employed (Own Account Worker),40,7188,No,ENUM-106,2026-04-09,False,Normal
+PLFS-2026-00662,HH-2026-01165,3,2026,Karnataka,Hubballi,Rural,Female,28,Currently Married,Primary,81.0,Unemployed (Seeking/Available for Work),0,0,No,ENUM-103,2026-03-05,False,Normal
+PLFS-2026-00663,HH-2026-01165,4,2026,Delhi,South Delhi,Urban,Female,19,Currently Married,Illiterate,11.0,Self-Employed (Own Account Worker),45,10924,No,ENUM-120,2026-04-13,False,Normal
+PLFS-2026-00664,HH-2026-01166,1,2026,Uttar Pradesh,Agra,Rural,Female,56,Currently Married,Higher Secondary,31.0,Regular Salaried/Wage Employee,47,21679,No,ENUM-108,2026-08-19,False,Normal
+PLFS-2026-00665,HH-2026-01166,2,2026,Delhi,South Delhi,Rural,Female,53,Never Married,Illiterate,51.0,Casual Labour in Other Works,32,3587,No,ENUM-101,2026-06-08,False,Normal
+PLFS-2026-00666,HH-2026-01166,3,2026,Maharashtra,Nashik,Rural,Female,44,Never Married,Illiterate,11.0,Self-Employed (Own Account Worker),39,14211,No,ENUM-107,2026-08-29,False,Normal
+PLFS-2026-00667,HH-2026-01166,4,2026,Maharashtra,Mumbai,Urban,Female,55,Currently Married,Post Graduate & Above,11.0,Self-Employed (Own Account Worker),39,16532,No,ENUM-104,2026-03-11,False,Normal
+PLFS-2026-00668,HH-2026-01167,1,2026,Tamil Nadu,Madurai,Urban,Female,27,Never Married,Illiterate,11.0,Self-Employed (Own Account Worker),43,3491,No,ENUM-116,2026-03-14,False,Normal
+PLFS-2026-00669,HH-2026-01167,2,2026,Maharashtra,Mumbai,Urban,Male,18,Currently Married,Illiterate,41.0,Casual Labour in Public Works,34,6350,No,ENUM-113,2026-06-09,False,Normal
+PLFS-2026-00670,HH-2026-01167,3,2026,Uttar Pradesh,Agra,Urban,Female,83,Currently Married,Below Primary,11.0,Self-Employed (Own Account Worker),40,20000,No,ENUM-901,2026-01-03,True,enumerator_digit_preference
+PLFS-2026-00671,HH-2026-01167,4,2026,Uttar Pradesh,Agra,Rural,Female,41,Never Married,Middle,11.0,Self-Employed (Own Account Worker),66,15898,No,ENUM-123,2026-10-11,False,Normal
+PLFS-2026-00672,HH-2026-01168,1,2026,Uttar Pradesh,Agra,Rural,Female,3,Never Married,Illiterate,91.0,Attending Educational Institution,0,0,No,ENUM-121,2026-05-28,False,Normal
+PLFS-2026-00673,HH-2026-01168,2,2026,Tamil Nadu,Madurai,Rural,Female,39,Currently Married,Middle,11.0,Self-Employed (Own Account Worker),36,106625,No,ENUM-113,2026-05-09,False,Normal
+PLFS-2026-00674,HH-2026-01168,3,2026,Tamil Nadu,Salem,Urban,Female,22,Never Married,Below Primary,51.0,Casual Labour in Other Works,42,9559,No,ENUM-121,2026-05-08,False,Normal
+PLFS-2026-00675,HH-2026-01168,4,2026,Delhi,East Delhi,Rural,Female,48,Currently Married,Middle,11.0,Self-Employed (Own Account Worker),20,18935,No,ENUM-105,2026-02-24,False,Normal
+PLFS-2026-00676,HH-2026-01169,1,2026,Tamil Nadu,Chennai,Urban,Male,42,Currently Married,Illiterate,12.0,Employer,38,4124,No,ENUM-118,2026-01-31,False,Normal
+PLFS-2026-00677,HH-2026-01169,2,2026,Maharashtra,Pune,Rural,Male,55,Currently Married,Secondary,31.0,Regular Salaried/Wage Employee,28,24466,No,ENUM-106,2026-04-24,False,Normal
+PLFS-2026-00678,HH-2026-01169,3,2026,Tamil Nadu,Madurai,Rural,Female,53,Currently Married,Secondary,31.0,Regular Salaried/Wage Employee,36,8273,No,ENUM-104,2026-05-14,False,Normal
+PLFS-2026-00679,HH-2026-01169,4,2026,Karnataka,Hubballi,Urban,Female,13,Never Married,Middle,91.0,Attending Educational Institution,40,25000,No,ENUM-901,2026-04-01,True,enumerator_digit_preference
+PLFS-2026-00680,HH-2026-01170,1,2026,Tamil Nadu,Coimbatore,Urban,Male,21,Never Married,Illiterate,41.0,Casual Labour in Public Works,25,7226,No,ENUM-115,2026-03-21,False,Normal
+PLFS-2026-00681,HH-2026-01170,2,2026,Uttar Pradesh,Lucknow,Rural,Female,50,Currently Married,Secondary,51.0,Casual Labour in Other Works,34,8336,No,ENUM-104,2026-09-28,False,Normal
+PLFS-2026-00682,HH-2026-01170,3,2026,Maharashtra,Nashik,Rural,Female,19,Never Married,Middle,31.0,Regular Salaried/Wage Employee,38,14709,No,ENUM-115,2026-04-30,False,Normal
+PLFS-2026-00683,HH-2026-01170,4,2026,Uttar Pradesh,Agra,Rural,Male,71,Divorced/Separated,Secondary,92.0,Attending Domestic Duties,0,0,No,ENUM-102,2026-03-29,False,Normal
+PLFS-2026-00684,HH-2026-01171,1,2026,Karnataka,Mysuru,Rural,Male,67,Currently Married,Graduate,11.0,Self-Employed (Own Account Worker),0,9462,No,ENUM-112,2026-02-06,False,Normal
+PLFS-2026-00685,HH-2026-01171,2,2026,Tamil Nadu,Madurai,Rural,Female,45,Never Married,Illiterate,31.0,Regular Salaried/Wage Employee,17,12244,No,ENUM-107,2026-07-16,False,Normal
+PLFS-2026-00686,HH-2026-01171,3,2026,Maharashtra,Pune,Urban,Female,32,Currently Married,Illiterate,11.0,Self-Employed (Own Account Worker),48,3000,No,ENUM-115,2026-06-12,False,Normal
+PLFS-2026-00687,HH-2026-01171,4,2026,Maharashtra,Pune,Rural,Female,32,Currently Married,Illiterate,31.0,Regular Salaried/Wage Employee,25,25378,No,ENUM-110,2026-07-09,False,Normal
+PLFS-2026-00688,HH-2026-01172,1,2026,Maharashtra,Pune,Rural,Female,43,Currently Married,Illiterate,12.0,Employer,46,30843,No,ENUM-106,2026-09-24,False,Normal
+PLFS-2026-00689,HH-2026-01172,2,2026,Maharashtra,Mumbai,Urban,Female,6,Currently Married,Secondary,31.0,Regular Salaried/Wage Employee,55,65000,No,ENUM-107,2026-06-22,True,referential_age_child_earner
+PLFS-2026-00690,HH-2026-01172,3,2026,Maharashtra,Nagpur,Urban,Female,49,Currently Married,Primary,41.0,Casual Labour in Public Works,31,9126,No,ENUM-118,2026-10-21,False,Normal
+PLFS-2026-00691,HH-2026-01172,4,2026,Karnataka,Bengaluru,Urban,Female,11,Never Married,Post Graduate & Above,31.0,Regular Salaried/Wage Employee,48,8294,Hybrid Remote,ENUM-105,2026-08-19,True,referential_age_postgrad
+PLFS-2026-00692,HH-2026-01173,1,2026,Maharashtra,Pune,Urban,Male,43,Currently Married,Higher Secondary,31.0,Regular Salaried/Wage Employee,40,20000,No,ENUM-901,2026-01-29,True,enumerator_digit_preference
+PLFS-2026-00693,HH-2026-01173,2,2026,Uttar Pradesh,Agra,Rural,Female,28,Widowed,Primary,97.0,"Others (Disabled, Elderly, etc.)",0,0,No,ENUM-102,2026-06-03,False,Normal
+PLFS-2026-00694,HH-2026-01173,3,2026,Uttar Pradesh,Lucknow,Rural,Male,27,Never Married,Below Primary,21.0,Unpaid Family Helper,40,25000,No,ENUM-901,2026-02-23,True,enumerator_digit_preference
+PLFS-2026-00695,HH-2026-01173,4,2026,Delhi,South Delhi,Urban,Transgender,11,Never Married,Post Graduate & Above,31.0,Regular Salaried/Wage Employee,35,21399,No,ENUM-109,2026-03-18,True,referential_age_postgrad
+PLFS-2026-00696,HH-2026-01174,1,2026,Delhi,North Delhi,Rural,Female,45,Never Married,Higher Secondary,12.0,Employer,23,64194,No,ENUM-107,2026-05-03,False,Normal
+PLFS-2026-00697,HH-2026-01174,2,2026,Tamil Nadu,Chennai,Rural,Female,28,Currently Married,Middle,11.0,Self-Employed (Own Account Worker),33,23794,No,ENUM-119,2026-01-05,False,Normal
+PLFS-2026-00698,HH-2026-01174,3,2026,Tamil Nadu,Chennai,Urban,Female,57,Currently Married,Illiterate,31.0,Regular Salaried/Wage Employee,23,10659,No,ENUM-101,2026-03-20,False,Normal
+PLFS-2026-00699,HH-2026-01174,4,2026,Uttar Pradesh,Kanpur,Urban,Female,48,Currently Married,Illiterate,41.0,Casual Labour in Public Works,61,8672,No,ENUM-103,2026-02-19,False,Normal
+PLFS-2026-00700,HH-2026-01175,1,2026,Uttar Pradesh,Varanasi,Urban,Male,46,Widowed,Illiterate,81.0,Unemployed (Seeking/Available for Work),0,0,No,ENUM-113,2026-08-27,False,Normal
+PLFS-2026-00701,HH-2026-01175,2,2026,Uttar Pradesh,Agra,Rural,Male,65,Never Married,Illiterate,97.0,"Others (Disabled, Elderly, etc.)",0,0,No,ENUM-115,2026-06-16,False,Normal
+PLFS-2026-00702,HH-2026-01175,3,2026,Maharashtra,Nagpur,Rural,Male,55,Currently Married,Below Primary,11.0,Self-Employed (Own Account Worker),36,16480,No,ENUM-106,2026-10-03,False,Normal
+PLFS-2026-00703,HH-2026-01175,4,2026,Delhi,Central Delhi,Rural,Male,50,Never Married,Middle,51.0,Casual Labour in Other Works,58,6280,No,ENUM-106,2026-10-20,False,Normal
+PLFS-2026-00704,HH-2026-01176,1,2026,Maharashtra,Nashik,Urban,Female,36,Currently Married,Illiterate,11.0,Self-Employed (Own Account Worker),50,3000,No,ENUM-111,2026-03-03,False,Normal
+PLFS-2026-00705,HH-2026-01176,2,2026,Delhi,North Delhi,Urban,Male,2,Never Married,Illiterate,91.0,Attending Educational Institution,0,0,No,ENUM-124,2026-09-01,False,Normal
+PLFS-2026-00706,HH-2026-01176,3,2026,Karnataka,Mangaluru,Rural,Male,8,Currently Married,Higher Secondary,31.0,Regular Salaried/Wage Employee,55,65000,No,ENUM-116,2026-07-11,True,referential_age_child_earner
+PLFS-2026-00707,HH-2026-01176,4,2026,Tamil Nadu,Salem,Urban,Male,20,Never Married,Graduate,11.0,Self-Employed (Own Account Worker),54,8743,No,ENUM-105,2026-03-08,False,Normal
+PLFS-2026-00708,HH-2026-01177,1,2026,Delhi,South Delhi,Urban,Male,31,Currently Married,Graduate,91.0,Attending Educational Institution,0,0,No,ENUM-107,2026-05-23,False,Normal
+PLFS-2026-00709,HH-2026-01177,2,2026,Tamil Nadu,Chennai,Rural,Transgender,53,Currently Married,Illiterate,31.0,Regular Salaried/Wage Employee,48,32090,No,ENUM-101,2026-04-07,False,Normal
+PLFS-2026-00710,HH-2026-01177,3,2026,Delhi,East Delhi,Urban,Female,56,Never Married,Illiterate,41.0,Casual Labour in Public Works,51,9021,No,ENUM-113,2026-02-09,False,Normal
+PLFS-2026-00711,HH-2026-01177,4,2026,Delhi,East Delhi,Rural,Male,85,Never Married,Primary,97.0,"Others (Disabled, Elderly, etc.)",0,0,No,ENUM-117,2026-06-11,False,Normal
+PLFS-2026-00712,HH-2026-01178,1,2026,Maharashtra,Nashik,Urban,Female,31,Currently Married,Illiterate,81.0,Unemployed (Seeking/Available for Work),0,0,No,ENUM-124,2026-01-29,False,Normal
+PLFS-2026-00713,HH-2026-01178,2,2026,Uttar Pradesh,Varanasi,Urban,Male,2,Never Married,Illiterate,91.0,Attending Educational Institution,0,0,No,ENUM-118,2026-09-14,False,Normal
+PLFS-2026-00714,HH-2026-01178,3,2026,Maharashtra,Nagpur,Rural,Male,38,Currently Married,Higher Secondary,31.0,Regular Salaried/Wage Employee,61,22619,No,ENUM-109,2026-07-12,False,Normal
+PLFS-2026-00715,HH-2026-01178,4,2026,Karnataka,Hubballi,Rural,Female,68,Never Married,Middle,97.0,"Others (Disabled, Elderly, etc.)",0,0,No,ENUM-105,2026-07-04,False,Normal
+PLFS-2026-00716,HH-2026-01179,1,2026,Uttar Pradesh,Agra,Urban,Male,56,Widowed,Below Primary,11.0,Self-Employed (Own Account Worker),17,6203,No,ENUM-121,2026-03-16,False,Normal
+PLFS-2026-00717,HH-2026-01179,2,2026,Delhi,South Delhi,Urban,Male,26,Never Married,Diploma/Certificate,31.0,Regular Salaried/Wage Employee,33,11317,Hybrid Remote,ENUM-121,2026-02-17,False,Normal
+PLFS-2026-00718,HH-2026-01179,3,2026,Uttar Pradesh,Agra,Urban,Male,45,Currently Married,Middle,92.0,Attending Domestic Duties,0,0,No,ENUM-108,2026-05-23,False,Normal
+PLFS-2026-00719,HH-2026-01179,4,2026,Delhi,South Delhi,Urban,Female,43,Currently Married,Below Primary,12.0,Employer,42,22370,No,ENUM-115,2026-05-03,False,Normal
+PLFS-2026-00720,HH-2026-01180,1,2026,Delhi,East Delhi,Urban,Female,52,Currently Married,Below Primary,11.0,Self-Employed (Own Account Worker),39,9352,No,ENUM-115,2026-09-22,False,Normal
+PLFS-2026-00721,HH-2026-01180,2,2026,Karnataka,Bengaluru,Urban,Female,69,Currently Married,Higher Secondary,92.0,Attending Domestic Duties,0,0,No,ENUM-111,2026-07-13,False,Normal
+PLFS-2026-00722,HH-2026-01180,3,2026,Maharashtra,Nashik,Urban,Male,40,Widowed,Secondary,11.0,Self-Employed (Own Account Worker),40,25000,No,ENUM-901,2026-04-26,True,enumerator_digit_preference
+PLFS-2026-00723,HH-2026-01180,4,2026,Uttar Pradesh,Varanasi,Urban,Female,37,Currently Married,Higher Secondary,31.0,Regular Salaried/Wage Employee,56,37343,Full Remote,ENUM-114,2026-03-07,False,Normal
+PLFS-2026-00724,HH-2026-01181,1,2026,Karnataka,Mysuru,Urban,Female,42,Currently Married,Primary,11.0,Self-Employed (Own Account Worker),47,11392,No,ENUM-113,2026-06-24,False,Normal
+PLFS-2026-00725,HH-2026-01181,2,2026,Uttar Pradesh,Agra,Urban,Male,31,Widowed,Secondary,31.0,Regular Salaried/Wage Employee,22,12439,No,ENUM-102,2026-09-17,False,Normal
+PLFS-2026-00726,HH-2026-01181,3,2026,Delhi,Central Delhi,Rural,Male,52,Currently Married,Primary,51.0,Casual Labour in Other Works,39,6456,No,ENUM-121,2026-07-23,False,Normal
+PLFS-2026-00727,HH-2026-01181,4,2026,Tamil Nadu,Coimbatore,Rural,Female,33,Never Married,Below Primary,31.0,Regular Salaried/Wage Employee,27,10150,No,ENUM-113,2026-04-14,False,Normal
+PLFS-2026-00728,HH-2026-01182,1,2026,Karnataka,Mangaluru,Urban,Male,36,Currently Married,Post Graduate & Above,51.0,Casual Labour in Other Works,60,8257,No,ENUM-116,2026-07-27,False,Normal
+PLFS-2026-00729,HH-2026-01182,2,2026,Maharashtra,Pune,Urban,Female,30,Widowed,Below Primary,11.0,Self-Employed (Own Account Worker),40,20000,No,ENUM-901,2026-10-08,True,enumerator_digit_preference
+PLFS-2026-00730,HH-2026-01182,3,2026,Uttar Pradesh,Kanpur,Urban,Male,7,Never Married,Below Primary,91.0,Attending Educational Institution,0,0,No,ENUM-108,2026-08-20,False,Normal
+PLFS-2026-00731,HH-2026-01182,4,2026,Tamil Nadu,Salem,Urban,Male,29,Currently Married,Secondary,31.0,Regular Salaried/Wage Employee,43,13183,No,ENUM-108,2026-09-16,False,Normal
+PLFS-2026-00732,HH-2026-01183,1,2026,Maharashtra,Pune,Rural,Female,31,Never Married,Illiterate,31.0,Regular Salaried/Wage Employee,27,56907,Full Remote,ENUM-104,2026-02-10,False,Normal
+PLFS-2026-00733,HH-2026-01183,2,2026,Maharashtra,Mumbai,Urban,Female,24,Currently Married,Secondary,51.0,Casual Labour in Other Works,37,7281,No,ENUM-119,2026-10-13,False,Normal
+PLFS-2026-00734,HH-2026-01183,3,2026,Maharashtra,Mumbai,Urban,Female,8,Never Married,Middle,91.0,Attending Educational Institution,0,0,No,ENUM-101,2026-02-22,False,Normal
+PLFS-2026-00735,HH-2026-01183,4,2026,Uttar Pradesh,Kanpur,Rural,Female,11,Currently Married,Post Graduate & Above,51.0,Casual Labour in Other Works,55,11466,No,ENUM-112,2026-09-08,True,referential_age_postgrad
+PLFS-2026-00736,HH-2026-01184,1,2026,Tamil Nadu,Coimbatore,Urban,Male,31,Currently Married,Illiterate,51.0,Casual Labour in Other Works,54,5032,No,ENUM-113,2026-05-08,False,Normal
+PLFS-2026-00737,HH-2026-01184,2,2026,Tamil Nadu,Coimbatore,Urban,Male,6,Currently Married,Middle,31.0,Regular Salaried/Wage Employee,55,65000,No,ENUM-110,2026-04-07,True,referential_age_child_earner
+PLFS-2026-00738,HH-2026-01184,3,2026,Karnataka,Mysuru,Urban,Male,45,Currently Married,Middle,11.0,Self-Employed (Own Account Worker),32,6608,No,ENUM-113,2026-07-02,False,Normal
+PLFS-2026-00739,HH-2026-01184,4,2026,Maharashtra,Nashik,Rural,Male,15,Never Married,Secondary,11.0,Self-Employed (Own Account Worker),34,16295,No,ENUM-105,2026-04-29,False,Normal
+PLFS-2026-00740,HH-2026-01185,1,2026,Delhi,Central Delhi,Rural,Female,42,Never Married,Below Primary,31.0,Regular Salaried/Wage Employee,25,54714,Full Remote,ENUM-121,2026-05-17,False,Normal
+PLFS-2026-00741,HH-2026-01185,2,2026,Uttar Pradesh,Lucknow,Rural,Female,33,Divorced/Separated,Middle,81.0,Unemployed (Seeking/Available for Work),0,0,No,ENUM-108,2026-05-26,False,Normal
+PLFS-2026-00742,HH-2026-01185,3,2026,Karnataka,Mysuru,Urban,Male,15,Never Married,Middle,31.0,Regular Salaried/Wage Employee,32,5010,No,ENUM-102,2026-03-22,False,Normal
+PLFS-2026-00743,HH-2026-01185,4,2026,Karnataka,Bengaluru,Urban,Male,38,Currently Married,Illiterate,11.0,Self-Employed (Own Account Worker),47,18374,No,ENUM-107,2026-03-18,False,Normal
+PLFS-2026-00744,HH-2026-01186,1,2026,Delhi,North Delhi,Rural,Female,26,Never Married,Secondary,21.0,Unpaid Family Helper,0,0,No,ENUM-116,2026-02-04,False,Normal
+PLFS-2026-00745,HH-2026-01186,2,2026,Uttar Pradesh,Agra,Urban,Female,59,Currently Married,Primary,31.0,Regular Salaried/Wage Employee,47,25987,No,ENUM-118,2026-01-31,False,Normal
+PLFS-2026-00746,HH-2026-01186,3,2026,Delhi,South Delhi,Urban,Male,2,Never Married,Illiterate,91.0,Attending Educational Institution,0,0,No,ENUM-111,2026-05-13,False,Normal
+PLFS-2026-00747,HH-2026-01186,4,2026,Karnataka,Mangaluru,Urban,Male,41,Currently Married,Below Primary,11.0,Self-Employed (Own Account Worker),30,8423,No,ENUM-123,2026-09-05,False,Normal
+PLFS-2026-00748,HH-2026-01187,1,2026,Uttar Pradesh,Varanasi,Urban,Male,15,Never Married,Middle,81.0,Unemployed (Seeking/Available for Work),0,0,No,ENUM-112,2026-07-06,False,Normal
+PLFS-2026-00749,HH-2026-01187,2,2026,Karnataka,Bengaluru,Rural,Male,42,Never Married,Higher Secondary,11.0,Self-Employed (Own Account Worker),26,3000,No,ENUM-109,2026-09-30,False,Normal
+PLFS-2026-00750,HH-2026-01187,3,2026,Tamil Nadu,Coimbatore,Urban,Female,47,Currently Married,Primary,81.0,Unemployed (Seeking/Available for Work),0,0,No,ENUM-105,2026-03-19,False,Normal
+PLFS-2026-00751,HH-2026-01187,4,2026,Delhi,Central Delhi,Rural,Female,28,Currently Married,Higher Secondary,21.0,Unpaid Family Helper,0,0,No,ENUM-113,2026-02-24,False,Normal
+PLFS-2026-00752,HH-2026-01188,1,2026,Tamil Nadu,Coimbatore,Urban,Male,16,Never Married,Higher Secondary,11.0,Self-Employed (Own Account Worker),62,16448,No,ENUM-110,2026-07-29,False,Normal
+PLFS-2026-00753,HH-2026-01188,2,2026,Maharashtra,Pune,Rural,Female,35,Currently Married,Below Primary,31.0,Regular Salaried/Wage Employee,60,48222,No,ENUM-123,2026-06-12,False,Normal
+PLFS-2026-00754,HH-2026-01188,3,2026,Maharashtra,Pune,Urban,Female,60,Widowed,Illiterate,21.0,Unpaid Family Helper,0,0,No,ENUM-104,2026-03-01,False,Normal
+PLFS-2026-00755,HH-2026-01188,4,2026,Karnataka,Hubballi,Rural,Male,28,Never Married,Graduate,11.0,Self-Employed (Own Account Worker),50,13527,No,ENUM-110,2026-04-10,False,Normal
+PLFS-2026-00756,HH-2026-01189,1,2026,Tamil Nadu,Chennai,Rural,Male,37,Currently Married,Below Primary,12.0,Employer,44,14652,No,ENUM-114,2026-01-21,False,Normal
+PLFS-2026-00757,HH-2026-01189,2,2026,Karnataka,Bengaluru,Rural,Female,34,Currently Married,Below Primary,31.0,Regular Salaried/Wage Employee,47,18418,No,ENUM-123,2026-03-17,False,Normal
+PLFS-2026-00758,HH-2026-01189,3,2026,Karnataka,Mysuru,Urban,Male,55,Never Married,Illiterate,11.0,Self-Employed (Own Account Worker),36,20948,No,ENUM-106,2026-02-16,False,Normal
+PLFS-2026-00759,HH-2026-01189,4,2026,Maharashtra,Mumbai,Urban,Male,41,Currently Married,Below Primary,51.0,Casual Labour in Other Works,60,8921,No,ENUM-124,2026-10-20,False,Normal
+PLFS-2026-00760,HH-2026-01190,1,2026,Tamil Nadu,Coimbatore,Rural,Female,41,Currently Married,Secondary,81.0,Unemployed (Seeking/Available for Work),0,0,No,ENUM-106,2026-09-08,False,Normal
+PLFS-2026-00761,HH-2026-01190,2,2026,Tamil Nadu,Chennai,Urban,Female,25,Currently Married,Below Primary,21.0,Unpaid Family Helper,0,0,No,ENUM-101,2026-10-03,False,Normal
+PLFS-2026-00762,HH-2026-01190,3,2026,Tamil Nadu,Madurai,Urban,Female,27,Divorced/Separated,Illiterate,92.0,Attending Domestic Duties,0,0,No,ENUM-109,2026-02-15,False,Normal
+PLFS-2026-00763,HH-2026-01190,4,2026,Maharashtra,Pune,Rural,Male,16,Never Married,Higher Secondary,51.0,Casual Labour in Other Works,45,6472,No,ENUM-118,2026-02-24,False,Normal
+PLFS-2026-00764,HH-2026-01191,1,2026,Delhi,South Delhi,Urban,Male,16,Never Married,Secondary,92.0,Attending Domestic Duties,0,0,No,ENUM-121,2026-05-01,False,Normal
+PLFS-2026-00765,HH-2026-01191,2,2026,Tamil Nadu,Salem,Rural,Female,50,Currently Married,Middle,31.0,Regular Salaried/Wage Employee,55,26404,No,ENUM-112,2026-05-14,False,Normal
+PLFS-2026-00766,HH-2026-01191,3,2026,Maharashtra,Mumbai,Rural,Female,22,Currently Married,Below Primary,41.0,Casual Labour in Public Works,53,7005,No,ENUM-112,2026-05-07,False,Normal
+PLFS-2026-00767,HH-2026-01191,4,2026,Uttar Pradesh,Lucknow,Rural,Male,29,Never Married,Secondary,31.0,Regular Salaried/Wage Employee,44,11413,No,ENUM-101,2026-06-14,False,Normal
+PLFS-2026-00768,HH-2026-01192,1,2026,Karnataka,Hubballi,Rural,Male,36,Currently Married,Diploma/Certificate,31.0,Regular Salaried/Wage Employee,31,13564,No,ENUM-117,2026-10-22,False,Normal
+PLFS-2026-00769,HH-2026-01192,2,2026,Uttar Pradesh,Agra,Rural,Male,31,Never Married,Primary,51.0,Casual Labour in Other Works,29,4614,No,ENUM-101,2026-05-16,False,Normal
+PLFS-2026-00770,HH-2026-01192,3,2026,Tamil Nadu,Coimbatore,Rural,Female,22,Currently Married,Primary,31.0,Regular Salaried/Wage Employee,48,17606,No,ENUM-119,2026-09-09,False,Normal
+PLFS-2026-00771,HH-2026-01192,4,2026,Uttar Pradesh,Kanpur,Urban,Male,38,Currently Married,Below Primary,12.0,Employer,38,10318,No,ENUM-110,2026-09-04,False,Normal
+PLFS-2026-00772,HH-2026-01193,1,2026,Maharashtra,Nashik,Rural,Female,24,Widowed,Below Primary,11.0,Self-Employed (Own Account Worker),19,6279,No,ENUM-106,2026-02-03,False,Normal
+PLFS-2026-00773,HH-2026-01193,2,2026,Uttar Pradesh,Lucknow,Urban,Male,23,Never Married,Primary,11.0,Self-Employed (Own Account Worker),42,19084,No,ENUM-124,2026-05-25,False,Normal
+PLFS-2026-00774,HH-2026-01193,3,2026,Tamil Nadu,Coimbatore,Rural,Male,46,Currently Married,Illiterate,21.0,Unpaid Family Helper,0,0,No,ENUM-121,2026-06-22,False,Normal
+PLFS-2026-00775,HH-2026-01193,4,2026,Karnataka,Mangaluru,Urban,Male,50,Currently Married,Middle,92.0,Attending Domestic Duties,0,0,No,ENUM-105,2026-04-17,False,Normal
+PLFS-2026-00776,HH-2026-01194,1,2026,Maharashtra,Nagpur,Urban,Male,57,Currently Married,Illiterate,51.0,Casual Labour in Other Works,33,896206,No,ENUM-117,2026-05-23,True,statistical_casual_income_outlier
+PLFS-2026-00777,HH-2026-01194,2,2026,Tamil Nadu,Madurai,Rural,Male,38,Never Married,Graduate,11.0,Self-Employed (Own Account Worker),27,10687,No,ENUM-103,2026-06-10,False,Normal
+PLFS-2026-00778,HH-2026-01194,3,2026,Uttar Pradesh,Agra,Urban,Male,27,Currently Married,Illiterate,11.0,Self-Employed (Own Account Worker),40,9667,No,ENUM-124,2026-10-01,False,Normal
+PLFS-2026-00779,HH-2026-01194,4,2026,Tamil Nadu,Madurai,Rural,Male,35,Currently Married,Diploma/Certificate,31.0,Regular Salaried/Wage Employee,32,13881,No,ENUM-112,2026-02-26,False,Normal
+PLFS-2026-00780,HH-2026-01195,1,2026,Delhi,South Delhi,Urban,Male,56,Currently Married,Secondary,21.0,Unpaid Family Helper,0,0,No,ENUM-122,2026-04-09,False,Normal
+PLFS-2026-00781,HH-2026-01195,2,2026,Maharashtra,Pune,Rural,Female,37,Currently Married,Illiterate,92.0,Attending Domestic Duties,0,0,No,ENUM-108,2026-01-21,False,Normal
+PLFS-2026-00782,HH-2026-01195,3,2026,Delhi,North Delhi,Rural,Female,2,Never Married,Illiterate,91.0,Attending Educational Institution,0,0,No,ENUM-115,2026-04-20,False,Normal
+PLFS-2026-00783,HH-2026-01195,4,2026,Uttar Pradesh,Lucknow,Urban,Male,6,Currently Married,Higher Secondary,31.0,Regular Salaried/Wage Employee,55,65000,No,ENUM-120,2026-08-30,True,referential_age_child_earner
+PLFS-2026-00784,HH-2026-01196,1,2026,Delhi,Central Delhi,Rural,Male,33,Never Married,Below Primary,41.0,Casual Labour in Public Works,53,11345,No,ENUM-123,2026-08-28,False,Normal
+PLFS-2026-00785,HH-2026-01196,2,2026,Maharashtra,Nashik,Urban,Male,21,Currently Married,Primary,11.0,Self-Employed (Own Account Worker),18,11539,No,ENUM-103,2026-01-22,False,Normal
+PLFS-2026-00786,HH-2026-01196,3,2026,Delhi,Central Delhi,Urban,Female,36,Currently Married,Higher Secondary,31.0,Regular Salaried/Wage Employee,34,9489,Hybrid Remote,ENUM-121,2026-05-17,False,Normal
+PLFS-2026-00787,HH-2026-01196,4,2026,Delhi,East Delhi,Rural,Male,41,Widowed,Illiterate,11.0,Self-Employed (Own Account Worker),43,6509,No,ENUM-103,2026-02-19,False,Normal
+PLFS-2026-00788,HH-2026-01197,1,2026,Tamil Nadu,Salem,Urban,Female,37,Widowed,Secondary,31.0,Regular Salaried/Wage Employee,22,19453,No,ENUM-102,2026-07-10,False,Normal
+PLFS-2026-00789,HH-2026-01197,2,2026,Delhi,Central Delhi,Urban,Female,34,Currently Married,Secondary,91.0,Attending Educational Institution,0,0,No,ENUM-116,2026-10-05,False,Normal
+PLFS-2026-00790,HH-2026-01197,3,2026,Uttar Pradesh,Varanasi,Urban,Female,68,Currently Married,Below Primary,97.0,"Others (Disabled, Elderly, etc.)",0,0,No,ENUM-115,2026-09-21,False,Normal
+PLFS-2026-00791,HH-2026-01197,4,2026,Delhi,East Delhi,Urban,Female,11,Never Married,Post Graduate & Above,91.0,Attending Educational Institution,0,0,No,ENUM-115,2026-03-29,True,referential_age_postgrad
+PLFS-2026-00792,HH-2026-01198,1,2026,Uttar Pradesh,Lucknow,Urban,Female,19,Currently Married,Higher Secondary,21.0,Unpaid Family Helper,0,0,No,ENUM-122,2026-08-12,False,Normal
+PLFS-2026-00793,HH-2026-01198,2,2026,Tamil Nadu,Coimbatore,Rural,Female,14,Never Married,Secondary,51.0,Casual Labour in Other Works,57,7080,No,ENUM-108,2026-04-29,False,Normal
+PLFS-2026-00794,HH-2026-01198,3,2026,Delhi,North Delhi,Urban,Female,21,Currently Married,Secondary,31.0,Regular Salaried/Wage Employee,48,5000,Full Remote,ENUM-111,2026-03-03,False,Normal
+PLFS-2026-00795,HH-2026-01198,4,2026,Maharashtra,Pune,Rural,Male,34,Currently Married,Illiterate,11.0,Self-Employed (Own Account Worker),20,20036,No,ENUM-124,2026-07-10,False,Normal
+PLFS-2026-00796,HH-2026-01199,1,2026,Uttar Pradesh,Varanasi,Rural,Male,67,Currently Married,Post Graduate & Above,97.0,"Others (Disabled, Elderly, etc.)",40,25000,No,ENUM-901,2026-06-20,True,enumerator_digit_preference
+PLFS-2026-00797,HH-2026-01199,2,2026,Delhi,North Delhi,Rural,Female,54,Currently Married,Secondary,11.0,Self-Employed (Own Account Worker),31,11025,No,ENUM-104,2026-05-06,False,Normal
+PLFS-2026-00798,HH-2026-01199,3,2026,Karnataka,Mysuru,Urban,Male,39,Never Married,Illiterate,11.0,Self-Employed (Own Account Worker),43,28437,No,ENUM-112,2026-10-23,False,Normal
+PLFS-2026-00799,HH-2026-01199,4,2026,Karnataka,Mangaluru,Urban,Female,41,Currently Married,Illiterate,41.0,Casual Labour in Public Works,51,6857,No,ENUM-106,2026-01-20,False,Normal
+PLFS-2026-00800,HH-2026-01200,1,2026,Uttar Pradesh,Lucknow,Rural,Male,26,Currently Married,Higher Secondary,91.0,Attending Educational Institution,0,0,No,ENUM-123,2026-02-14,False,Normal
+PLFS-2026-00801,HH-2026-01200,2,2026,Delhi,Central Delhi,Rural,Male,35,Never Married,Middle,11.0,Self-Employed (Own Account Worker),50,4879,No,ENUM-108,2026-04-24,False,Normal
+PLFS-2026-00802,HH-2026-01200,3,2026,Karnataka,Bengaluru,Rural,Male,53,Never Married,Middle,12.0,Employer,21,15140,No,ENUM-112,2026-08-03,False,Normal
+PLFS-2026-00803,HH-2026-01200,4,2026,Tamil Nadu,Salem,Rural,Male,40,Currently Married,Illiterate,51.0,Casual Labour in Other Works,44,8482,No,ENUM-115,2026-03-24,False,Normal
+PLFS-2026-00804,HH-2026-01201,1,2026,Maharashtra,Pune,Rural,Female,26,Currently Married,Middle,31.0,Regular Salaried/Wage Employee,50,19399,No,ENUM-107,2026-03-10,False,Normal
+PLFS-2026-00805,HH-2026-01201,2,2026,Karnataka,Hubballi,Urban,Female,23,Currently Married,Below Primary,31.0,Regular Salaried/Wage Employee,39,19058,Hybrid Remote,ENUM-124,2026-01-21,False,Normal
+PLFS-2026-00806,HH-2026-01201,3,2026,Maharashtra,Mumbai,Rural,Female,48,Never Married,Illiterate,31.0,Regular Salaried/Wage Employee,49,22476,No,ENUM-124,2026-08-20,False,Normal
+PLFS-2026-00807,HH-2026-01201,4,2026,Delhi,South Delhi,Rural,Female,41,Currently Married,Graduate,11.0,Self-Employed (Own Account Worker),40,25878,No,ENUM-123,2026-10-01,False,Normal
+PLFS-2026-00808,HH-2026-01202,1,2026,Uttar Pradesh,Lucknow,Urban,Male,24,Currently Married,Illiterate,11.0,Self-Employed (Own Account Worker),30,25134,No,ENUM-104,2026-08-31,False,Normal
+PLFS-2026-00809,HH-2026-01202,2,2026,Tamil Nadu,Chennai,Rural,Male,60,Never Married,Primary,11.0,Self-Employed (Own Account Worker),49,40377,No,ENUM-108,2026-06-19,False,Normal
+PLFS-2026-00810,HH-2026-01202,3,2026,Tamil Nadu,Madurai,Urban,Male,34,Currently Married,Below Primary,31.0,Regular Salaried/Wage Employee,30,15903,No,ENUM-124,2026-09-21,False,Normal
+PLFS-2026-00811,HH-2026-01202,4,2026,Delhi,North Delhi,Urban,Female,58,Currently Married,Illiterate,41.0,Casual Labour in Public Works,40,7158,No,ENUM-121,2026-09-09,False,Normal
+PLFS-2026-00812,HH-2026-01203,1,2026,Uttar Pradesh,Kanpur,Urban,Male,16,Never Married,Secondary,31.0,Regular Salaried/Wage Employee,29,22157,No,ENUM-118,2026-05-07,False,Normal
+PLFS-2026-00813,HH-2026-01203,2,2026,Karnataka,Mangaluru,Urban,Female,61,Currently Married,Graduate,31.0,Regular Salaried/Wage Employee,42,8318,No,ENUM-123,2026-06-04,False,Normal
+PLFS-2026-00814,HH-2026-01203,3,2026,Karnataka,Bengaluru,Urban,Male,39,Currently Married,Illiterate,31.0,Regular Salaried/Wage Employee,35,19334,Hybrid Remote,ENUM-111,2026-09-28,False,Normal
+PLFS-2026-00815,HH-2026-01203,4,2026,Tamil Nadu,Chennai,Rural,Male,58,Currently Married,Primary,31.0,Regular Salaried/Wage Employee,38,15588,Hybrid Remote,ENUM-106,2026-06-22,False,Normal
+PLFS-2026-00816,HH-2026-01204,1,2026,Tamil Nadu,Coimbatore,Urban,Female,38,Currently Married,Primary,31.0,Regular Salaried/Wage Employee,29,10717,No,ENUM-110,2026-03-03,False,Normal
+PLFS-2026-00817,HH-2026-01204,2,2026,Tamil Nadu,Salem,Urban,Female,50,Currently Married,Primary,51.0,Casual Labour in Other Works,54,6926,No,ENUM-120,2026-02-20,False,Normal
+PLFS-2026-00818,HH-2026-01204,3,2026,Tamil Nadu,Coimbatore,Urban,Transgender,11,Never Married,Illiterate,91.0,Attending Educational Institution,0,0,No,ENUM-106,2026-08-31,False,Normal
+PLFS-2026-00819,HH-2026-01204,4,2026,Delhi,Central Delhi,Rural,Male,29,Currently Married,Diploma/Certificate,91.0,Attending Educational Institution,0,0,No,ENUM-122,2026-07-16,False,Normal
+PLFS-2026-00820,HH-2026-01205,1,2026,Tamil Nadu,Coimbatore,Urban,Male,43,Currently Married,Primary,92.0,Attending Domestic Duties,0,0,No,ENUM-101,2026-03-25,False,Normal
+PLFS-2026-00821,HH-2026-01205,2,2026,Uttar Pradesh,Varanasi,Urban,Male,20,Never Married,Secondary,11.0,Self-Employed (Own Account Worker),59,6861,No,ENUM-109,2026-07-04,False,Normal
+PLFS-2026-00822,HH-2026-01205,3,2026,Delhi,North Delhi,Urban,Male,49,Never Married,Higher Secondary,92.0,Attending Domestic Duties,0,0,No,ENUM-114,2026-09-09,False,Normal
+PLFS-2026-00823,HH-2026-01205,4,2026,Delhi,North Delhi,Rural,Male,20,Widowed,Middle,91.0,Attending Educational Institution,0,0,No,ENUM-106,2026-01-09,False,Normal
+PLFS-2026-00824,HH-2026-01206,1,2026,Tamil Nadu,Coimbatore,Urban,Male,73,Currently Married,Primary,97.0,"Others (Disabled, Elderly, etc.)",0,0,No,ENUM-108,2026-05-14,False,Normal
+PLFS-2026-00825,HH-2026-01206,2,2026,Tamil Nadu,Coimbatore,Rural,Female,8,Never Married,Illiterate,91.0,Attending Educational Institution,0,0,No,ENUM-124,2026-10-20,False,Normal
+PLFS-2026-00826,HH-2026-01206,3,2026,Tamil Nadu,Chennai,Rural,Female,18,Never Married,Illiterate,51.0,Casual Labour in Other Works,46,7446,No,ENUM-117,2026-02-14,False,Normal
+PLFS-2026-00827,HH-2026-01206,4,2026,Tamil Nadu,Coimbatore,Urban,Male,2,Never Married,Illiterate,91.0,Attending Educational Institution,0,0,No,ENUM-122,2026-05-17,False,Normal
+PLFS-2026-00828,HH-2026-01207,1,2026,Uttar Pradesh,Varanasi,Urban,Male,2,Never Married,Illiterate,91.0,Attending Educational Institution,0,0,No,ENUM-112,2026-01-07,False,Normal
+PLFS-2026-00829,HH-2026-01207,2,2026,Tamil Nadu,Salem,Rural,Female,40,Currently Married,Primary,91.0,Attending Educational Institution,0,0,No,ENUM-118,2026-09-26,False,Normal
+PLFS-2026-00830,HH-2026-01207,3,2026,Uttar Pradesh,Varanasi,Rural,Male,33,Currently Married,Middle,11.0,Self-Employed (Own Account Worker),39,4326,No,ENUM-113,2026-03-30,False,Normal
+PLFS-2026-00831,HH-2026-01207,4,2026,Delhi,Central Delhi,Urban,Male,32,Currently Married,Primary,41.0,Casual Labour in Public Works,27,4395,No,ENUM-106,2026-06-06,False,Normal
+PLFS-2026-00832,HH-2026-01208,1,2026,Tamil Nadu,Salem,Rural,Male,18,Currently Married,Below Primary,21.0,Unpaid Family Helper,0,0,No,ENUM-122,2026-03-11,False,Normal
+PLFS-2026-00833,HH-2026-01208,2,2026,Maharashtra,Nashik,Rural,Male,36,Never Married,Higher Secondary,81.0,Unemployed (Seeking/Available for Work),0,0,No,ENUM-118,2026-10-14,False,Normal
+PLFS-2026-00834,HH-2026-01208,3,2026,Maharashtra,Mumbai,Urban,Male,61,Never Married,Below Primary,11.0,Self-Employed (Own Account Worker),25,14558,No,ENUM-105,2026-09-30,False,Normal
+PLFS-2026-00835,HH-2026-01208,4,2026,Karnataka,Mangaluru,Rural,Male,23,Widowed,Diploma/Certificate,11.0,Self-Employed (Own Account Worker),30,12150,No,ENUM-124,2026-06-25,False,Normal
+PLFS-2026-00836,HH-2026-01209,1,2026,Maharashtra,Mumbai,Urban,Male,32,Currently Married,Secondary,51.0,Casual Labour in Other Works,54,852184,No,ENUM-118,2026-06-06,True,statistical_casual_income_outlier
+PLFS-2026-00837,HH-2026-01209,2,2026,Uttar Pradesh,Lucknow,Rural,Female,33,Currently Married,Below Primary,91.0,Attending Educational Institution,0,0,No,ENUM-101,2026-03-16,False,Normal
+PLFS-2026-00838,HH-2026-01209,3,2026,Uttar Pradesh,Agra,Urban,Female,18,Currently Married,Middle,81.0,Unemployed (Seeking/Available for Work),0,0,No,ENUM-115,2026-01-02,False,Normal
+PLFS-2026-00839,HH-2026-01209,4,2026,Maharashtra,Nagpur,Rural,Male,48,Currently Married,Diploma/Certificate,31.0,Regular Salaried/Wage Employee,49,16244,No,ENUM-106,2026-07-24,False,Normal
+PLFS-2026-00840,HH-2026-01210,1,2026,Karnataka,Mangaluru,Urban,Female,2,Never Married,Illiterate,91.0,Attending Educational Institution,0,0,No,ENUM-106,2026-01-02,False,Normal
+PLFS-2026-00841,HH-2026-01210,2,2026,Karnataka,Mangaluru,Rural,Female,57,Currently Married,Primary,11.0,Self-Employed (Own Account Worker),35,15170,No,ENUM-101,2026-05-28,False,Normal
+PLFS-2026-00842,HH-2026-01210,3,2026,Maharashtra,Mumbai,Rural,Male,43,Currently Married,Graduate,91.0,Attending Educational Institution,0,0,No,ENUM-115,2026-09-06,False,Normal
+PLFS-2026-00843,HH-2026-01210,4,2026,Delhi,South Delhi,Urban,Male,37,Currently Married,Secondary,51.0,Casual Labour in Other Works,45,7063,No,ENUM-113,2026-02-14,False,Normal
+PLFS-2026-00844,HH-2026-01211,1,2026,Delhi,East Delhi,Rural,Male,42,Currently Married,Below Primary,31.0,Regular Salaried/Wage Employee,32,44258,No,ENUM-116,2026-06-19,False,Normal
+PLFS-2026-00845,HH-2026-01211,2,2026,Maharashtra,Nagpur,Rural,Male,46,Divorced/Separated,Middle,21.0,Unpaid Family Helper,0,0,No,ENUM-115,2026-01-17,False,Normal
+PLFS-2026-00846,HH-2026-01211,3,2026,Uttar Pradesh,Varanasi,Urban,Female,39,Never Married,Primary,21.0,Unpaid Family Helper,0,0,No,ENUM-124,2026-07-03,False,Normal
+PLFS-2026-00847,HH-2026-01211,4,2026,Karnataka,Bengaluru,Rural,Female,2,Never Married,Illiterate,91.0,Attending Educational Institution,0,0,No,ENUM-104,2026-07-12,False,Normal
+PLFS-2026-00848,HH-2026-01212,1,2026,Karnataka,Mangaluru,Urban,Male,8,Currently Married,Illiterate,31.0,Regular Salaried/Wage Employee,55,65000,No,ENUM-115,2026-07-10,True,referential_age_child_earner
+PLFS-2026-00849,HH-2026-01212,2,2026,Uttar Pradesh,Agra,Rural,Female,55,Currently Married,Illiterate,31.0,Regular Salaried/Wage Employee,49,11241,No,ENUM-109,2026-01-16,False,Normal
+PLFS-2026-00850,HH-2026-01212,3,2026,Karnataka,Mysuru,Urban,Female,32,Currently Married,Middle,31.0,Regular Salaried/Wage Employee,24,26370,No,ENUM-104,2026-03-18,False,Normal
+PLFS-2026-00851,HH-2026-01212,4,2026,Delhi,South Delhi,Urban,Male,58,Never Married,Secondary,41.0,Casual Labour in Public Works,40,20000,No,ENUM-901,2026-09-13,True,enumerator_digit_preference
+PLFS-2026-00852,HH-2026-01213,1,2026,Delhi,East Delhi,Urban,Female,46,Currently Married,Below Primary,12.0,Employer,27,4207,No,ENUM-120,2026-04-25,False,Normal
+PLFS-2026-00853,HH-2026-01213,2,2026,Uttar Pradesh,Agra,Urban,Male,47,Widowed,Secondary,31.0,Regular Salaried/Wage Employee,48,81431,No,ENUM-114,2026-01-27,False,Normal
+PLFS-2026-00854,HH-2026-01213,3,2026,Uttar Pradesh,Varanasi,Urban,Male,22,Currently Married,Middle,51.0,Casual Labour in Other Works,47,7640,No,ENUM-112,2026-05-17,False,Normal
+PLFS-2026-00855,HH-2026-01213,4,2026,Karnataka,Mysuru,Rural,Male,58,Widowed,Below Primary,41.0,Casual Labour in Public Works,41,5872,No,ENUM-102,2026-06-30,False,Normal
+PLFS-2026-00856,HH-2026-01214,1,2026,Uttar Pradesh,Kanpur,Rural,Male,47,Widowed,Middle,91.0,Attending Educational Institution,172,0,No,ENUM-104,2026-05-06,True,statistical_impossible_hours
+PLFS-2026-00857,HH-2026-01214,2,2026,Uttar Pradesh,Varanasi,Rural,Male,57,Currently Married,Middle,31.0,Regular Salaried/Wage Employee,49,16889,No,ENUM-108,2026-01-01,False,Normal
+PLFS-2026-00858,HH-2026-01214,3,2026,Delhi,East Delhi,Rural,Female,30,Never Married,Primary,11.0,Self-Employed (Own Account Worker),40,9104,No,ENUM-117,2026-09-12,False,Normal
+PLFS-2026-00859,HH-2026-01214,4,2026,Delhi,North Delhi,Rural,Female,24,Never Married,Primary,31.0,Regular Salaried/Wage Employee,46,48294,No,ENUM-114,2026-06-29,False,Normal
+PLFS-2026-00860,HH-2026-01215,1,2026,Delhi,South Delhi,Urban,Male,51,Currently Married,Secondary,11.0,Self-Employed (Own Account Worker),43,21362,No,ENUM-123,2026-08-01,False,Normal
+PLFS-2026-00861,HH-2026-01215,2,2026,Uttar Pradesh,Agra,Urban,Male,29,Currently Married,Illiterate,92.0,Attending Domestic Duties,0,0,No,ENUM-122,2026-10-02,False,Normal
+PLFS-2026-00862,HH-2026-01215,3,2026,Tamil Nadu,Coimbatore,Rural,Female,59,Currently Married,Graduate,11.0,Self-Employed (Own Account Worker),46,3120,No,ENUM-108,2026-04-02,False,Normal
+PLFS-2026-00863,HH-2026-01215,4,2026,Maharashtra,Nashik,Rural,Male,16,Never Married,Higher Secondary,31.0,Regular Salaried/Wage Employee,41,10560,No,ENUM-119,2026-03-07,False,Normal
+PLFS-2026-00864,HH-2026-01216,1,2026,Karnataka,Hubballi,Urban,Female,37,Currently Married,Illiterate,31.0,Regular Salaried/Wage Employee,32,9784,No,ENUM-103,2026-02-21,False,Normal
+PLFS-2026-00865,HH-2026-01216,2,2026,Tamil Nadu,Coimbatore,Rural,Female,36,Never Married,Illiterate,31.0,Regular Salaried/Wage Employee,40,20000,No,ENUM-901,2026-09-02,True,enumerator_digit_preference
+PLFS-2026-00866,HH-2026-01216,3,2026,Karnataka,Bengaluru,Rural,Male,36,Currently Married,Illiterate,11.0,Self-Employed (Own Account Worker),46,18667,No,ENUM-110,2026-04-15,False,Normal
+PLFS-2026-00867,HH-2026-01216,4,2026,Uttar Pradesh,Agra,Urban,Male,20,Never Married,Middle,11.0,Self-Employed (Own Account Worker),40,20000,No,ENUM-901,2026-10-15,True,enumerator_digit_preference
+PLFS-2026-00868,HH-2026-01217,1,2026,Delhi,East Delhi,Rural,Male,6,Never Married,Primary,91.0,Attending Educational Institution,0,0,No,ENUM-115,2026-05-10,False,Normal
+PLFS-2026-00869,HH-2026-01217,2,2026,Tamil Nadu,Madurai,Rural,Male,46,Currently Married,Secondary,11.0,Self-Employed (Own Account Worker),44,57354,No,ENUM-124,2026-06-12,False,Normal
+PLFS-2026-00870,HH-2026-01217,3,2026,Delhi,Central Delhi,Rural,Male,11,Never Married,Middle,91.0,Attending Educational Institution,0,0,No,ENUM-102,2026-08-27,False,Normal
+PLFS-2026-00871,HH-2026-01217,4,2026,Tamil Nadu,Madurai,Rural,Female,2,Never Married,Illiterate,91.0,Attending Educational Institution,0,0,No,ENUM-115,2026-03-08,False,Normal
+PLFS-2026-00872,HH-2026-01218,1,2026,Delhi,Central Delhi,Urban,Male,20,Currently Married,Illiterate,31.0,Regular Salaried/Wage Employee,33,11394,No,ENUM-106,2026-08-17,False,Normal
+PLFS-2026-00873,HH-2026-01218,2,2026,Uttar Pradesh,Varanasi,Urban,Male,44,Currently Married,Illiterate,91.0,Attending Educational Institution,0,0,No,ENUM-106,2026-02-02,False,Normal
+PLFS-2026-00874,HH-2026-01218,3,2026,Delhi,South Delhi,Rural,Male,28,Divorced/Separated,Secondary,92.0,Attending Domestic Duties,0,0,No,ENUM-101,2026-09-16,False,Normal
+PLFS-2026-00875,HH-2026-01218,4,2026,Karnataka,Mangaluru,Rural,Female,59,Currently Married,Primary,11.0,Self-Employed (Own Account Worker),44,18895,No,ENUM-103,2026-04-17,False,Normal
+PLFS-2026-00876,HH-2026-01219,1,2026,Tamil Nadu,Coimbatore,Urban,Male,32,Never Married,Middle,51.0,Casual Labour in Other Works,49,2919,No,ENUM-119,2026-01-12,False,Normal
+PLFS-2026-00877,HH-2026-01219,2,2026,Uttar Pradesh,Lucknow,Urban,Female,33,Currently Married,Illiterate,11.0,Self-Employed (Own Account Worker),38,13573,No,ENUM-106,2026-01-24,False,Normal
+PLFS-2026-00878,HH-2026-01219,3,2026,Karnataka,Mangaluru,Rural,Female,48,Currently Married,Middle,31.0,Regular Salaried/Wage Employee,56,14283,No,ENUM-104,2026-06-23,False,Normal
+PLFS-2026-00879,HH-2026-01219,4,2026,Delhi,North Delhi,Rural,Female,24,Currently Married,Post Graduate & Above,11.0,Self-Employed (Own Account Worker),44,44523,No,ENUM-101,2026-03-26,False,Normal
+PLFS-2026-00880,HH-2026-01220,1,2026,Delhi,East Delhi,Rural,Female,42,Currently Married,Primary,31.0,Regular Salaried/Wage Employee,39,34163,Hybrid Remote,ENUM-107,2026-07-10,False,Normal
+PLFS-2026-00881,HH-2026-01220,2,2026,Karnataka,Mangaluru,Rural,Male,22,Currently Married,Secondary,11.0,Self-Employed (Own Account Worker),37,27591,No,ENUM-101,2026-01-01,False,Normal
+PLFS-2026-00882,HH-2026-01220,3,2026,Delhi,East Delhi,Rural,Female,9,Never Married,Below Primary,91.0,Attending Educational Institution,0,0,No,ENUM-120,2026-05-01,False,Normal
+PLFS-2026-00883,HH-2026-01220,4,2026,Karnataka,Mangaluru,Urban,Male,2,Never Married,Illiterate,91.0,Attending Educational Institution,0,0,No,ENUM-106,2026-05-09,False,Normal
+PLFS-2026-00884,HH-2026-01221,1,2026,Karnataka,Bengaluru,Rural,Male,28,Never Married,Primary,31.0,Regular Salaried/Wage Employee,32,18061,No,ENUM-101,2026-03-20,False,Normal
+PLFS-2026-00885,HH-2026-01221,2,2026,Uttar Pradesh,Kanpur,Urban,Male,60,Never Married,Illiterate,21.0,Unpaid Family Helper,0,0,No,ENUM-109,2026-06-13,False,Normal
+PLFS-2026-00886,HH-2026-01221,3,2026,Karnataka,Mysuru,Urban,Male,23,Currently Married,Primary,11.0,Self-Employed (Own Account Worker),35,7024,No,ENUM-107,2026-03-19,False,Normal
+PLFS-2026-00887,HH-2026-01221,4,2026,Tamil Nadu,Chennai,Rural,Female,51,Widowed,Primary,92.0,Attending Domestic Duties,0,0,No,ENUM-121,2026-02-24,False,Normal
+PLFS-2026-00888,HH-2026-01222,1,2026,Delhi,North Delhi,Urban,Male,4,Never Married,Illiterate,91.0,Attending Educational Institution,0,0,No,ENUM-124,2026-09-21,False,Normal
+PLFS-2026-00889,HH-2026-01222,2,2026,Tamil Nadu,Chennai,Rural,Female,47,Currently Married,Primary,91.0,Attending Educational Institution,40,20000,No,ENUM-901,2026-02-13,True,enumerator_digit_preference
+PLFS-2026-00890,HH-2026-01222,3,2026,Tamil Nadu,Madurai,Urban,Male,27,Currently Married,Illiterate,31.0,Regular Salaried/Wage Employee,55,9150,No,ENUM-115,2026-05-28,False,Normal
+PLFS-2026-00891,HH-2026-01222,4,2026,Delhi,North Delhi,Rural,Female,32,Currently Married,Primary,91.0,Attending Educational Institution,0,0,No,ENUM-114,2026-09-29,False,Normal
+PLFS-2026-00892,HH-2026-01223,1,2026,Maharashtra,Nagpur,Urban,Female,45,Divorced/Separated,Primary,92.0,Attending Domestic Duties,0,0,No,ENUM-124,2026-01-24,False,Normal
+PLFS-2026-00893,HH-2026-01223,2,2026,Uttar Pradesh,Agra,Urban,Female,41,Currently Married,Graduate,41.0,Casual Labour in Public Works,35,7458,No,ENUM-111,2026-09-06,False,Normal
+PLFS-2026-00894,HH-2026-01223,3,2026,Uttar Pradesh,Kanpur,Urban,Female,13,Never Married,Middle,91.0,Attending Educational Institution,40,20000,No,ENUM-901,2026-05-24,True,enumerator_digit_preference
+PLFS-2026-00895,HH-2026-01223,4,2026,Delhi,Central Delhi,Rural,Male,67,Currently Married,Middle,97.0,"Others (Disabled, Elderly, etc.)",0,0,No,ENUM-108,2026-02-16,False,Normal
+PLFS-2026-00896,HH-2026-01224,1,2026,Uttar Pradesh,Agra,Rural,Male,46,Currently Married,Middle,31.0,Regular Salaried/Wage Employee,46,17871,Hybrid Remote,ENUM-119,2026-04-02,False,Normal
+PLFS-2026-00897,HH-2026-01224,2,2026,Maharashtra,Mumbai,Rural,Male,2,Never Married,Illiterate,91.0,Attending Educational Institution,0,0,No,ENUM-110,2026-06-09,False,Normal
+PLFS-2026-00898,HH-2026-01224,3,2026,Delhi,Central Delhi,Rural,Male,48,Currently Married,Secondary,31.0,Regular Salaried/Wage Employee,44,44642,No,ENUM-117,2026-10-24,False,Normal
+PLFS-2026-00899,HH-2026-01224,4,2026,Delhi,Central Delhi,Rural,Male,39,Never Married,Post Graduate & Above,92.0,Attending Domestic Duties,0,0,No,ENUM-108,2026-07-12,False,Normal
+PLFS-2026-00900,HH-2026-01225,1,2026,Uttar Pradesh,Varanasi,Urban,Male,37,Currently Married,Secondary,31.0,Regular Salaried/Wage Employee,46,12273,No,ENUM-123,2026-02-07,False,Normal
+PLFS-2026-00901,HH-2026-01225,2,2026,Maharashtra,Nashik,Rural,Male,73,Currently Married,Illiterate,97.0,"Others (Disabled, Elderly, etc.)",0,0,No,ENUM-117,2026-01-10,False,Normal
+PLFS-2026-00902,HH-2026-01225,3,2026,Maharashtra,Pune,Rural,Male,21,Currently Married,Illiterate,51.0,Casual Labour in Other Works,41,12149,No,ENUM-120,2026-05-14,False,Normal
+PLFS-2026-00903,HH-2026-01225,4,2026,Maharashtra,Nashik,Urban,Male,38,Widowed,Secondary,31.0,Regular Salaried/Wage Employee,30,8630,Full Remote,ENUM-103,2026-03-23,False,Normal
+PLFS-2026-00904,HH-2026-01226,1,2026,Tamil Nadu,Coimbatore,Rural,Female,25,Never Married,Below Primary,81.0,Unemployed (Seeking/Available for Work),0,0,No,ENUM-121,2026-02-27,False,Normal
+PLFS-2026-00905,HH-2026-01226,2,2026,Delhi,North Delhi,Urban,Female,28,Currently Married,Primary,91.0,Attending Educational Institution,0,0,No,ENUM-124,2026-04-26,False,Normal
+PLFS-2026-00906,HH-2026-01226,3,2026,Maharashtra,Pune,Rural,Female,17,Never Married,Higher Secondary,81.0,Unemployed (Seeking/Available for Work),0,0,No,ENUM-107,2026-01-08,False,Normal
+PLFS-2026-00907,HH-2026-01226,4,2026,Karnataka,Mysuru,Rural,Male,26,Widowed,Primary,21.0,Unpaid Family Helper,0,0,No,ENUM-109,2026-04-29,False,Normal
+PLFS-2026-00908,HH-2026-01227,1,2026,Maharashtra,Nashik,Rural,Female,35,Currently Married,Illiterate,31.0,Regular Salaried/Wage Employee,45,15055,No,ENUM-108,2026-09-18,False,Normal
+PLFS-2026-00909,HH-2026-01227,2,2026,Delhi,North Delhi,Rural,Female,55,Currently Married,Middle,31.0,Regular Salaried/Wage Employee,44,11222,No,ENUM-117,2026-06-26,False,Normal
+PLFS-2026-00910,HH-2026-01227,3,2026,Delhi,North Delhi,Rural,Male,52,Currently Married,Graduate,21.0,Unpaid Family Helper,0,0,No,ENUM-116,2026-08-27,False,Normal
+PLFS-2026-00911,HH-2026-01227,4,2026,Karnataka,Mangaluru,Urban,Female,45,Currently Married,Middle,41.0,Casual Labour in Public Works,43,6275,No,ENUM-118,2026-02-05,False,Normal
+PLFS-2026-00912,HH-2026-01228,1,2026,Delhi,East Delhi,Urban,Female,37,Currently Married,Primary,31.0,Regular Salaried/Wage Employee,49,7975,Hybrid Remote,ENUM-110,2026-06-15,False,Normal
+PLFS-2026-00913,HH-2026-01228,2,2026,Delhi,North Delhi,Urban,Male,5,Never Married,Illiterate,91.0,Attending Educational Institution,0,0,No,ENUM-109,2026-07-27,False,Normal
+PLFS-2026-00914,HH-2026-01228,3,2026,Delhi,East Delhi,Rural,Male,8,Never Married,Primary,91.0,Attending Educational Institution,0,0,No,ENUM-108,2026-06-05,False,Normal
+PLFS-2026-00915,HH-2026-01228,4,2026,Tamil Nadu,Coimbatore,Urban,Female,17,Never Married,Higher Secondary,,MISSING,31,8850,No,ENUM-120,2026-10-16,True,existential_missing_activity
+PLFS-2026-00916,HH-2026-01229,1,2026,Delhi,Central Delhi,Urban,Male,52,Never Married,Illiterate,21.0,Unpaid Family Helper,0,0,No,ENUM-117,2026-09-16,False,Normal
+PLFS-2026-00917,HH-2026-01229,2,2026,Uttar Pradesh,Varanasi,Urban,Female,29,Currently Married,Middle,21.0,Unpaid Family Helper,0,0,No,ENUM-115,2026-01-10,False,Normal
+PLFS-2026-00918,HH-2026-01229,3,2026,Uttar Pradesh,Lucknow,Urban,Female,11,Never Married,Post Graduate & Above,11.0,Self-Employed (Own Account Worker),31,5903,No,ENUM-121,2026-08-10,True,referential_age_postgrad
+PLFS-2026-00919,HH-2026-01229,4,2026,Karnataka,Hubballi,Rural,Female,38,Currently Married,Graduate,11.0,Self-Employed (Own Account Worker),30,7302,No,ENUM-101,2026-04-14,False,Normal
+PLFS-2026-00920,HH-2026-01230,1,2026,Karnataka,Mysuru,Rural,Male,36,Never Married,Illiterate,11.0,Self-Employed (Own Account Worker),31,10593,No,ENUM-102,2026-07-28,False,Normal
+PLFS-2026-00921,HH-2026-01230,2,2026,Uttar Pradesh,Agra,Urban,Female,21,Currently Married,Primary,11.0,Self-Employed (Own Account Worker),53,3000,No,ENUM-121,2026-03-19,False,Normal
+PLFS-2026-00922,HH-2026-01230,3,2026,Uttar Pradesh,Kanpur,Rural,Male,30,Currently Married,Middle,11.0,Self-Employed (Own Account Worker),36,52526,No,ENUM-102,2026-07-23,False,Normal
+PLFS-2026-00923,HH-2026-01230,4,2026,Karnataka,Mangaluru,Rural,Female,32,Currently Married,Illiterate,11.0,Self-Employed (Own Account Worker),43,28751,No,ENUM-113,2026-03-18,False,Normal
+PLFS-2026-00924,HH-2026-01231,1,2026,Tamil Nadu,Chennai,Urban,Female,32,Currently Married,Post Graduate & Above,31.0,Regular Salaried/Wage Employee,40,19266,No,ENUM-103,2026-10-15,False,Normal
+PLFS-2026-00925,HH-2026-01231,2,2026,Tamil Nadu,Coimbatore,Urban,Female,40,Currently Married,Middle,31.0,Regular Salaried/Wage Employee,24,29949,No,ENUM-122,2026-01-11,False,Normal
+PLFS-2026-00926,HH-2026-01231,3,2026,Tamil Nadu,Madurai,Rural,Female,44,Currently Married,Secondary,11.0,Self-Employed (Own Account Worker),41,6592,No,ENUM-119,2026-08-26,False,Normal
+PLFS-2026-00927,HH-2026-01231,4,2026,Tamil Nadu,Salem,Urban,Female,27,Currently Married,Post Graduate & Above,92.0,Attending Domestic Duties,0,0,No,ENUM-119,2026-04-07,False,Normal
+PLFS-2026-00928,HH-2026-01232,1,2026,Delhi,South Delhi,Rural,Female,31,Currently Married,Illiterate,31.0,Regular Salaried/Wage Employee,46,16337,Hybrid Remote,ENUM-109,2026-02-27,False,Normal
+PLFS-2026-00929,HH-2026-01232,2,2026,Maharashtra,Nagpur,Urban,Female,17,Never Married,Secondary,12.0,Employer,34,12286,No,ENUM-121,2026-01-02,False,Normal
+PLFS-2026-00930,HH-2026-01232,3,2026,Uttar Pradesh,Varanasi,Urban,Male,25,Currently Married,Middle,92.0,Attending Domestic Duties,0,0,No,ENUM-109,2026-09-12,False,Normal
+PLFS-2026-00931,HH-2026-01232,4,2026,Delhi,Central Delhi,Rural,Female,58,Currently Married,Middle,11.0,Self-Employed (Own Account Worker),49,9327,No,ENUM-115,2026-05-23,False,Normal
+PLFS-2026-00932,HH-2026-01233,1,2026,Uttar Pradesh,Agra,Rural,Female,39,Currently Married,Secondary,92.0,Attending Domestic Duties,0,0,No,ENUM-101,2026-06-11,False,Normal
+PLFS-2026-00933,HH-2026-01233,2,2026,Maharashtra,Nagpur,Rural,Female,22,Currently Married,Secondary,92.0,Attending Domestic Duties,0,0,No,ENUM-105,2026-02-14,False,Normal
+PLFS-2026-00934,HH-2026-01233,3,2026,Uttar Pradesh,Kanpur,Urban,Female,7,Never Married,Primary,91.0,Attending Educational Institution,0,0,No,ENUM-114,2026-09-09,False,Normal
+PLFS-2026-00935,HH-2026-01233,4,2026,Uttar Pradesh,Agra,Rural,Male,36,Currently Married,Middle,11.0,Self-Employed (Own Account Worker),28,8721,No,ENUM-123,2026-01-26,False,Normal
+PLFS-2026-00936,HH-2026-01234,1,2026,Tamil Nadu,Coimbatore,Urban,Male,22,Currently Married,Secondary,31.0,Regular Salaried/Wage Employee,49,10408,No,ENUM-120,2026-02-09,False,Normal
+PLFS-2026-00937,HH-2026-01234,2,2026,Uttar Pradesh,Agra,Urban,Female,65,Never Married,Illiterate,97.0,"Others (Disabled, Elderly, etc.)",0,0,No,ENUM-124,2026-01-14,False,Normal
+PLFS-2026-00938,HH-2026-01234,3,2026,Uttar Pradesh,Kanpur,Urban,Female,46,Currently Married,Higher Secondary,11.0,Self-Employed (Own Account Worker),50,15444,No,ENUM-103,2026-09-19,False,Normal
+PLFS-2026-00939,HH-2026-01234,4,2026,Uttar Pradesh,Varanasi,Rural,Male,34,Never Married,Middle,92.0,Attending Domestic Duties,0,0,No,ENUM-113,2026-06-07,False,Normal
+PLFS-2026-00940,HH-2026-01235,1,2026,Karnataka,Mangaluru,Rural,Female,55,Currently Married,Higher Secondary,12.0,Employer,46,25841,No,ENUM-102,2026-04-15,False,Normal
+PLFS-2026-00941,HH-2026-01235,2,2026,Karnataka,Mysuru,Rural,Female,25,Currently Married,Secondary,31.0,Regular Salaried/Wage Employee,54,44093,No,ENUM-112,2026-10-10,False,Normal
+PLFS-2026-00942,HH-2026-01235,3,2026,Delhi,East Delhi,Urban,Female,61,Currently Married,Secondary,81.0,Unemployed (Seeking/Available for Work),0,0,No,ENUM-117,2026-05-26,False,Normal
+PLFS-2026-00943,HH-2026-01235,4,2026,Maharashtra,Nagpur,Rural,Female,43,Widowed,Secondary,11.0,Self-Employed (Own Account Worker),33,26832,No,ENUM-109,2026-08-26,False,Normal
+PLFS-2026-00944,HH-2026-01236,1,2026,Karnataka,Hubballi,Rural,Male,36,Currently Married,Middle,11.0,Self-Employed (Own Account Worker),45,12973,No,ENUM-124,2026-03-17,False,Normal
+PLFS-2026-00945,HH-2026-01236,2,2026,Uttar Pradesh,Kanpur,Rural,Female,35,Currently Married,Primary,11.0,Self-Employed (Own Account Worker),40,7523,No,ENUM-103,2026-07-05,False,Normal
+PLFS-2026-00946,HH-2026-01236,3,2026,Karnataka,Bengaluru,Urban,Female,34,Currently Married,Post Graduate & Above,91.0,Attending Educational Institution,0,0,No,ENUM-114,2026-02-06,False,Normal
+PLFS-2026-00947,HH-2026-01236,4,2026,Uttar Pradesh,Varanasi,Rural,Female,61,Currently Married,Illiterate,11.0,Self-Employed (Own Account Worker),46,36856,No,ENUM-111,2026-10-06,False,Normal
+PLFS-2026-00948,HH-2026-01237,1,2026,Maharashtra,Nagpur,Urban,Female,27,Currently Married,Illiterate,11.0,Self-Employed (Own Account Worker),48,8152,No,ENUM-105,2026-09-20,False,Normal
+PLFS-2026-00949,HH-2026-01237,2,2026,Uttar Pradesh,Agra,Urban,Male,44,Never Married,Post Graduate & Above,21.0,Unpaid Family Helper,0,0,No,ENUM-110,2026-09-21,False,Normal
+PLFS-2026-00950,HH-2026-01237,3,2026,Uttar Pradesh,Agra,Urban,Female,19,Currently Married,Primary,31.0,Regular Salaried/Wage Employee,44,5000,Full Remote,ENUM-107,2026-02-21,False,Normal
+PLFS-2026-00951,HH-2026-01237,4,2026,Tamil Nadu,Chennai,Rural,Female,30,Divorced/Separated,Primary,51.0,Casual Labour in Other Works,36,7517,No,ENUM-121,2026-09-19,False,Normal
+PLFS-2026-00952,HH-2026-01238,1,2026,Delhi,South Delhi,Rural,Female,24,Never Married,Primary,11.0,Self-Employed (Own Account Worker),50,3000,No,ENUM-122,2026-05-11,False,Normal
+PLFS-2026-00953,HH-2026-01238,2,2026,Delhi,South Delhi,Urban,Male,43,Never Married,Secondary,11.0,Self-Employed (Own Account Worker),37,6155,No,ENUM-102,2026-05-23,False,Normal
+PLFS-2026-00954,HH-2026-01238,3,2026,Karnataka,Hubballi,Rural,Female,14,Never Married,Secondary,31.0,Regular Salaried/Wage Employee,25,5000,No,ENUM-102,2026-06-03,False,Normal
+PLFS-2026-00955,HH-2026-01238,4,2026,Delhi,South Delhi,Urban,Female,43,Currently Married,Higher Secondary,11.0,Self-Employed (Own Account Worker),40,23305,No,ENUM-104,2026-06-09,False,Normal
+PLFS-2026-00956,HH-2026-01239,1,2026,Karnataka,Hubballi,Rural,Male,49,Currently Married,Illiterate,31.0,Regular Salaried/Wage Employee,34,13433,No,ENUM-117,2026-02-04,False,Normal
+PLFS-2026-00957,HH-2026-01239,2,2026,Delhi,South Delhi,Rural,Female,27,Currently Married,Secondary,31.0,Regular Salaried/Wage Employee,20,22491,No,ENUM-104,2026-08-05,False,Normal
+PLFS-2026-00958,HH-2026-01239,3,2026,Uttar Pradesh,Agra,Rural,Male,2,Never Married,Illiterate,91.0,Attending Educational Institution,0,0,No,ENUM-123,2026-03-29,False,Normal
+PLFS-2026-00959,HH-2026-01239,4,2026,Delhi,East Delhi,Rural,Female,2,Never Married,Illiterate,91.0,Attending Educational Institution,0,0,No,ENUM-119,2026-04-16,False,Normal
+PLFS-2026-00960,HH-2026-01240,1,2026,Tamil Nadu,Chennai,Rural,Male,11,Never Married,Primary,91.0,Attending Educational Institution,0,0,No,ENUM-117,2026-09-09,False,Normal
+PLFS-2026-00961,HH-2026-01240,2,2026,Delhi,Central Delhi,Rural,Female,28,Currently Married,Illiterate,21.0,Unpaid Family Helper,0,0,No,ENUM-110,2026-07-04,False,Normal
+PLFS-2026-00962,HH-2026-01240,3,2026,Maharashtra,Mumbai,Rural,Female,5,Never Married,Illiterate,91.0,Attending Educational Institution,0,0,No,ENUM-119,2026-07-10,False,Normal
+PLFS-2026-00963,HH-2026-01240,4,2026,Tamil Nadu,Madurai,Urban,Female,34,Never Married,Illiterate,31.0,Regular Salaried/Wage Employee,50,10173,Full Remote,ENUM-109,2026-10-25,False,Normal
+PLFS-2026-00964,HH-2026-01241,1,2026,Uttar Pradesh,Varanasi,Urban,Male,30,Never Married,Diploma/Certificate,31.0,Regular Salaried/Wage Employee,32,22557,No,ENUM-113,2026-03-11,False,Normal
+PLFS-2026-00965,HH-2026-01241,2,2026,Tamil Nadu,Salem,Rural,Female,45,Never Married,Illiterate,12.0,Employer,40,20000,No,ENUM-901,2026-01-03,True,enumerator_digit_preference
+PLFS-2026-00966,HH-2026-01241,3,2026,Delhi,East Delhi,Urban,Male,2,Never Married,Illiterate,91.0,Attending Educational Institution,0,0,No,ENUM-106,2026-02-06,False,Normal
+PLFS-2026-00967,HH-2026-01241,4,2026,Maharashtra,Nashik,Rural,Male,17,Never Married,Higher Secondary,31.0,Regular Salaried/Wage Employee,28,18919,Hybrid Remote,ENUM-112,2026-08-31,False,Normal
+PLFS-2026-00968,HH-2026-01242,1,2026,Delhi,East Delhi,Urban,Female,33,Widowed,Illiterate,11.0,Self-Employed (Own Account Worker),58,16762,No,ENUM-113,2026-07-14,False,Normal
+PLFS-2026-00969,HH-2026-01242,2,2026,Maharashtra,Mumbai,Urban,Male,14,Never Married,Secondary,31.0,Regular Salaried/Wage Employee,49,14361,No,ENUM-115,2026-07-29,False,Normal
+PLFS-2026-00970,HH-2026-01242,3,2026,Uttar Pradesh,Lucknow,Urban,Female,14,Never Married,Middle,91.0,Attending Educational Institution,0,0,No,ENUM-115,2026-08-29,False,Normal
+PLFS-2026-00971,HH-2026-01242,4,2026,Tamil Nadu,Salem,Urban,Male,37,Never Married,Illiterate,11.0,Self-Employed (Own Account Worker),25,29204,No,ENUM-116,2026-02-21,False,Normal
+PLFS-2026-00972,HH-2026-01243,1,2026,Tamil Nadu,Salem,Urban,Female,2,Never Married,Illiterate,91.0,Attending Educational Institution,0,0,No,ENUM-113,2026-03-09,False,Normal
+PLFS-2026-00973,HH-2026-01243,2,2026,Karnataka,Mangaluru,Urban,Male,49,Currently Married,Graduate,31.0,Regular Salaried/Wage Employee,38,16856,No,ENUM-103,2026-10-26,False,Normal
+PLFS-2026-00974,HH-2026-01243,3,2026,Maharashtra,Nashik,Urban,Male,41,Never Married,Illiterate,11.0,Self-Employed (Own Account Worker),35,13015,No,ENUM-118,2026-08-13,False,Normal
+PLFS-2026-00975,HH-2026-01243,4,2026,Delhi,Central Delhi,Rural,Male,27,Currently Married,Illiterate,81.0,Unemployed (Seeking/Available for Work),40,20000,No,ENUM-901,2026-07-20,True,enumerator_digit_preference
+PLFS-2026-00976,HH-2026-01244,1,2026,Karnataka,Hubballi,Rural,Female,11,Never Married,Illiterate,91.0,Attending Educational Institution,0,0,No,ENUM-102,2026-08-09,False,Normal
+PLFS-2026-00977,HH-2026-01244,2,2026,Delhi,East Delhi,Rural,Male,29,Currently Married,Illiterate,81.0,Unemployed (Seeking/Available for Work),0,0,No,ENUM-122,2026-04-13,False,Normal
+PLFS-2026-00978,HH-2026-01244,3,2026,Delhi,East Delhi,Rural,Female,38,Widowed,Illiterate,51.0,Casual Labour in Other Works,45,9063,No,ENUM-112,2026-09-10,False,Normal
+PLFS-2026-00979,HH-2026-01244,4,2026,Delhi,North Delhi,Urban,Male,29,Currently Married,Middle,11.0,Self-Employed (Own Account Worker),46,9716,No,ENUM-107,2026-09-24,False,Normal
+PLFS-2026-00980,HH-2026-01245,1,2026,Maharashtra,Mumbai,Rural,Male,48,Never Married,Primary,31.0,Regular Salaried/Wage Employee,47,11125,No,ENUM-120,2026-08-18,False,Normal
+PLFS-2026-00981,HH-2026-01245,2,2026,Delhi,East Delhi,Urban,Female,18,Currently Married,Secondary,31.0,Regular Salaried/Wage Employee,46,23535,Full Remote,ENUM-103,2026-04-02,False,Normal
+PLFS-2026-00982,HH-2026-01245,3,2026,Karnataka,Mysuru,Urban,Female,34,Currently Married,Illiterate,21.0,Unpaid Family Helper,0,0,No,ENUM-110,2026-07-19,False,Normal
+PLFS-2026-00983,HH-2026-01245,4,2026,Delhi,South Delhi,Urban,Female,47,Divorced/Separated,Secondary,11.0,Self-Employed (Own Account Worker),35,6610,No,ENUM-109,2026-02-13,False,Normal
+PLFS-2026-00984,HH-2026-01246,1,2026,Tamil Nadu,Chennai,Urban,Female,24,Never Married,Illiterate,31.0,Regular Salaried/Wage Employee,50,8209,No,ENUM-104,2026-01-14,False,Normal
+PLFS-2026-00985,HH-2026-01246,2,2026,Delhi,East Delhi,Urban,Female,14,Never Married,Higher Secondary,11.0,Self-Employed (Own Account Worker),24,3000,No,ENUM-115,2026-08-09,False,Normal
+PLFS-2026-00986,HH-2026-01246,3,2026,Maharashtra,Pune,Rural,Male,44,Currently Married,Secondary,31.0,Regular Salaried/Wage Employee,49,10377,Hybrid Remote,ENUM-113,2026-04-05,False,Normal
+PLFS-2026-00987,HH-2026-01246,4,2026,Uttar Pradesh,Agra,Urban,Male,40,Never Married,Primary,81.0,Unemployed (Seeking/Available for Work),0,0,No,ENUM-123,2026-04-24,False,Normal
+PLFS-2026-00988,HH-2026-01247,1,2026,Uttar Pradesh,Varanasi,Urban,Male,37,Currently Married,Diploma/Certificate,31.0,Regular Salaried/Wage Employee,30,5000,No,ENUM-120,2026-05-16,False,Normal
+PLFS-2026-00989,HH-2026-01247,2,2026,Tamil Nadu,Chennai,Rural,Female,5,Never Married,Illiterate,91.0,Attending Educational Institution,0,0,No,ENUM-105,2026-10-15,False,Normal
+PLFS-2026-00990,HH-2026-01247,3,2026,Maharashtra,Nashik,Urban,Male,32,Divorced/Separated,Middle,81.0,Unemployed (Seeking/Available for Work),0,0,No,ENUM-110,2026-06-29,False,Normal
+PLFS-2026-00991,HH-2026-01247,4,2026,Delhi,Central Delhi,Urban,Male,46,Currently Married,Middle,11.0,Self-Employed (Own Account Worker),49,29697,No,ENUM-108,2026-05-16,False,Normal
+PLFS-2026-00992,HH-2026-01248,1,2026,Delhi,South Delhi,Urban,Male,40,Never Married,Illiterate,31.0,Regular Salaried/Wage Employee,46,19555,No,ENUM-101,2026-05-15,False,Normal
+PLFS-2026-00993,HH-2026-01248,2,2026,Uttar Pradesh,Lucknow,Rural,Female,25,Currently Married,Diploma/Certificate,31.0,Regular Salaried/Wage Employee,40,14174,No,ENUM-122,2026-04-27,False,Normal
+PLFS-2026-00994,HH-2026-01248,3,2026,Tamil Nadu,Coimbatore,Rural,Male,56,Currently Married,Secondary,11.0,Self-Employed (Own Account Worker),51,27205,No,ENUM-117,2026-04-22,False,Normal
+PLFS-2026-00995,HH-2026-01248,4,2026,Delhi,East Delhi,Urban,Female,22,Currently Married,Graduate,51.0,Casual Labour in Other Works,39,8046,No,ENUM-121,2026-05-14,False,Normal
+PLFS-2026-00996,HH-2026-01249,1,2026,Tamil Nadu,Madurai,Urban,Male,47,Currently Married,Graduate,12.0,Employer,39,6822,No,ENUM-124,2026-07-30,False,Normal
+PLFS-2026-00997,HH-2026-01249,2,2026,Karnataka,Bengaluru,Urban,Male,2,Never Married,Illiterate,91.0,Attending Educational Institution,0,0,No,ENUM-113,2026-05-11,False,Normal
+PLFS-2026-00998,HH-2026-01249,3,2026,Tamil Nadu,Chennai,Rural,Male,47,Widowed,Diploma/Certificate,11.0,Self-Employed (Own Account Worker),60,6330,No,ENUM-113,2026-10-15,False,Normal
+PLFS-2026-00999,HH-2026-01249,4,2026,Maharashtra,Nagpur,Rural,Female,45,Currently Married,Illiterate,31.0,Regular Salaried/Wage Employee,55,31374,No,ENUM-124,2026-07-03,False,Normal
+PLFS-2026-01000,HH-2026-01250,1,2026,Maharashtra,Nagpur,Urban,Female,49,Currently Married,Secondary,92.0,Attending Domestic Duties,0,0,No,ENUM-102,2026-02-02,False,Normal

@@ -1,0 +1,32 @@
+# Python Virtual Environment
+venv/
+ENV/
+env/
+.venv/
+
+# Byte-compiled / Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Node & Frontend dependencies/build
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+.npm
+*.log
+
+# Machine Learning Storage & Local Model Artifacts
+backend/models_storage/*.joblib
+
+# IDE & Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db

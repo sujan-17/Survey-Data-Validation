@@ -1,0 +1,147 @@
+{
+  "survey_name": "Periodic Labour Force Survey (PLFS) 2025 (Updated Questionnaire)",
+  "survey_year": 2025,
+  "version": "2.0",
+  "fields": {
+    "record_id": {
+      "type": "string",
+      "required": true,
+      "label": "Record ID"
+    },
+    "household_id": {
+      "type": "string",
+      "required": true,
+      "label": "Household ID"
+    },
+    "person_id": {
+      "type": "integer",
+      "required": true,
+      "label": "Person ID"
+    },
+    "state": {
+      "type": "string",
+      "required": true,
+      "label": "State"
+    },
+    "district": {
+      "type": "string",
+      "required": true,
+      "label": "District"
+    },
+    "sector": {
+      "type": "categorical",
+      "allowed_values": [
+        "Rural",
+        "Urban"
+      ],
+      "required": true,
+      "label": "Sector"
+    },
+    "gender": {
+      "type": "categorical",
+      "allowed_values": [
+        "Male",
+        "Female",
+        "Transgender"
+      ],
+      "required": true,
+      "label": "Gender"
+    },
+    "age": {
+      "type": "integer",
+      "min": 0,
+      "max": 120,
+      "required": true,
+      "label": "Age"
+    },
+    "marital_status": {
+      "type": "categorical",
+      "allowed_values": [
+        "Never Married",
+        "Currently Married",
+        "Widowed",
+        "Divorced/Separated"
+      ],
+      "required": true,
+      "label": "Marital Status"
+    },
+    "education_level": {
+      "type": "categorical",
+      "allowed_values": [
+        "Illiterate",
+        "Below Primary",
+        "Primary",
+        "Middle",
+        "Secondary",
+        "Higher Secondary",
+        "Diploma/Certificate",
+        "Graduate",
+        "Post Graduate & Above"
+      ],
+      "required": true,
+      "label": "Education Level"
+    },
+    "activity_code": {
+      "type": "integer",
+      "allowed_values": [
+        11,
+        12,
+        21,
+        31,
+        41,
+        51,
+        81,
+        91,
+        92,
+        93,
+        97
+      ],
+      "required": true,
+      "label": "Activity Status Code"
+    },
+    "weekly_hours_worked": {
+      "type": "float",
+      "min": 0,
+      "max": 168,
+      "required": true,
+      "label": "Weekly Hours Worked"
+    },
+    "monthly_earnings": {
+      "type": "float",
+      "min": 0,
+      "max": 1000000,
+      "required": true,
+      "label": "Monthly Earnings (INR)"
+    },
+    "telework_status": {
+      "type": "categorical",
+      "allowed_values": [
+        "No",
+        "Hybrid Remote",
+        "Full Remote"
+      ],
+      "required": false,
+      "default": "No",
+      "label": "Telework / Remote Status"
+    },
+    "enumerator_id": {
+      "type": "string",
+      "required": true,
+      "label": "Enumerator ID"
+    },
+    "survey_date": {
+      "type": "date",
+      "required": true,
+      "label": "Survey Date"
+    }
+  },
+  "field_aliases": {
+    "hh_id": "household_id",
+    "p_id": "person_id",
+    "status_code": "activity_code",
+    "hours": "weekly_hours_worked",
+    "earnings": "monthly_earnings",
+    "remote_work": "telework_status",
+    "enum_id": "enumerator_id"
+  }
+}
